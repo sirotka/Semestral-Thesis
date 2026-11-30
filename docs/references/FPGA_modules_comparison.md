@@ -17,7 +17,7 @@ The comparison reflects the project research checkpoint of 23.11.2026 and the su
 | apfaudio [SoldierCrab R3](https://github.com/apfaudio/soldiercrab) | Lattice ECP5-25F, BG256 | 47 GPIOs according to the project documentation | M.2 E-key | 32 MiB RAM, 16 MB SPI Flash, 48 MHz | JTAG, open-source HDL toolchain |
 | Sipeed [Tang Primer 20K Core](https://wiki.sipeed.com/hardware/en/tang/tang-primer-20k/primer-20k.html) | Gowin GW2A-LV18 | Published descriptions list 103 and 117 signals, depending on the counting method | SO-DIMM 204 | DDR3, Flash, clock source | Gowin EDA, boot via Dock or programmer |
 | Digilent [Cmod A7-35T](https://digilent.com/shop/cmod-a7-35t-breadboardable-artix-7-fpga-module/) | Artix-7 XC7A35T | 44 DIP digital signals and 8 Pmod signals according to the documentation | DIP and Pmod | QSPI Flash, clock generator | USB-JTAG, Vivado |
-| Digilent [Cmod S7](https://digilent.com/shop/cmod-s7-breadboardable-spartan-7-fpga-module/) | Spartan-7 | 32 digital I/O pins on DIP, with additional Pmod signals available | DIP and Pmod | Flash, clock generator | USB-JTAG, Vivado |
+| Digilent [Cmod S7](https://digilent.com/shop/cmod-s7-breadboardable-spartan-7-fpga-module/) | Spartan-7 XC7S25, module 410-376 | 32 digital I/O pins on DIP, with additional Pmod signals available | DIP and Pmod | Flash, clock generator | USB-JTAG, Vivado |
 | Numato [Neso A7](https://numato.com/product/neso-artix-7-fpga-development-board) | Artix-7 XC7A100T | 140 I/O according to the published specifications | Multi-pin headers | RAM, Flash, clock source | USB, JTAG, Vivado |
 | Numato [Skoll K7](https://numato.com/product/skoll-xilinx-kintex-7-usb-ready-to-go-fpga-module) | Kintex-7 XC7K70T | 150 I/O according to published specifications | Multi-pin connectors | Flash, clock source | USB, JTAG, Vivado |
 | Trenz [TE0873](https://wiki.trenz-electronic.de/display/PD/TE0873+Resources) | Spartan UltraScale+, depends on part number | Exact value for selected part number not specified | Board-to-board | Memory and configuration depend on build | Vivado |
@@ -109,6 +109,9 @@ Prices and availability are historical observations from the project records and
 | Skoll K7 | 329.99 USD, delivered cost unknown | 22.11.2026 | [Numato](https://numato.com/product/skoll-xilinx-kintex-7-usb-ready-to-go-fpga-module) |
 | Cmod A7-35T | 117.95 USD, 3 units listed, delivered cost unknown | 22.11.2026 | Jameco, part 2283879 |
 | Cmod S7 | 2540 CZK, 685 units listed, seller and VAT basis require confirmation | 22.11.2026 | Historical project observation |
+| Cmod S7, 410-376 | 2,311.74 CZK excluding VAT, 2,797.21 CZK including VAT, 673 units listed, manufacturer standard lead time 4 weeks, quantity 1 | 30.11.2026 | [DigiKey CZ, 1286-1205-ND](https://www.digikey.cz/en/products/detail/digilent-inc/410-376/9445911), student-provided listing |
+
+The Cmod S7 observation from 30.11.2026 is the latest student-provided listing. The older observation is retained for traceability. Shipping and checkout total are not verified.
 
 The total implementation cost must also include the carrier PCB, mating connectors, assembly, power circuits, level translators, expansion interfaces, video module and delivery. A module price alone is not a system cost.
 
