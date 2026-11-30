@@ -2,7 +2,7 @@
 
 Project: FPGA Development Platform for Digital Systems Education (VUT FEKT)
 
-Last updated: 30 November 2026
+Last updated: 30.11.2026
 
 Status: Preliminary peripheral configuration
 
@@ -105,7 +105,7 @@ This mapping describes the intended coverage of the available project assignment
 - [DE1 Verilog laboratory repository](https://github.com/tomas-fryza/verilog-examples)
 - [DE1 VHDL laboratory repository](https://github.com/tomas-fryza/vhdl-examples)
 - Verilog group project assignments for the 2025/26 academic year.
-- Supervisor feedback recorded through 22 November 2026.
+- Supervisor feedback recorded through 22.11.2026.
 - [Pmod Interface Specification 1.2.0](https://digilent.com/reference/_media/reference/pmod/pmod-interface-specification-1_2_0.pdf)
 - [TI TFP410 datasheet, SLDS145D](https://www.ti.com/lit/ds/symlink/tfp410.pdf)
 - [Platform Requirements](requirements/README.md)
