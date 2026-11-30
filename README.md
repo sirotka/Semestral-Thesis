@@ -1,12 +1,12 @@
 # FPGA Development Platform for Digital Systems Education
 
-Semester Project: FPGA Platform for Teaching Digital Systems
-University: Brno University of Technology (BUT), Faculty of Electrical Engineering and Communication (FEEC)
-Course: BPC-DE1
-Advisor: doc. Ing. Tomáš Frýza, Ph.D.
-Status: Hardware research and comparison completed. The final architecture selection pending.
+**Semester project:** FPGA Platform for Teaching Digital Systems  
+**University:** Brno University of Technology (BUT), Faculty of Electrical Engineering and Communication (FEEC)  
+**Course:** BPC-DE1  
+**Supervisor:** doc. Ing. Tomáš Frýza, Ph.D.  
+**Status:** Preliminary hardware research completed; architecture selection and detailed feasibility verification pending.
 
-The goal is to design a custom printed circuit board for studying digital logic: the basic I/O components are located on the board, expansion modules are connected via Pmod, and the video output is removable.
+The goal is to design a custom printed circuit board for teaching digital logic in BPC-DE1 laboratory exercises and group projects. Basic I/O components are located on the board, additional peripherals are connected via Pmod, and HDMI-compatible video output is provided by a removable module.
 
 ## Development Process
 
@@ -16,4 +16,28 @@ The next step was to analyze two implementation options: developing our own prin
 
 At the same time, the placement and distribution of the educational peripherals are being worked out. The main board is intended to house only the most essential components, while additional LEDs, seven-segment displays, and sensors will be connected via removable modules. Special attention is being paid to the Pmod interfaces: at least two connectors must remain available for educational tasks even when the video module is connected.
 
-At this stage, we are continuing to compare hardware solutions. Following the selection of FPGA or module in consultation with the project supervisor, we can proceed to the final pin assignment, the development of a schematic, and PCB design in KiCad.
+At this stage, we are continuing to compare hardware solutions. Following the selection of an FPGA or module in consultation with the project supervisor, we can proceed to the detailed pin assignment, schematic development, and PCB design in KiCad.
+
+## Architecture Options
+
+- **Option A:** Discrete FPGA mounted directly on a custom educational PCB.
+- **Option B:** FPGA system-on-module (SoM) mounted on a custom educational carrier PCB, subject to supervisor approval.
+
+Existing complete development boards are used as reference designs, not as the final implementation. The proposed removable video interface uses a separate connector so that at least two educational Pmod ports remain available. The final video implementation, electrical compatibility and timing still require verification.
+
+## Project Documentation
+
+| Document | Description |
+|---|---|
+| [Educational requirements](docs/requirements/README.md) | Requirements documentation (in progress) |
+| [Peripheral requirements](docs/Peripherals.md) | Laboratory and group-project peripheral inventory (preliminary) |
+| [FPGA comparison](docs/references/FPGA_comparison.md) | Comparison of individual FPGA devices |
+| [FPGA module comparison](docs/references/FPGA_modules_comparison.md) | Comparison of FPGA SoMs and core modules |
+| [Architecture comparison](docs/architecture/architecture_comparison.md) | Comparison of discrete FPGA and SoM-based implementations |
+| [Discrete FPGA block diagram](hardware/diagrams/Discrete_FPGA_Architecture.png) | Preliminary custom PCB architecture |
+| [FPGA SoM block diagram](hardware/diagrams/FPGA_SoM_Architecture.png) | Preliminary custom carrier architecture |
+| [Datasheets](docs/datasheets/) | Collected manufacturer documentation |
+
+## Current Project Status
+
+The initial market survey and candidate screening have been completed. The proposed candidate group includes Gowin GW1N-9, Lattice ECP5-25 and Numato Narvi S7. No final FPGA, SoM or video transmitter has been selected. Pin allocation, bank voltages, video timing, component availability and the full implementation cost remain subject to verification. The repository does not yet contain a completed schematic, PCB layout or hardware verification results.
