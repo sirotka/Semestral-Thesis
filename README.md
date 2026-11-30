@@ -23,7 +23,7 @@ At this stage, we are continuing to compare hardware solutions. Following the se
 - **Option A:** Discrete FPGA mounted directly on a custom educational PCB.
 - **Option B:** FPGA system-on-module (SoM) mounted on a custom educational carrier PCB, subject to supervisor approval.
 
-Existing complete development boards are used as reference designs, not as the final implementation. The proposed removable video interface uses a separate connector so that at least two educational Pmod ports remain available. The final video implementation, electrical compatibility and timing still require verification.
+Existing complete development boards are used as reference designs, not as the final implementation. Two connection options are under consideration for the removable video module: Pmod connectors and a dedicated video connector. The final configuration will be discussed with the supervisor. The final video implementation, electrical compatibility and timing still require verification.
 
 ## Project Documentation
 
