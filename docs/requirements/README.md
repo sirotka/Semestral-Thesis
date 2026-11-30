@@ -52,7 +52,7 @@ The laboratory and group project inventory is available in [Peripheral Requireme
 - An additional external power input and connections for a logic analyzer should be considered.
 - The video interface requires separate verification of timing, signal levels, connector suitability and signal integrity.
 
-The final number of expansion connectors, pin assignments, supply voltages and supported video modes will be determined during hardware design. A dedicated connector for a removable video transmitter is currently under consideration.
+The final number of expansion connectors, pin assignments, supply voltages and supported video modes will be determined during hardware design. Two connection options for the removable video module are under consideration: Pmod connectors and a dedicated video connector. The final configuration will be discussed with the supervisor.
 
 ## 5. Hardware Architecture
 
