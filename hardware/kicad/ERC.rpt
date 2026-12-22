@@ -1,0 +1,274 @@
+ERC report (2026-12-22T04:50:24, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3550 mils, 1350 mils): Label 'JA_3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3550 mils, 1450 mils): Label 'JA_4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3550 mils, 1550 mils): Label 'JA_5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3550 mils, 1650 mils): Label 'JA_6'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3550 mils, 1750 mils): Label 'JA_7'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3550 mils, 1850 mils): Label 'JB_0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3550 mils, 1950 mils): Label 'JB_1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3550 mils, 2050 mils): Label 'JB_2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3550 mils, 2150 mils): Label 'JB_3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3550 mils, 2250 mils): Label 'JB_4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3550 mils, 2350 mils): Label 'JB_5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3550 mils, 2450 mils): Label 'JB_6'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3550 mils, 2550 mils): Label 'JB_7'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(4950 mils, 1950 mils): Label 'VIDEO_VSYNC'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(4950 mils, 2150 mils): Label 'JE_2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(4950 mils, 2250 mils): Label 'JE_3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(4950 mils, 2350 mils): Label 'JE_4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(4950 mils, 2450 mils): Label 'JE_5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(4950 mils, 2550 mils): Label 'JE_6'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(4950 mils, 2650 mils): Label 'JE_7'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(4950 mils, 2750 mils): Label 'RGB_B'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(4950 mils, 2850 mils): Label 'BUZZER_PWM'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(4950 mils, 2950 mils): Label 'SPARE_GPIO_2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(4950 mils, 3050 mils): Label 'SPARE_GPIO_3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(5250 mils, 4500 mils): Label 'SEG_A'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(5250 mils, 5900 mils): Label 'VIDEO_R3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(5250 mils, 6000 mils): Label 'VIDEO_R2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 4100 mils): Label 'JC_0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 4200 mils): Label 'JC_1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 4300 mils): Label 'JC_2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 4400 mils): Label 'JC_3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 4500 mils): Label 'JC_4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 4600 mils): Label 'JC_5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 4700 mils): Label 'JC_6'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 4900 mils): Label 'JC_7'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 5000 mils): Label 'VIDEO_DDC_SCL_RESERVED'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 5100 mils): Label 'VIDEO_DDC_SDA_RESERVED'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 5200 mils): Label 'JD_0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 5300 mils): Label 'VIDEO_HPD_RESERVED'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 5400 mils): Label 'JD_1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 5500 mils): Label 'JD_2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 5600 mils): Label 'JD_3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 5700 mils): Label 'JD_4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 5800 mils): Label 'JD_5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 5900 mils): Label 'JD_6'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 6000 mils): Label 'JD_7'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 4100 mils): Label 'VIDEO_R1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 4200 mils): Label 'VIDEO_R0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 4300 mils): Label 'VIDEO_G3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 4400 mils): Label 'VIDEO_G2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 4500 mils): Label 'VIDEO_G1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 4600 mils): Label 'VIDEO_G0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 4700 mils): Label 'VIDEO_B3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 4800 mils): Label 'VIDEO_B2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 4900 mils): Label 'VIDEO_B1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 5000 mils): Label 'VIDEO_B0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 5100 mils): Label 'VIDEO_DE'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 5200 mils): Label 'VIDEO_PCLK'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 5500 mils): Label 'JE_0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 5600 mils): Label 'JE_1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 5700 mils): Label 'VIDEO_HSYNC'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 5800 mils): Label 'JA_0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 5900 mils): Label 'JA_1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8300 mils, 6000 mils): Label 'JA_2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 4100 mils): Label 'SPARE_GPIO_0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 4200 mils): Label 'SPARE_GPIO_1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 4300 mils): Label 'SEG_B'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 4400 mils): Label 'SEG_C'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 4500 mils): Label 'SEG_D'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 4600 mils): Label 'SEG_E'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 4700 mils): Label 'SEG_F'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 4800 mils): Label 'SEG_G'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 4900 mils): Label 'SEG_DP'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 5000 mils): Label 'DIG_1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 5100 mils): Label 'DIG_2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 5200 mils): Label 'DIG_3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 5500 mils): Label 'DIG_4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 5600 mils): Label 'COLON_EN'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 5700 mils): Label 'RGB_R'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(9700 mils, 5800 mils): Label 'RGB_G'
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(3050 mils, 1900 mils): Symbol U1 [TPS25940ARVCR]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(4300 mils, 1600 mils): Symbol U2 [TPS62142RGTR]
+
+***** Sheet /SO-DIMM Interface/
+[same_local_global_label]: Local and global labels have same name
+    ; warning
+    @(3850 mils, 4100 mils): Global Label 'SOM_5V_RAW'
+    @(3350 mils, 4400 mils): Label 'SOM_5V_RAW'
+
+***** Sheet /Power 5V/
+
+***** Sheet /Power 3V3/
+
+***** Sheet /LED Indicators/
+
+***** Sheet /Switch Inputs/
+
+***** Sheet /Pushbuttons/
+
+ ** ERC messages: 83  Errors 0  Warnings 83
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

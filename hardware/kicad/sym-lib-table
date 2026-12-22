@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TI_TPS25940A") (type "KiCad") (uri "${KIPRJMOD}/ul_TPS25940ARVCR/KiCADv6/2026-12-21_18-51-30.kicad_sym") (options "") (descr ""))
+	(lib (name "TI_TPS62142") (type "KiCad") (uri "${KIPRJMOD}/ul_TPS62142RGTR/KiCADv6/2026-12-22_00-38-47.kicad_sym") (options "") (descr ""))
+)
