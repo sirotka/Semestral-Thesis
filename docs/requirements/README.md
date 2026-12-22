@@ -18,7 +18,7 @@ The semester project focuses on the design of a new educational PCB. Manufacturi
 |---|---|---|
 | REQ-01 | Support DE1 laboratory exercises and group projects. | Confirmed |
 | REQ-02 | Design a new educational PCB. Existing complete development boards are reference designs only. | Confirmed scope |
-| REQ-03 | Include approximately four standard LEDs and pushbuttons on the main board. | Confirmed direction, exact button count open |
+| REQ-03 | Include eight LEDs, eight switches, five pushbuttons, and a four-digit seven-segment display on the main board. | Confirmed |
 | REQ-04 | Provide at least two usable Pmod interfaces. | Confirmed |
 | REQ-05 | Connect additional LEDs, the HC-SR04 sensor and other nonessential peripherals through removable modules. | Confirmed direction |
 | REQ-06 | Provide detachable HDMI-compatible video output. VGA is not required. | Confirmed, implementation open |
@@ -30,12 +30,12 @@ The main board should contain only the basic peripherals needed for the initial 
 
 | Peripheral | Intended implementation | Status |
 |---|---|---|
-| Standard LEDs | Approximately four onboard, additional LEDs through Pmod | Confirmed direction |
-| Pushbuttons | Onboard | Confirmed direction, quantity open |
-| Switches | Compact switches, location and quantity to be determined | Proposed |
-| RGB LED | Four-pin RGB LED with a common terminal | Suggested |
-| Seven-segment display | External module with approximately four digits, preferably with decimal points and a central colon | Recommended, final arrangement open |
-| Buzzer | Optional onboard buzzer with a physical disconnect switch | Suggested |
+| Standard LEDs | Eight onboard, additional LEDs through Pmod | Confirmed |
+| Pushbuttons | Five onboard | Confirmed |
+| Switches | Eight onboard | Confirmed |
+| RGB LED | One onboard RGB LED | Confirmed for current design |
+| Seven-segment display | Four-digit onboard display with a central colon | Confirmed |
+| Buzzer | One onboard buzzer with a physical disconnect switch | Confirmed for current design |
 | Ultrasonic sensor | External HC-SR04 Pmod adapter with suitable power and signal level adaptation | Confirmed direction |
 | Digital video | Removable HDMI-compatible video module | Confirmed function, implementation open |
 
@@ -56,14 +56,14 @@ The final number of expansion connectors, pin assignments, supply voltages and s
 
 ## 5. Hardware Architecture
 
-Two implementation options are being evaluated:
+Two implementation options were evaluated:
 
 1. A discrete FPGA mounted directly on a custom educational PCB.
-2. An FPGA system-on-module (SoM) mounted on a custom educational carrier PCB. This option requires supervisor approval.
+2. An FPGA system-on-module (SoM) mounted on a custom educational carrier PCB. This option was selected using the MuseLab iCESugar-Pro module.
 
-Both options must provide the necessary educational peripherals, expansion interfaces, power supply, clock and programming facilities. The module-based option should use a mechanically suitable connector for repeated use in teaching laboratories. SO-DIMM modules are not preferred.
+Both options must provide the necessary educational peripherals, expansion interfaces, power supply, clock and programming facilities. The module-based option should use a mechanically suitable connector for repeated use in teaching laboratories.
 
-Neither the final architecture nor the FPGA device has been selected. The alternatives are described in [Architecture Comparison](../architecture/architecture_comparison.md).
+This option was sThe MuseLab iCESugar-Pro module with a Lattice ECP5 FPGA has been selected for the custom carrier PCB.elected using the MuseLab iCESugar-Pro module. The alternatives are described in [Architecture Comparison](../architecture/architecture_comparison.md).
 
 ## 6. FPGA Selection and Development Tools
 
@@ -77,18 +77,17 @@ The FPGA or module should be evaluated according to the following criteria:
 - Mechanical suitability, manufacturing complexity and total implementation cost.
 - Component availability and delivery to the Czech Republic.
 
-An open-source FPGA development flow is preferred, but the final choice of tools and the compatibility with the existing Vivado-based DE1 workflow still need to be agreed upon. Representative educational examples should be used to verify the selected development flow.
+The selected platform uses an open-source FPGA development flow based on Yosys, nextpnr-ecp5, and Project Trellis. Compatibility with existing DE1 exercises still requires verification. Representative educational examples should be used to verify the selected development flow.
 
 Device and module research is documented in [FPGA Comparison](../references/FPGA_comparison.md) and [FPGA Module Comparison](../references/FPGA_modules_comparison.md).
 
 ## 7. Open Design Decisions
 
-- Final FPGA device or module and hardware architecture.
 - Exact number and placement of buttons, switches, displays and expansion connectors.
 - Physical pin assignment and I/O bank voltage configuration.
 - Video transmitter, video connector and supported video modes.
 - Power supply, programming interface and measurement connections.
-- Development toolchain and estimated manufacturing cost.
+- Verification of the development toolchain and estimated manufacturing cost.
 
 ## 8. Sources
 
