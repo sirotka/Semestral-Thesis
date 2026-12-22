@@ -1,6 +1,6 @@
 # Comparison of FPGA Modules
 
-This document compares FPGA modules for a new custom educational carrier PCB intended for BPC-DE1. The module-based architecture remains an option for supervisor review. Complete development boards are reference designs only, not implementation alternatives. Manufacturer I/O counts describe advertised resources, not independently verified usable GPIO. No module has been selected or ordered.
+This document compares FPGA modules for a new custom educational carrier PCB intended for BPC-DE1. The module-based architecture was selected for the current implementation. Complete development boards are reference designs only, not implementation alternatives. Manufacturer I/O counts describe advertised resources, not independently verified usable GPIO. The MuseLab iCESugar-Pro module has been selected for the custom carrier PCB. The exact module revision and purchasing status still require confirmation.
 
 The comparison reflects the project research checkpoint of 23.11.2026 and the supplier observations listed in Section 5. Selected manufacturer documentation was checked again on 30.11.2026.
 
@@ -144,7 +144,7 @@ Additional primary references:
 
 ## 7. Preliminary Interface Budget
 
-The following example assumes a removable 12-bit DDR video transmitter. It is an engineering comparison model, not an approved interface list or pin assignment.
+The following example was used during the initial module comparison. It assumes a removable 12-bit DDR video transmitter and does not represent the current carrier board configuration.
 
 | Interface | Base GPIO | Extended GPIO |
 | --- | ---: | ---: |
@@ -159,28 +159,29 @@ The following example assumes a removable 12-bit DDR video transmitter. It is an
 | Optional video controls | 0 | 2 |
 | Total | 50 | 61 |
 
-The display and control counts are examples rather than fixed requirements. Configuration, system clock, power and ground, and any extra service connections must also be considered. The external display can be implemented as a removable peripheral. Signals already counted within a Pmod allocation must not be added again.
+The display and control counts are examples rather than fixed requirements. Configuration, system clock, power and ground, and any extra service connections must also be considered. The current design includes an onboard four-digit display with a central colon. Additional display modules may be connected through Pmod. Signals already counted within a Pmod allocation must not be added again.
 
-Two video connection options remain open for supervisor consultation:
+Two video connection options were evaluated:
 
 | Option | Connection for the removable video module | Teaching Pmods remaining available |
 | --- | --- | --- |
 | A | Two 8-signal Pmod connectors for the illustrative 16-line parallel video interface | At least two additional teaching Pmods |
 | B | Dedicated video connector for the same illustrative parallel interface | At least two teaching Pmods |
 
-Both options require electrical and timing verification. Standard Pmod connectors do not by themselves establish video signal integrity. TFP410 is a reference transmitter, not a selected component. FPGA-generated TMDS is also a possible technical alternative and would change the GPIO budget. The required video mode, transmitter, connector and supporting circuits remain open.
+Both options require electrical and timing verification. Standard Pmod connectors do not by themselves establish video signal integrity. TFP410 is a reference transmitter, not a selected component. FPGA-generated TMDS is also a possible technical alternative and would change the GPIO budget. The current design uses a removable 12-bit DVI module through two Pmod connectors. Video timing, power and electrical compatibility remain open.
 
 ## 8. Preliminary Module Shortlist
 
 | Module | Research status | Remaining checks |
 | --- | --- | --- |
-| Numato Narvi S7, NLFX1007-MB | Proposed main SoM candidate | Confirm all required connector pins and banks, 3.3 V availability, carrier fit, power and video timing |
+| MuseLab iCESugar-Pro | Selected module for the custom carrier PCB | Verify the exact module revision, SO-DIMM connector, power supply and pin assignments |
+| Numato Narvi S7, NLFX1007-MB | Previously considered SoM candidate | Confirm all required connector pins and banks, 3.3 V availability, carrier fit, power and video timing |
 | Trenz TE0712-03-42I36-A | Reserve SoM candidate, examined assembly | Confirm procurement SKU, actual connected pins, carrier bank supplies and mating connectors |
 | Trenz TEG2000 | Additional alternative | Confirm assembly code, bidirectional level translation, power, connector layout and timing |
 | Remaining modules | Retained for comparison | Resolve module-specific GPIO, mechanics, toolchain and cost gaps before promotion |
 
-Narvi is part of the current proposed overall FPGA shortlist alongside the discrete Gowin GW1N-9 and Lattice ECP5-25 candidates. This does not select the module architecture over a fully custom discrete FPGA board. SO-DIMM modules remain in the comparison but have a mechanical disadvantage for the intended laboratory use.
+Narvi S7, Gowin GW1N-9 and the discrete Lattice ECP5-25 were considered during the initial research. The MuseLab iCESugar-Pro module was subsequently selected for the custom carrier PCB. Its SO-DIMM connection requires mechanical verification.
 
-Before selecting a module, verify the full connector-to-FPGA pin and voltage map, the required educational interfaces, the programming workflow and total delivered and assembled cost. The supervisor must also confirm that the SoM and custom carrier approach meets the project scope. No complete implementation, pin allocation or HDMI connection has been validated.
+The selected module still requires verification of its connector-to-FPGA pin mapping, voltage banks, educational interfaces, programming workflow and total implementation cost. The SoM and custom carrier architecture has been accepted for the current project. No complete carrier PCB or physical HDMI operation has been validated.
 
 Related documentation: [FPGA device comparison](FPGA_comparison.md), [platform requirements](../requirements/README.md), [peripherals](../Peripherals.md) and [architecture comparison](../architecture/architecture_comparison.md).
