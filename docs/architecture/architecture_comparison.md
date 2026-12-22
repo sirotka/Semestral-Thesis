@@ -52,7 +52,7 @@ The current design uses two Pmod connectors for the removable 12-bit DVI video m
 
 | Candidate | Architecture | FPGA I/O and Logic Levels | Package or Module Connector | Features |
 |---|---|---|---|---|
-| Lattice LFE5U-25F-7TG144C | A | Up to 98 User I/O, voltage set by banks | TQFP144 | EBR, DSP, PLL, open HDL toolchain, external configuration Flash, no on-chip SERDES |
+| Lattice LFE5U-25F-7TG144C | A | Up to 98 User I/O, voltage set by banks | TQFP144 | EBR, DSP, PLL, open HDL toolchain, external configuration Flash, no on-chip SERDES | | MuseLab iCESugar-Pro | B | 106 exposed FPGA signals, including reserved functions | SO-DIMM 200 | Lattice ECP5, SDRAM, SPI Flash, iCELink programmer, open HDL toolchain. Selected architecture |
 | Gowin GW1N-LV9LQ144C6/I5 | A | Number of User I/O depends on specifications for LQ144, supports LVCMOS33 | LQFP144 | PLL, internal oscillator, BSRAM, hardware multipliers, and on-chip configuration Flash |
 | Numato Narvi S7 | B | The manufacturer specifies 130 I/Os. In the V2.0 schematic, banks 14, 15, 16, and 35 have a VCCO of 3.3 V, while bank 34 has a VCCO of 1.5 V | Multi-pin connectors | Spartan-7, USB-JTAG, configuration, and power on the module |
 | Trenz TE0712-03-42I36-A | B | I/O distribution and bank availability are determined by the schematic for this build. Part of the VCCIO is supplied from the carrier | Three Samtec LSHM Board-to-Board Connectors | Artix-7, DDR3, and Si5338 programmable clock generator |
