@@ -80,9 +80,9 @@ For TE0712, the examined assembly documentation corresponds to TE0712-03-42I36-A
 
 For TEG2000, the examined schematic assembly is TEG2000-01-A1I-1A. Its native bank supply domains are specified as 1.1 to 2.7 V in the module schematic. Native GPIO must not be assumed to provide direct compatibility with standard 3.3 V Pmods. Level translation and its effect on bidirectional operation and timing require further design work.
 
-## 4. Removable video interface
-
 The MuseLab iCESugar-Pro module with a Lattice ECP5 FPGA was subsequently selected for the custom carrier PCB. Its SO-DIMM pin mapping, power connections and mechanical compatibility still require verification.
+
+## 4. Removable video interface
 
 The platform requires removable HDMI-compatible video output. Two connector options were evaluated during the initial research.
 
