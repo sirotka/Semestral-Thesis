@@ -10,7 +10,7 @@ This document lists the main technical sources used in the preliminary research 
 |---|---|
 | [DE1 Verilog examples by Tomas Fryza](https://github.com/tomas-fryza/verilog-examples) | Laboratory exercises, HDL modules and teaching workflow |
 | [Platform requirements](../requirements/README.md) | Educational scope and functional requirements |
-| [Peripheral requirements](../Peripherals.md) | Laboratory and group project peripheral inventory |
+| [Peripheral requirements](../peripherals.md) | Laboratory and group project peripheral inventory |
 
 ## 2. FPGA documentation
 
