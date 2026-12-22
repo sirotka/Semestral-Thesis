@@ -2,11 +2,11 @@
 
 Project: FPGA Development Platform for Digital Systems Education (VUT FEKT)
 
-Last updated: 30.11.2026
+Last updated: 22.12.2026
 
-Status: Preliminary peripheral configuration
+Status: Preliminary schematics developed. Component verification in progress.
 
-The main PCB is intended to provide basic peripherals for BPC-DE1 laboratory exercises. Additional peripherals can be connected through removable modules for more complex exercises and group projects. The final configuration depends on the selected FPGA, available I/O and hardware architecture.
+The main PCB is intended to provide basic peripherals for BPC-DE1 laboratory exercises. Additional peripherals can be connected through removable modules for more complex exercises and group projects. The current design uses the MuseLab iCESugar-Pro module with a custom carrier PCB. Final pin assignments and electrical compatibility still require verification.
 
 ## 1. Onboard Inventory
 
@@ -33,7 +33,7 @@ The GPIO counts are preliminary. The four-digit display uses shared segment line
 | Additional GPIO | Breakout of practically accessible unused FPGA I/O | Depends on FPGA and bank allocation | Supervisor direction |
 | Logic analyzer connection | Test points or signal header | Depends on selected signals | To be evaluated |
 
-A standard 12-pin Pmod connector provides eight signal contacts, two supply contacts and two ground contacts. Two teaching Pmods provide 16 signal lines. With four onboard LEDs, two Pmods can provide the remaining 12 independently controlled LED channels for the PWM Breathing LED project. This assumes suitable directly controlled LED modules.
+A standard 12-pin Pmod connector provides eight signal contacts, two supply contacts and two ground contacts. Two teaching Pmods provide 16 signal lines. With eight onboard LEDs, a suitable Pmod expansion module can provide eight additional LED channels for the PWM Breathing LED project. This requires compatible LED drivers and sufficient available I/O.
 
 The seven-segment expansion should also support projects requiring eight digits, potentially using multiple modules. The interface must allow students to implement display multiplexing where required by the laboratory exercise. An external display driver must not replace the intended HDL exercise without an appropriate teaching alternative.
 
@@ -45,10 +45,10 @@ Two connection options were evaluated.
 
 | Option | Connection | Teaching Pmod availability |
 |---|---|---|
-| A | Two 8-signal Pmod connectors for the illustrative 12-bit DDR transmitter interface | At least four Pmod connectors in total to leave two available for teaching |
+| A | Two 8-signal Pmod connectors for the selected 12-bit SDR video interface | At least four Pmod connectors in total to leave two available for teaching |
 | B | Dedicated video connector | At least two teaching Pmod connectors independent of video |
 
-The 12-bit DDR example uses 12 data lines, pixel clock, DE, HSYNC and VSYNC. Power, ground and any additional control connections must also be considered. The TI TFP410 is a reference candidate for DVI-compatible video through an HDMI connector. Direct generation of TMDS signals by the FPGA remains an alternative to an external transmitter and would require a separate electrical and timing assessment.
+The selected 12-bit SDR interface uses 12 data lines, pixel clock, DE, HSYNC and VSYNC. Power, ground and any additional control connections must also be considered. The removable DVI module may use a TFP410 or SiI164 transmitter. The exact installed device still requires confirmation. Direct generation of TMDS signals by the FPGA was also investigated as an alternative.
 
 The Pmod-based connection has been selected for the current design. The exact video transmitter and module configuration still require verification. Video timing, electrical compatibility, connector suitability, DDC, HPD, HDMI 5 V and signal integrity require further verification. A standard Pmod connector is not by itself evidence of high-speed video compatibility.
 
@@ -95,8 +95,8 @@ The following inventory retains the preliminary mapping of the DE1 laboratory ex
 | 2. Digital Stopwatch (Lap) | 8-digit seven-segment display, buttons | Display expansion and onboard buttons |
 | 3. Digital Safe | Switches, seven-segment display, buttons | Switch inputs, display module and onboard buttons |
 | 4. Seven-Segment Snake | 8-digit seven-segment display, buttons | Display expansion and onboard buttons |
-| 5. Alarm Clock | Seven-segment display, buttons, buzzer | Display module, onboard buttons and buzzer interface |
-| 6. Ultrasound HC-SR04 | HC-SR04 via Pmod, seven-segment display | Sensor adapter and display module |
+| 5. Alarm Clock | Seven-segment display, buttons, buzzer | Onboard display, buttons and buzzer interface |
+| 6. Ultrasound HC-SR04 | HC-SR04 via Pmod, seven-segment display | Sensor adapter and onboard display |
 
 This mapping describes the intended coverage of the available project assignments. It does not establish that the proposed hardware can already support every project. Exact module combinations, connector availability and electrical compatibility still need to be verified. The platform is not limited to these six projects.
 
@@ -105,7 +105,7 @@ This mapping describes the intended coverage of the available project assignment
 - [DE1 Verilog laboratory repository](https://github.com/tomas-fryza/verilog-examples)
 - [DE1 VHDL laboratory repository](https://github.com/tomas-fryza/vhdl-examples)
 - Verilog group project assignments for the 2025/26 academic year.
-- Supervisor feedback recorded through 22.11.2026.
+- Supervisor feedback recorded through 22.12.2026.
 - [Pmod Interface Specification 1.2.0](https://digilent.com/reference/_media/reference/pmod/pmod-interface-specification-1_2_0.pdf)
 - [TI TFP410 datasheet, SLDS145D](https://www.ti.com/lit/ds/symlink/tfp410.pdf)
 - [Platform Requirements](requirements/README.md)
