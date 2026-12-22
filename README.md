@@ -37,6 +37,7 @@ Existing complete development boards are used as reference designs, not as the f
 | [Discrete FPGA block diagram](hardware/diagrams/Discrete_FPGA_Architecture.png) | Preliminary custom PCB architecture |
 | [FPGA SoM block diagram](hardware/diagrams/FPGA_SoM_Architecture.png) | Preliminary custom carrier architecture |
 | [Datasheets](docs/datasheets/) | Collected manufacturer documentation |
+| [Bill of Materials](bom/FPGA_Carrier_BOM.xlsx) | Preliminary component list |
 
 ## Current Project Status
 
