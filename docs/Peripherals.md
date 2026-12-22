@@ -12,24 +12,24 @@ The main PCB is intended to provide basic peripherals for BPC-DE1 laboratory exe
 
 | Peripheral | Proposed quantity | Usage in DE1 | FPGA I/O | Status |
 |---|---|---|---:|---|
-| Standard LEDs | Approximately 4 | Logic exercises, counters, PWM | 4 | Confirmed direction |
-| Pushbuttons | 4 or 5 | Counters, debouncing, group projects | 4 or 5 | Onboard confirmed, quantity open |
-| Slide switches | 4 | Logic exercises, comparator, Digital Safe | 4 | Proposed, location open |
-| RGB LED | 1 | Additional colour and PWM exercises | 3 | Suggested |
-| Seven-segment display | 2 digits | Decoder, counter, multiplexing | 10 | Proposed for GPIO comparison only |
-| Buzzer | 1 | Alarm Clock | 1 | Suggested, with physical disconnect |
+| Standard LEDs | 8 | Logic exercises, counters, PWM | 8 | Schematic developed |
+| Pushbuttons | 5 | Counters, debouncing, group projects | 5 | Schematic developed |
+| Slide switches | 8 | Logic exercises, comparator, Digital Safe | 8 | Schematic developed |
+| RGB LED | 1 | Additional colour and PWM exercises | 3 | Circuit in progress |
+| Seven-segment display | 4 digits with central colon | Decoder, counter, multiplexing | 13 | Preliminary schematic |
+| Buzzer | 1 | Alarm Clock | 1 | Circuit in progress |
 
-The GPIO counts assume direct FPGA control. The two-digit display uses eight shared segment lines, including the decimal point, and two digit selection lines. Current limiting and suitable display drivers must be included in the electrical design. The onboard display is not a confirmed requirement.
+The GPIO counts are preliminary. The four-digit display uses shared segment lines and separate digit controls. The final display connections and current limiting must be verified before PCB design.
 
 ## 2. External Peripherals and Expansion
 
 | Peripheral or interface | Intended configuration | Signal lines | Status |
 |---|---|---|---|
-| LED expansion | Additional LED channels through Pmod, up to 12 with four onboard LEDs | 12 for direct control | External expansion confirmed, module selection open |
-| Seven-segment display | Approximately four digits per external module, preferably with decimal points and a central colon | Depends on display and driver | Recommended, final configuration open |
+| LED expansion | Additional LED channels through Pmod | Depends on module | External expansion confirmed, module selection open |
+| Seven-segment display | Additional display modules for projects requiring eight digits | Depends on display and driver | Expansion module selection open |
 | HC-SR04 ultrasonic sensor | External Pmod adapter | 2: Trigger and Echo | External connection confirmed, adapter design open |
 | Teaching Pmod connectors | At least 2 independent interfaces | 8 per standard 12-pin connector | Minimum confirmed, higher count proposed |
-| HDMI-compatible video | Removable video module via Pmod or a dedicated connector | 16 in the illustrative 12-bit DDR configuration | Function confirmed, implementation open |
+| HDMI-compatible video | Removable 12-bit DVI module through two Pmod connectors | 16 | Preliminary schematic developed |
 | Additional GPIO | Breakout of practically accessible unused FPGA I/O | Depends on FPGA and bank allocation | Supervisor direction |
 | Logic analyzer connection | Test points or signal header | Depends on selected signals | To be evaluated |
 
@@ -41,7 +41,7 @@ The HC-SR04 requires two signal lines from a Pmod interface. For a typical 5 V-p
 
 ### Removable Digital Video Module
 
-Two connection options are under consideration.
+Two connection options were evaluated.
 
 | Option | Connection | Teaching Pmod availability |
 |---|---|---|
@@ -50,11 +50,11 @@ Two connection options are under consideration.
 
 The 12-bit DDR example uses 12 data lines, pixel clock, DE, HSYNC and VSYNC. Power, ground and any additional control connections must also be considered. The TI TFP410 is a reference candidate for DVI-compatible video through an HDMI connector. Direct generation of TMDS signals by the FPGA remains an alternative to an external transmitter and would require a separate electrical and timing assessment.
 
-Neither connection option nor transmitter has been selected. The final configuration will be discussed with the supervisor. Video timing, electrical compatibility, connector suitability, DDC, HPD, HDMI 5 V and signal integrity require further verification. A standard Pmod connector is not by itself evidence of high-speed video compatibility.
+The Pmod-based connection has been selected for the current design. The exact video transmitter and module configuration still require verification. Video timing, electrical compatibility, connector suitability, DDC, HPD, HDMI 5 V and signal integrity require further verification. A standard Pmod connector is not by itself evidence of high-speed video compatibility.
 
 ## 3. Preliminary GPIO Budget
 
-The following configuration is used to compare FPGA and SoM candidates on the same basis. It is not the final peripheral inventory or a physical pin assignment.
+The following configuration was used during the initial comparison of FPGA and SoM candidates. It is retained as a reference and does not represent the current carrier board configuration.
 
 | Interface | FPGA I/O |
 |---|---:|
