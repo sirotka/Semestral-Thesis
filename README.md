@@ -6,7 +6,7 @@
 **Supervisor:** doc. Ing. Tomáš Frýza, Ph.D.  
 **Status:** FPGA module selected. Preliminary carrier PCB schematics developed in KiCad.
 
-The goal is to design a custom printed circuit board for teaching digital logic in BPC-DE1 laboratory exercises and group projects. Basic I/O components are located on the board, additional peripherals are connected via Pmod, and HDMI-compatible video output is provided by a removable module.
+The goal is to design a custom printed circuit board for teaching digital logic in BPC-DE1 laboratory exercises and group projects. Basic I/O components are located on the carrier board, additional peripherals can be connected via Pmod, and HDMI-compatible video output is planned through a removable module.
 
 ## Development Process
 
