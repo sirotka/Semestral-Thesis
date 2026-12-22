@@ -184,4 +184,4 @@ Narvi S7, Gowin GW1N-9 and the discrete Lattice ECP5-25 were considered during t
 
 The selected module still requires verification of its connector-to-FPGA pin mapping, voltage banks, educational interfaces, programming workflow and total implementation cost. The SoM and custom carrier architecture has been accepted for the current project. No complete carrier PCB or physical HDMI operation has been validated.
 
-Related documentation: [FPGA device comparison](FPGA_comparison.md), [platform requirements](../requirements/README.md), [peripherals](../Peripherals.md) and [architecture comparison](../architecture/architecture_comparison.md).
+Related documentation: [FPGA device comparison](FPGA_comparison.md), [platform requirements](../requirements/README.md), [peripherals](../peripherals.md) and [architecture comparison](../architecture/architecture_comparison.md).
