@@ -1,10 +1,10 @@
 # Comparison of Individual FPGA Chips
 
-Last updated: 30.11.2026
+Last updated: 22.12.2026
 
 This comparison covers individual FPGA chips for a custom educational PCB for BPC-DE1. The main criteria are logic resources, memory, clocking, usable I/O, configuration, toolchain, assembly complexity and cost. FPGA modules are compared separately in [FPGA module comparison](FPGA_modules_comparison.md).
 
-The comparison distinguishes dedicated hardware blocks from functions implemented in programmable logic. No FPGA has been selected yet.
+The comparison distinguishes dedicated hardware blocks from functions implemented in programmable logic. The current design uses the Lattice ECP5 FPGA on the MuseLab iCESugar-Pro module.
 
 ## 1. Logic, Memory, Arithmetic and I/O Resources
 
@@ -49,7 +49,7 @@ The logic cell, LUT, slice, LE and CPE counts are not directly equivalent. The I
 
 ## 4. Quantitative Assessment of Applicability to DE1
 
-The following example estimates the number of FPGA signals required for a possible configuration. It does not define the final peripheral counts or video interface.
+The following example was used to estimate the number of FPGA signals during the initial comparison. It does not represent the current carrier board configuration.
 
 | Function | Example I/O count |
 |---|---:|
@@ -60,9 +60,9 @@ The following example estimates the number of FPGA signals required for a possib
 | External 12-bit DDR video transmitter (data, pixel clock, DE, HSYNC, VSYNC) | 16 |
 | Total | 50 |
 
-An extended example with two additional digit selects, four switches, two UART signals, one buzzer signal and two optional video controls uses 61 I/O. The display location and exact number of digits remain open.
+An extended example with two additional digit selects, four switches, two UART signals, one buzzer signal and two optional video controls uses 61 I/O. The current design uses an onboard four-digit display with a central colon.
 
-The removable video module may connect through two additional Pmod ports or through a dedicated video connector in this 16-signal example. Both options remain under consideration until consultation with the supervisor. Direct FPGA-generated TMDS is another possible implementation that requires separate electrical and timing verification. The transmitter, connector and video mode have not been selected. Two educational Pmods must remain available when the video module is attached.
+The initial comparison considered two additional Pmod ports or a dedicated video connector for the removable video module. The current design uses two Pmod connectors for the removable 12-bit DVI module. Direct FPGA-generated TMDS was also considered as an alternative. The exact transmitter configuration and video timing still require verification. Two educational Pmods must remain available when the video module is attached.
 
 The table below compares nominal package I/O against the 50-signal example. It does not prove that the signals can be assigned simultaneously or that the selected I/O standards and video timing are supported.
 
@@ -107,7 +107,7 @@ Cyclone IV E. Pros: 2 PLLs, multipliers, M9K BRAM, Quartus documentation. Cons: 
 
 The proposed discrete FPGA shortlist includes the Gowin GW1N-LV9LQ144C6/I5 and Lattice LFE5U-25F-7TG144C. Both have QFP packages and nominal I/O capacity above the preliminary budget. Their complete pin assignments, supply design, programming interfaces and video timing still require verification. GateMate A1 and A2 remain alternatives, with additional level shifting and BGA assembly requirements. Other devices remain part of the comparison and have not been ruled out solely on price.
 
-The discrete FPGA approach will also be compared with the SoM and custom carrier approach before selecting the final architecture. See [architecture comparison](../architecture/architecture_comparison.md). No component or purchase has been approved.
+The discrete FPGA approach was compared with the SoM and custom carrier approach. The MuseLab iCESugar-Pro module was selected for the current design. See [architecture comparison](../architecture/architecture_comparison.md). Individual carrier components still require verification before purchase.
 
 ## 8. Manufacturer Documentation
 
