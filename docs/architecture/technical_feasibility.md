@@ -140,4 +140,4 @@ The collected documentation supported the comparison of two implementation archi
 | TFP410 | [Datasheet SLDS145D](https://www.ti.com/lit/ds/symlink/tfp410.pdf), [errata SLLZ030A](https://www.ti.com/lit/er/sllz030a/sllz030a.pdf), [layout notes SLLA135](https://www.ti.com/lit/an/slla135/slla135.pdf) |
 | Pmod | [Digilent Pmod Interface Specification 1.2.0](https://digilent.com/reference/_media/reference/pmod/pmod-interface-specification-1_2_0.pdf) |
 
-Related project documentation: [Architecture comparison](architecture_comparison.md), [FPGA comparison](../references/FPGA_comparison.md), [FPGA module comparison](../references/FPGA_modules_comparison.md), [peripheral requirements](../Peripherals.md) and [platform requirements](../requirements/README.md).
+Related project documentation: [Architecture comparison](architecture_comparison.md), [FPGA comparison](../references/FPGA_comparison.md), [FPGA module comparison](../references/FPGA_modules_comparison.md), [peripheral requirements](../peripherals.md) and [platform requirements](../requirements/README.md).
