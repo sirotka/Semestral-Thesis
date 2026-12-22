@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "31a57e5e-51ef-4f0b-92e6-a3c259a5ad12")
+	(uuid "dbe58572-6961-4d0b-9fb6-f914875c8356")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x14"
@@ -2368,7 +2368,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c8f6adf-fee6-4bb9-ad4c-959287a0b5b9")
-		(property "Reference" "R_SEG_G"
+		(property "Reference" "R_SEG_G1"
 			(at 157.48 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2430,7 +2430,7 @@
 		(instances
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/58953295-d7b8-4210-9d70-5e5423f7a42c"
-					(reference "R_SEG_G")
+					(reference "R_SEG_G1")
 					(unit 1)
 				)
 			)
@@ -2624,7 +2624,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "58e9a339-8000-43c2-857a-fb40459d76cf")
-		(property "Reference" "R_SEG_A"
+		(property "Reference" "R_SEG_A1"
 			(at 173.99 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2686,7 +2686,7 @@
 		(instances
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/58953295-d7b8-4210-9d70-5e5423f7a42c"
-					(reference "R_SEG_A")
+					(reference "R_SEG_A1")
 					(unit 1)
 				)
 			)
@@ -3072,7 +3072,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "998e432b-ea44-4d99-90c9-3bcbb0734b6f")
-		(property "Reference" "R_SEG_E"
+		(property "Reference" "R_SEG_E1"
 			(at 157.48 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3134,7 +3134,7 @@
 		(instances
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/58953295-d7b8-4210-9d70-5e5423f7a42c"
-					(reference "R_SEG_E")
+					(reference "R_SEG_E1")
 					(unit 1)
 				)
 			)
@@ -3152,7 +3152,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a909519-1701-4165-b38a-7761468f5feb")
-		(property "Reference" "R_SEG_C"
+		(property "Reference" "R_SEG_C1"
 			(at 181.61 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3214,7 +3214,7 @@
 		(instances
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/58953295-d7b8-4210-9d70-5e5423f7a42c"
-					(reference "R_SEG_C")
+					(reference "R_SEG_C1")
 					(unit 1)
 				)
 			)
@@ -3232,7 +3232,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9fcb90e2-657b-4ea7-bfcb-cf219ba6f8ee")
-		(property "Reference" "R_SEG_F"
+		(property "Reference" "R_SEG_F1"
 			(at 181.61 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3294,7 +3294,7 @@
 		(instances
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/58953295-d7b8-4210-9d70-5e5423f7a42c"
-					(reference "R_SEG_F")
+					(reference "R_SEG_F1")
 					(unit 1)
 				)
 			)
@@ -3470,7 +3470,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "abd7a977-e12a-44be-88da-5c9015bbbc2a")
-		(property "Reference" "R_SEG_B"
+		(property "Reference" "R_SEG_B1"
 			(at 173.99 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3532,7 +3532,7 @@
 		(instances
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/58953295-d7b8-4210-9d70-5e5423f7a42c"
-					(reference "R_SEG_B")
+					(reference "R_SEG_B1")
 					(unit 1)
 				)
 			)
@@ -3628,7 +3628,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b822f8dc-55e4-4b72-b756-9ded0f013c14")
-		(property "Reference" "R_SEG_DP"
+		(property "Reference" "R_SEG_DP1"
 			(at 173.99 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3690,7 +3690,7 @@
 		(instances
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/58953295-d7b8-4210-9d70-5e5423f7a42c"
-					(reference "R_SEG_DP")
+					(reference "R_SEG_DP1")
 					(unit 1)
 				)
 			)
@@ -3868,7 +3868,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c57d1899-1af3-4a70-8cac-eadfa359054e")
-		(property "Reference" "R_SEG_D"
+		(property "Reference" "R_SEG_D1"
 			(at 165.1 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3930,7 +3930,7 @@
 		(instances
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/58953295-d7b8-4210-9d70-5e5423f7a42c"
-					(reference "R_SEG_D")
+					(reference "R_SEG_D1")
 					(unit 1)
 				)
 			)

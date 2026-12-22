@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "161d6d6a-42c0-4367-a9bd-cf0c34865256")
+	(uuid "6f178133-beab-41df-8cf5-961644e6b190")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Device:R"

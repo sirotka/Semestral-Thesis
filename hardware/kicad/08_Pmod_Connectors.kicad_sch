@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "6c1dd1b4-b459-43d3-b951-ae5db0df561a")
+	(uuid "98b45d78-7b1e-48cc-85a3-b45f0b03cbd1")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_02x06_Odd_Even"
@@ -1101,7 +1101,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2682f1a8-9d09-4216-8200-238b57ef854d")
-		(property "Reference" "JB"
+		(property "Reference" "JB1"
 			(at 172.72 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1193,7 +1193,7 @@
 		(instances
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/27b016cb-b0ee-407a-9414-1a4428be0405"
-					(reference "JB")
+					(reference "JB1")
 					(unit 1)
 				)
 			)
@@ -1211,7 +1211,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3af683f6-54c3-4119-b484-68565e6cd18a")
-		(property "Reference" "JA"
+		(property "Reference" "JA1"
 			(at 124.46 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1303,7 +1303,7 @@
 		(instances
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/27b016cb-b0ee-407a-9414-1a4428be0405"
-					(reference "JA")
+					(reference "JA1")
 					(unit 1)
 				)
 			)

@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "d8130ca0-d3d9-44ba-aef3-67c65cfff0a5")
+	(uuid "9e2a7c02-60bf-40a5-b9ba-f27678180d12")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Device:LED"
