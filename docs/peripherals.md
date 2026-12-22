@@ -10,7 +10,7 @@ The main PCB is intended to provide basic peripherals for BPC-DE1 laboratory exe
 
 ## 1. Onboard Inventory
 
-| Peripheral | Proposed quantity | Usage in DE1 | FPGA I/O | Status |
+| Peripheral | Quantity | Usage in DE1 | FPGA I/O | Status |
 |---|---|---|---:|---|
 | Standard LEDs | 8 | Logic exercises, counters, PWM | 8 | Schematic developed |
 | Pushbuttons | 5 | Counters, debouncing, group projects | 5 | Schematic developed |
