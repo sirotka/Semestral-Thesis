@@ -41,7 +41,7 @@ The main board should contain only the basic peripherals needed for the initial 
 
 The expansion system should support exercises requiring 16 individually controlled LEDs and projects using up to eight seven-segment digits. These resources do not all need to be permanently installed on the main board. The exact peripheral configuration and module connections remain open.
 
-The laboratory and group project inventory is available in [Peripheral Requirements](../Peripherals.md).
+The laboratory and group project inventory is available in [Peripheral Requirements](../peripherals.md).
 
 ## 4. Expansion and Electrical Requirements
 
