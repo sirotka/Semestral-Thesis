@@ -4,7 +4,7 @@
 **University:** Brno University of Technology (BUT), Faculty of Electrical Engineering and Communication (FEEC)  
 **Course:** BPC-DE1  
 **Supervisor:** doc. Ing. Tomáš Frýza, Ph.D.  
-**Status:** Preliminary hardware research completed; architecture selection and detailed feasibility verification pending.
+**Status:** FPGA module selected. Preliminary carrier PCB schematics developed in KiCad.
 
 The goal is to design a custom printed circuit board for teaching digital logic in BPC-DE1 laboratory exercises and group projects. Basic I/O components are located on the board, additional peripherals are connected via Pmod, and HDMI-compatible video output is provided by a removable module.
 
@@ -12,18 +12,18 @@ The goal is to design a custom printed circuit board for teaching digital logic 
 
 We began work on the platform by researching existing FPGAs and FPGA modules (SoMs). For comparison, we examined their hardware resources, the number of available GPIO pins, form factors, support for development tools, cost, and the availability of components.
 
-The next step was to analyze two implementation options: developing our own printed circuit board with a separate FPGA chip or using a ready-made FPGA module on a specially designed carrier PCB. For both options, we are investigating the specifics of power supply, programming, peripheral connectivity, and pin accessibility.
+The next step was to analyze two implementation options: developing our own printed circuit board with a separate FPGA chip or using a ready-made FPGA module on a specially designed carrier PCB. For both options, we are investigating the specifics of power supply, programming, peripheral connectivity, and pin accessibility. After consulting the project supervisor, we selected the MuseLab iCESugar-Pro FPGA module and a custom carrier PCB for further development.
 
 At the same time, the placement and distribution of the educational peripherals are being worked out. The main board is intended to house only the most essential components, while additional LEDs, seven-segment displays, and sensors will be connected via removable modules. Special attention is being paid to the Pmod interfaces: at least two connectors must remain available for educational tasks even when the video module is connected.
 
-At this stage, we are continuing to compare hardware solutions. Following the selection of an FPGA or module in consultation with the project supervisor, we can proceed to the detailed pin assignment, schematic development, and PCB design in KiCad.
+At this stage, preliminary carrier PCB schematics have been developed in KiCad, including power supplies, basic I/O peripherals, and Pmod/video interfaces. Component selection and electrical verification are ongoing, while PCB layout is the next development step.
 
 ## Architecture Options
 
 - **Option A:** Discrete FPGA mounted directly on a custom educational PCB.
-- **Option B:** FPGA system-on-module (SoM) mounted on a custom educational carrier PCB, subject to supervisor approval.
+- **Option B:** FPGA system-on-module (SoM) mounted on a custom educational carrier PCB. This option was selected using the MuseLab iCESugar-Pro module.
 
-Existing complete development boards are used as reference designs, not as the final implementation. Two connection options are under consideration for the removable video module: Pmod connectors and a dedicated video connector. The final configuration will be discussed with the supervisor. The final video implementation, electrical compatibility and timing still require verification.
+Existing complete development boards are used as reference designs, not as the final implementation. Two connection options are under consideration for the removable video module: Pmod connectors and a dedicated video connector. The Pmod-based video connection has been selected for the current design. The final video implementation, electrical compatibility and timing still require verification.
 
 ## Project Documentation
 
@@ -40,4 +40,4 @@ Existing complete development boards are used as reference designs, not as the f
 
 ## Current Project Status
 
-The initial market survey and candidate screening have been completed. The proposed candidate group includes Gowin GW1N-9, Lattice ECP5-25 and Numato Narvi S7. No final FPGA, SoM or video transmitter has been selected. Pin allocation, bank voltages, video timing, component availability and the full implementation cost remain subject to verification. The repository does not yet contain a completed schematic, PCB layout or hardware verification results.
+The initial market survey, candidate screening, and architecture selection have been completed. The selected platform uses the MuseLab iCESugar-Pro FPGA module with a custom carrier PCB. Preliminary KiCad schematics and a component list have been prepared. Final pin assignments, electrical compatibility, video timing, component footprints, and PCB layout still require verification. The board has not yet been manufactured or tested.
