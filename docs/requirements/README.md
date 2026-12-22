@@ -52,7 +52,7 @@ The laboratory and group project inventory is available in [Peripheral Requireme
 - An additional external power input and connections for a logic analyzer should be considered.
 - The video interface requires separate verification of timing, signal levels, connector suitability and signal integrity.
 
-The final number of expansion connectors, pin assignments, supply voltages and supported video modes will be determined during hardware design. Two connection options for the removable video module are under consideration: Pmod connectors and a dedicated video connector. The final configuration will be discussed with the supervisor.
+The final number of expansion connectors, pin assignments, supply voltages and supported video modes will be determined during hardware design. The current design uses two Pmod connectors for the removable video module. Electrical compatibility and timing still require verification.
 
 ## 5. Hardware Architecture
 
@@ -63,7 +63,7 @@ Two implementation options were evaluated:
 
 Both options must provide the necessary educational peripherals, expansion interfaces, power supply, clock and programming facilities. The module-based option should use a mechanically suitable connector for repeated use in teaching laboratories.
 
-This option was sThe MuseLab iCESugar-Pro module with a Lattice ECP5 FPGA has been selected for the custom carrier PCB.elected using the MuseLab iCESugar-Pro module. The alternatives are described in [Architecture Comparison](../architecture/architecture_comparison.md).
+The MuseLab iCESugar-Pro module with a Lattice ECP5 FPGA has been selected for the custom carrier PCB. The alternatives are described in [Architecture Comparison](../architecture/architecture_comparison.md).
 
 ## 6. FPGA Selection and Development Tools
 
@@ -83,10 +83,10 @@ Device and module research is documented in [FPGA Comparison](../references/FPGA
 
 ## 7. Open Design Decisions
 
-- Exact number and placement of buttons, switches, displays and expansion connectors.
-- Physical pin assignment and I/O bank voltage configuration.
-- Video transmitter, video connector and supported video modes.
-- Power supply, programming interface and measurement connections.
+- Placement and mechanical compatibility of onboard peripherals and expansion connectors.
+- Physical pin assignment and I/O bank voltage verification.
+- Video module configuration, electrical compatibility and supported video modes.
+- Power supply protection, programming compatibility and measurement connections.
 - Verification of the development toolchain and estimated manufacturing cost.
 
 ## 8. Sources
