@@ -4,7 +4,7 @@ Project: FPGA Development Platform for Digital Systems Education
 
 Course: BPC-DE1, VUT FEKT
 
-Last updated: 30.11.2026
+Last updated: 22.12.2026
 
 ## 1. Educational Scope
 
@@ -18,7 +18,7 @@ The semester project focuses on the design of a new educational PCB. Manufacturi
 |---|---|---|
 | REQ-01 | Support DE1 laboratory exercises and group projects. | Confirmed |
 | REQ-02 | Design a new educational PCB. Existing complete development boards are reference designs only. | Confirmed scope |
-| REQ-03 | Include eight LEDs, eight switches, five pushbuttons, and a four-digit seven-segment display on the main board. | Confirmed |
+| REQ-03 | Include eight LEDs, eight switches, five pushbuttons, and a four-digit seven-segment display with a central colon on the main board. | Confirmed |
 | REQ-04 | Provide at least two usable Pmod interfaces. | Confirmed |
 | REQ-05 | Connect additional LEDs, the HC-SR04 sensor and other nonessential peripherals through removable modules. | Confirmed direction |
 | REQ-06 | Provide detachable HDMI-compatible video output. VGA is not required. | Confirmed, implementation open |
