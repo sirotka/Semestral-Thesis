@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "bb2fbe6b-e6d5-4ed4-bef4-a04545953e60")
+	(uuid "161d6d6a-42c0-4367-a9bd-cf0c34865256")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Device:R"
@@ -857,7 +857,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPDT"
+		(property "Value" "JS102011SCQN"
 			(at 69.85 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -940,7 +940,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPDT"
+		(property "Value" "JS102011SCQN"
 			(at 69.85 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1023,7 +1023,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPDT"
+		(property "Value" "JS102011SCQN"
 			(at 69.85 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1425,7 +1425,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPDT"
+		(property "Value" "JS102011SCQN"
 			(at 69.85 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1747,7 +1747,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPDT"
+		(property "Value" "JS102011SCQN"
 			(at 69.85 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2148,7 +2148,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPDT"
+		(property "Value" "JS102011SCQN"
 			(at 69.85 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2390,7 +2390,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPDT"
+		(property "Value" "JS102011SCQN"
 			(at 69.85 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2552,7 +2552,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPDT"
+		(property "Value" "JS102011SCQN"
 			(at 69.85 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)

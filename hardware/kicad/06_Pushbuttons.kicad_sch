@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "e7cae6c9-55f7-4c9b-a81e-86c311e22b00")
+	(uuid "6fa1b407-6096-41a2-ba8b-c7c18d50a51d")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Device:R"
@@ -825,7 +825,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "PTS645SK43SMTR92_LFS"
 			(at 200.66 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1065,7 +1065,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "PTS645SK43SMTR92_LFS"
 			(at 146.05 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1145,7 +1145,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "PTS645SK43SMTR92_LFS"
 			(at 91.44 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1304,7 +1304,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "PTS645SK43SMTR92_LFS"
 			(at 146.05 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1782,7 +1782,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "PTS645SK43SMTR92_LFS"
 			(at 146.05 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)

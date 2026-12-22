@@ -430,7 +430,7 @@
         "uuid": "dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-49,C1-7,D1-8,J1-2,L1,R1-31,SW1-13,U1-2",
+    "used_designators": "#FLG1-2,#PWR1-60,C1-7,D1-8,J1-4,JA1,J_DIV2,L1,Q1-4,R1-39,R_SEG_E1-7,SW1-13,U1-2",
     "variants": []
   },
   "sheets": [
@@ -461,6 +461,22 @@
     [
       "1fa11921-10bd-431f-8123-73074dc341ff",
       "Pushbuttons"
+    ],
+    [
+      "58953295-d7b8-4210-9d70-5e5423f7a42c",
+      "Seven Segment Display"
+    ],
+    [
+      "27b016cb-b0ee-407a-9414-1a4428be0405",
+      "Pmod Connectors"
+    ],
+    [
+      "24539eb2-b05c-485c-b5f9-09847e7f8f68",
+      "DVI12 Video"
+    ],
+    [
+      "fa652a27-d957-4b47-9df2-d258af8a74fc",
+      "RGB and Buzzer"
     ]
   ],
   "text_variables": {},

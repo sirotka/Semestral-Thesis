@@ -6,8 +6,8 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
-		(at 152.4 71.12)
-		(size 90.17 39.37)
+		(at 185.42 21.59)
+		(size 48.26 40.64)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -22,7 +22,7 @@
 		)
 		(uuid "1d6c8797-b4cb-4f46-b33c-b5eb6ba34770")
 		(property "Sheetname" "Power 3V3"
-			(at 152.4 70.4084 0)
+			(at 185.42 20.8784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +33,7 @@
 			)
 		)
 		(property "Sheetfile" "03_Power_3V3.kicad_sch"
-			(at 152.4 111.0746 0)
+			(at 185.42 62.8146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52,8 +52,8 @@
 		)
 	)
 	(sheet
-		(at 152.4 120.65)
-		(size 90.17 36.83)
+		(at 151.13 72.39)
+		(size 48.26 40.64)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -68,7 +68,7 @@
 		)
 		(uuid "1fa11921-10bd-431f-8123-73074dc341ff")
 		(property "Sheetname" "Pushbuttons"
-			(at 152.4 119.9384 0)
+			(at 151.13 71.6784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79,7 +79,7 @@
 			)
 		)
 		(property "Sheetfile" "06_Pushbuttons.kicad_sch"
-			(at 152.4 158.0646 0)
+			(at 151.13 113.6146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -98,8 +98,100 @@
 		)
 	)
 	(sheet
-		(at 152.4 20.32)
-		(size 91.44 40.64)
+		(at 87.63 124.46)
+		(size 48.26 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "24539eb2-b05c-485c-b5f9-09847e7f8f68")
+		(property "Sheetname" "DVI12 Video"
+			(at 87.63 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "09_DVI12_Video.kicad_sch"
+			(at 87.63 165.6846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 124.46)
+		(size 48.26 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "27b016cb-b0ee-407a-9414-1a4428be0405")
+		(property "Sheetname" "Pmod Connectors"
+			(at 22.86 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "08_Pmod_Connectors.kicad_sch"
+			(at 22.86 165.6846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 72.39)
+		(size 48.26 40.64)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -114,7 +206,7 @@
 		)
 		(uuid "3d6552c2-34ab-4292-9d87-57ad196a715a")
 		(property "Sheetname" "LED Indicators"
-			(at 152.4 19.6084 0)
+			(at 22.86 71.6784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -125,7 +217,7 @@
 			)
 		)
 		(property "Sheetfile" "04_LED_Indicators.kicad_sch"
-			(at 152.4 61.5446 0)
+			(at 22.86 113.6146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -144,8 +236,8 @@
 		)
 	)
 	(sheet
-		(at 53.34 20.32)
-		(size 90.17 40.64)
+		(at 53.34 21.59)
+		(size 48.26 40.64)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -160,7 +252,7 @@
 		)
 		(uuid "53fb92c4-a608-4ddf-8d2b-f9d741fc2462")
 		(property "Sheetname" "SO-DIMM Interface"
-			(at 53.34 19.6084 0)
+			(at 53.34 20.8784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -171,7 +263,7 @@
 			)
 		)
 		(property "Sheetfile" "01_SODIMM_Interface.kicad_sch"
-			(at 53.34 61.5446 0)
+			(at 53.34 62.8146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -190,8 +282,54 @@
 		)
 	)
 	(sheet
-		(at 53.34 71.12)
-		(size 90.17 39.37)
+		(at 214.63 72.39)
+		(size 48.26 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "58953295-d7b8-4210-9d70-5e5423f7a42c")
+		(property "Sheetname" "Seven Segment Display"
+			(at 214.63 71.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "07_SevenSegment.kicad_sch"
+			(at 214.63 113.6146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 119.38 21.59)
+		(size 48.26 40.64)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -206,7 +344,7 @@
 		)
 		(uuid "82b5451a-e6ad-4ec9-a913-fd7b61ac9151")
 		(property "Sheetname" "Power 5V"
-			(at 53.34 70.4084 0)
+			(at 119.38 20.8784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -217,7 +355,7 @@
 			)
 		)
 		(property "Sheetfile" "02_Power_5V.kicad_sch"
-			(at 53.34 111.0746 0)
+			(at 119.38 62.8146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -236,8 +374,8 @@
 		)
 	)
 	(sheet
-		(at 53.34 120.65)
-		(size 90.17 36.83)
+		(at 87.63 72.39)
+		(size 48.26 40.64)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -252,7 +390,7 @@
 		)
 		(uuid "a5b448be-353f-4225-b3f4-2880548a08be")
 		(property "Sheetname" "Switch Inputs"
-			(at 53.34 119.9384 0)
+			(at 87.63 71.6784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -263,7 +401,7 @@
 			)
 		)
 		(property "Sheetfile" "05_Switch_Inputs.kicad_sch"
-			(at 53.34 158.0646 0)
+			(at 87.63 113.6146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -277,6 +415,52 @@
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc"
 					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 151.13 124.46)
+		(size 48.26 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fa652a27-d957-4b47-9df2-d258af8a74fc")
+		(property "Sheetname" "RGB and Buzzer"
+			(at 151.13 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "10_RGB_Buzzer.kicad_sch"
+			(at 151.13 165.6846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc"
+					(page "11")
 				)
 			)
 		)
