@@ -1,8 +1,8 @@
 # Technical Feasibility Analysis
 
-Last updated: 30.11.2026
+Last updated: 22.12.2026
 
-Research status: Preliminary evaluation. Architecture and component selection are open.
+Research status: Initial evaluation completed. SoM architecture selected, hardware verification in progress.
 
 This document summarizes the technical screening of FPGA devices and modules for a custom educational platform for BPC-DE1. The analysis considers laboratory exercises, group projects, modular peripherals and removable digital video output. Its purpose is to identify candidates for further design work and discussion with the supervisor, not to establish that a complete implementation has been verified.
 
@@ -23,7 +23,7 @@ Manufacturer specifications establish device capabilities. They do not establish
 
 ## 2. GPIO feasibility model
 
-A common example is used to compare both board architectures. It assumes four LEDs, four pushbuttons, a directly multiplexed two-digit display, two teaching Pmods and an external transmitter with a 12-bit DDR video input.
+A common example was used during the initial comparison of both board architectures. It assumes four LEDs, four pushbuttons, a directly multiplexed two-digit display, two teaching Pmods and an external transmitter with a 12-bit DDR video input. This example does not represent the current carrier configuration.
 
 | Function | FPGA I/O |
 |---|---:|
@@ -60,7 +60,7 @@ These examples are not fixed peripheral requirements. They are logical signal bu
 | Cologne Chip GateMate A1/A2 | Up to 162 chip-level GPIO in FBGA324 | Large nominal I/O capacity and open-source development tools | BGA assembly and level translation for 3.3 V teaching peripherals | Alternative |
 | Trenz TEG2000 | 116 native-bank GPIO and six level-shifted 3.3 V signals in the module-family documentation | Assembled GateMate module with documented interfaces | Assembly-specific signal mapping, level translation and carrier design | Alternative |
 
-The three proposed candidates form an unranked shortlist for discussion. The reserve and additional alternatives have not been rejected. The I/O figures in this table describe different categories of resources and cannot be treated as directly interchangeable counts of usable 3.3 V GPIO.
+These candidates formed the initial shortlist for discussion. The reserve and additional alternatives remain documented for comparison. The I/O figures in this table describe different categories of resources and cannot be treated as directly interchangeable counts of usable 3.3 V GPIO.
 
 ### 3.1. Discrete FPGA candidates
 
@@ -82,14 +82,16 @@ For TEG2000, the examined schematic assembly is TEG2000-01-A1I-1A. Its native ba
 
 ## 4. Removable video interface
 
-The platform requires removable HDMI-compatible video output. Two connector options remain under consideration for either PCB architecture.
+The MuseLab iCESugar-Pro module with a Lattice ECP5 FPGA was subsequently selected for the custom carrier PCB. Its SO-DIMM pin mapping, power connections and mechanical compatibility still require verification.
+
+The platform requires removable HDMI-compatible video output. Two connector options were evaluated during the initial research.
 
 | Connection option | Video signals in the 12-bit DDR example | Teaching Pmods remaining | Total Pmod connectors in this example |
 |---|---:|---|---:|
 | Two Pmod connectors for the video module | 16 | At least 2 | At least 4 |
 | Dedicated video connector | 16 | At least 2 | At least 2 |
 
-The connector choice is separate from the method used to generate the video signal. Neither the connector nor the video generation method has been selected. The standard Pmod specification alone does not demonstrate that a particular video implementation meets its electrical and timing requirements.
+The current design uses two Pmod connectors for the removable 12-bit DVI module. The exact transmitter configuration and video timing still require verification. The standard Pmod specification alone does not demonstrate that a particular video implementation meets its electrical and timing requirements.
 
 ### 4.1. External digital video transmitter
 
@@ -112,18 +114,18 @@ For either generation method, the video path requires consideration of DDC/EDID,
 | Manufacturer documentation for the proposed candidates | Collected for preliminary evaluation |
 | Complete package or connector pin assignment | Open |
 | Simultaneous availability of required signals and compatible bank voltages | Open |
-| Video connection and generation method | Open |
+| Video connection and generation method | Dual-Pmod DVI interface selected, electrical verification open |
 | Video timing and electrical validation | Open |
-| Carrier connector and mechanical design | Open where applicable |
+| Carrier connector and mechanical design | SO-DIMM interface selected, mating socket verification open |
 | Reproducible synthesis, place and route, and programming | Open for the final target |
 | Complete board cost, assembly quotation and procurement | Open |
-| Supervisor review and final architecture selection | Open |
+| Supervisor review and final architecture selection | SoM architecture selected, detailed design verification ongoing |
 
 The first detailed design task after the architecture discussion is to prepare a pin-level table with the FPGA pin or module contact, bank, supply voltage, signal function and configuration or clock restrictions. A suitable constraints file and timing analysis can then be developed. The semester deliverable is the hardware design. No manufactured PCB or hardware test result is claimed in this document.
 
 ## 6. Preliminary conclusion
 
-The collected documentation supports further evaluation of two implementation architectures: a discrete FPGA on a custom educational PCB and an FPGA SoM on a custom carrier. The proposed candidate group is suitable for supervisor discussion, but no final choice can be justified by nominal GPIO counts alone. The acceptance of the SoM architecture, the video interface and the development toolchain should be clarified before completing the detailed schematic. Complete development boards are used only as reference designs.
+The collected documentation supported the comparison of two implementation architectures: a discrete FPGA on a custom educational PCB and an FPGA SoM on a custom carrier. Following the evaluation and supervisor consultation, the MuseLab iCESugar-Pro module was selected for the current design. Preliminary carrier schematics have been developed in KiCad. Electrical compatibility, pin assignments, video timing and PCB layout still require verification. Complete development boards are used only as reference designs.
 
 ## 7. Technical sources
 
