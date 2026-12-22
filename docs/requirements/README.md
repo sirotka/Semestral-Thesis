@@ -94,5 +94,5 @@ Device and module research is documented in [FPGA Comparison](../references/FPGA
 - [DE1 Verilog laboratory repository](https://github.com/tomas-fryza/verilog-examples)
 - [DE1 VHDL laboratory repository](https://github.com/tomas-fryza/vhdl-examples)
 - Verilog group project assignments for the 2025/26 academic year.
-- Supervisor consultations and project requirements recorded through 22.11.2026.
+- Supervisor consultations and project requirements recorded through 22.12.2026.
 - Project technical feasibility checkpoint, 23.11.2026.
