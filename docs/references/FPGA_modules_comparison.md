@@ -69,7 +69,7 @@ Sechzig ML1. Pros: ECP5-45F FPGA, compact 60-pin edge connector, open design fil
 
 Sechzig ML2. Pros: ECP5-45F FPGA, compact edge connection, published design files and an open-source HDL workflow. Cons: the connector has limited contacts for user signals and the peripheral mapping depends on the ML2 revision. Power and service contacts cannot be counted as GPIOs.
 
-iCESugar-Pro. Pros: 106 GPIOs according to the project documentation, 32 MB SDRAM, 32 MB SPI Flash, onboard iCELink programmer, USB-C and an open-source HDL toolchain. Cons: The SO-DIMM 200 connector requires a socket and suitable retention. The supervisor has expressed a preference against SO-DIMM for laboratory use. The final pin mapping must respect the module's I/O banks.
+iCESugar-Pro. Pros: 106 exposed FPGA signal connections according to the module documentation, 32 MB SDRAM, 32 MB SPI Flash, onboard iCELink programmer, USB-C and an open-source HDL toolchain. Cons: The SO-DIMM 200 connector requires a compatible socket and suitable retention. The final pin mapping must respect reserved signals and the module's I/O banks.
 
 SoldierCrab R3. Pros: ECP5-25F, compact M.2 E-key connection and published source materials. Cons: 47 GPIOs are fewer than the 50 independent signals in the base design budget. A different peripheral or video architecture could reduce this demand.
 
