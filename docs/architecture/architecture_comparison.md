@@ -1,6 +1,6 @@
 # Comparison of FPGA Platform Architectures
 
-This section examines two options for a custom printed circuit board (PCB) for the BPC-DE1 educational projects. In the first option, the FPGA is mounted directly onto the board. In the second option, a ready-made FPGA module (SoM) is mounted on a specially designed carrier PCB.
+This section examines two options for a custom printed circuit board (PCB) for the BPC-DE1 educational projects. In the first option, the FPGA is mounted directly onto the board. In the second option, a ready-made FPGA module (SoM) is mounted on a specially designed carrier PCB. The SoM-based architecture was selected for the current design using the MuseLab iCESugar-Pro module.
 
 ## 1. Hardware Components
 
@@ -20,7 +20,7 @@ This section examines two options for a custom printed circuit board (PCB) for t
 
 ## 2. GPIO and Video Output Connection
 
-For comparison, the same set of educational peripherals is considered, featuring a separate interface to the TFP410 external video transmitter.
+For the initial comparison, the same set of educational peripherals was considered, including a separate interface to an external video transmitter.
 
 | Interface | Number of FPGA I/O |
 |---|---:|
@@ -33,7 +33,7 @@ For comparison, the same set of educational peripherals is considered, featuring
 
 For Option A, the number of available signals is determined by the FPGA package, the assignment of dedicated pins, and the distribution across banks. For Option B, the SoM connector pins and signals already in use on the module are also taken into account. The number of physical connector pins is not equal to the number of available GPIOs.
 
-The video module is connected separately from the two educational Pmods. The TFP410 transmitter is considered an option for converting parallel digital video signals to TMDS. An audio path is not provided.
+The current design uses two Pmod connectors for the removable 12-bit DVI video module. At least two additional Pmods must remain available for teaching. An audio path is not provided.
 
 ## 3. Impact of FPGA Internal Blocks
 
@@ -57,6 +57,8 @@ The video module is connected separately from the two educational Pmods. The TFP
 | Numato Narvi S7 | B | The manufacturer specifies 130 I/Os. In the V2.0 schematic, banks 14, 15, 16, and 35 have a VCCO of 3.3 V, while bank 34 has a VCCO of 1.5 V | Multi-pin connectors | Spartan-7, USB-JTAG, configuration, and power on the module |
 | Trenz TE0712-03-42I36-A | B | I/O distribution and bank availability are determined by the schematic for this build. Part of the VCCIO is supplied from the carrier | Three Samtec LSHM Board-to-Board Connectors | Artix-7, DDR3, and Si5338 programmable clock generator |
 | Trenz TEG2000-01-A1I-1A | B | Up to 116 native I/O pins according to the module documentation. Main logic levels are below 3.3 V; some lines have level shifters | Two Board-to-Board Connectors | GateMate A1, 16 MB QSPI Flash, 8 level-shifted I/O at 3.3 V |
+
+The MuseLab iCESugar-Pro module with a Lattice ECP5 FPGA was selected for the carrier board. The other candidates remain part of the initial comparison.
 
 ## 5. Advantages and Limitations
 
