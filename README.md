@@ -14,7 +14,7 @@ We began work on the platform by researching existing FPGAs and FPGA modules (So
 
 The next step was to analyze two implementation options: developing our own printed circuit board with a separate FPGA chip or using a ready-made FPGA module on a specially designed carrier PCB. For both options, we are investigating the specifics of power supply, programming, peripheral connectivity, and pin accessibility. After consulting the project supervisor, we selected the MuseLab iCESugar-Pro FPGA module and a custom carrier PCB for further development.
 
-At the same time, the placement and distribution of the educational peripherals are being worked out. The main board is intended to house only the most essential components, while additional LEDs, seven-segment displays, and sensors will be connected via removable modules. Special attention is being paid to the Pmod interfaces: at least two connectors must remain available for educational tasks even when the video module is connected.
+At the same time, the placement and distribution of the educational peripherals are being worked out. The main board is intended to house the essential components, including LEDs, switches, pushbuttons, and a four-digit display, while additional peripherals can be connected via removable modules. Special attention is being paid to the Pmod interfaces: at least two connectors must remain available for educational tasks even when the video module is connected.
 
 At this stage, preliminary carrier PCB schematics have been developed in KiCad, including power supplies, basic I/O peripherals, and Pmod/video interfaces. Component selection and electrical verification are ongoing, while PCB layout is the next development step.
 
@@ -23,7 +23,7 @@ At this stage, preliminary carrier PCB schematics have been developed in KiCad, 
 - **Option A:** Discrete FPGA mounted directly on a custom educational PCB.
 - **Option B:** FPGA system-on-module (SoM) mounted on a custom educational carrier PCB. This option was selected using the MuseLab iCESugar-Pro module.
 
-Existing complete development boards are used as reference designs, not as the final implementation. Two connection options are under consideration for the removable video module: Pmod connectors and a dedicated video connector. The Pmod-based video connection has been selected for the current design. The final video implementation, electrical compatibility and timing still require verification.
+Existing complete development boards are used as reference designs, not as the final implementation. Two connection options were considered for the removable video module: Pmod connectors and a dedicated video connector. The Pmod-based video connection has been selected for the current design. The final video implementation, electrical compatibility and timing still require verification.
 
 ## Project Documentation
 
