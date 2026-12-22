@@ -1,6 +1,6 @@
 # Reference Designs
 
-Last updated: 30.11.2026
+Last updated: 22.12.2026
 
 This document lists the main technical sources used in the preliminary research of the FPGA educational platform for BPC-DE1. Manufacturer documentation is used for device specifications, pin assignments and electrical limits. Existing hardware projects are used to study implementation methods. Supplier listings are used separately for cost and availability comparisons.
 
@@ -54,7 +54,7 @@ Additional module families and product links are listed in the [FPGA module comp
 | [1BitSquared Pmod Digital Video Interface](https://1bitsquared.de/products/pmod-digital-video-interface) and [hardware repository](https://codeberg.org/icebreaker-fpga/icebreaker-pmod) | Example of an external digital video transmitter connected through two Pmods |
 | [Machdyne DDMI](https://github.com/machdyne/ddmi/) | Digital video expansion reference |
 
-These sources support the investigation of removable video modules. Neither Pmod nor a dedicated video connector has been selected for the final board. The TFP410 is a reference transmitter candidate, not an approved component. Its documented video capability does not establish full HDMI compliance or successful operation of the proposed PCB.
+These sources were used to evaluate removable video modules. The current design uses the 1BitSquared 12-bit DVI module connected through two Pmod connectors. The TFP410 is one possible transmitter used on this module, but the exact installed device is not confirmed. Its documented video capability does not establish full HDMI compliance or successful operation of the proposed PCB.
 
 ## 5. Existing hardware reference designs
 
