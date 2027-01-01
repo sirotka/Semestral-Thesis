@@ -2,7 +2,9 @@
 
 Last updated: 22.12.2026
 
-Research status: Initial evaluation completed. SoM architecture selected, hardware verification in progress.
+Research status: Initial technical evaluation completed. SoM architecture selected.
+
+Subsequent engineering results and remaining implementation limitations are documented in [Engineering Verification](../../testing/engineering_verification.md).
 
 This document summarizes the technical screening of FPGA devices and modules for a custom educational platform for BPC-DE1. The analysis considers laboratory exercises, group projects, modular peripherals and removable digital video output. Its purpose is to identify candidates for further design work and discussion with the supervisor, not to establish that a complete implementation has been verified.
 
