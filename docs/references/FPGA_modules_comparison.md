@@ -174,7 +174,7 @@ Both options require electrical and timing verification. Standard Pmod connector
 
 | Module | Research status | Remaining checks |
 | --- | --- | --- |
-| MuseLab iCESugar-Pro | Selected module for the custom carrier PCB | Verify the exact module revision, SO-DIMM connector, power supply and pin assignments |
+| MuseLab iCESugar-Pro | Selected module for the custom carrier PCB | Physical module revision, mechanical compatibility and hardware validation pending |
 | Numato Narvi S7, NLFX1007-MB | Previously considered SoM candidate | Confirm all required connector pins and banks, 3.3 V availability, carrier fit, power and video timing |
 | Trenz TE0712-03-42I36-A | Reserve SoM candidate, examined assembly | Confirm procurement SKU, actual connected pins, carrier bank supplies and mating connectors |
 | Trenz TEG2000 | Additional alternative | Confirm assembly code, bidirectional level translation, power, connector layout and timing |
@@ -182,6 +182,8 @@ Both options require electrical and timing verification. Standard Pmod connector
 
 Narvi S7, Gowin GW1N-9 and the discrete Lattice ECP5-25 were considered during the initial research. The MuseLab iCESugar-Pro module was subsequently selected for the custom carrier PCB. Its SO-DIMM connection requires mechanical verification.
 
-The selected module still requires verification of its connector-to-FPGA pin mapping, voltage banks, educational interfaces, programming workflow and total implementation cost. The SoM and custom carrier architecture has been accepted for the current project. No complete carrier PCB or physical HDMI operation has been validated.
+The iCESugar-Pro module has been selected for the custom educational carrier. Connector mapping, power architecture, and GPIO allocation have been reviewed at the documentation and schematic levels. Physical compatibility, complete HDL implementation, video operation, and manufacturing cost remain subject to further verification.
+
+The current implementation is described in [Educational FPGA Carrier Architecture](../architecture/carrier_architecture.md).
 
 Related documentation: [FPGA device comparison](FPGA_comparison.md), [platform requirements](../requirements/README.md), [peripherals](../peripherals.md) and [architecture comparison](../architecture/architecture_comparison.md).
