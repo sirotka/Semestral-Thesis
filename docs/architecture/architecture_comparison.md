@@ -2,6 +2,8 @@
 
 This section examines two options for a custom printed circuit board (PCB) for the BPC-DE1 educational projects. In the first option, the FPGA is mounted directly onto the board. In the second option, a ready-made FPGA module (SoM) is mounted on a specially designed carrier PCB. The SoM-based architecture was selected for the current design using the MuseLab iCESugar-Pro module.
 
+This document describes the initial architecture evaluation. The selected implementation and its current hardware configuration are documented in [Educational FPGA Carrier Architecture](carrier_architecture.md).
+
 ## 1. Hardware Components
 
 | Component | Option A. Discrete FPGA on its own PCB | Option B. FPGA SoM on its own carrier PCB |
