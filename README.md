@@ -1,10 +1,11 @@
 # FPGA Development Platform for Digital Systems Education
 
-**Semester project:** FPGA Platform for Teaching Digital Systems  
-**University:** Brno University of Technology (BUT), Faculty of Electrical Engineering and Communication (FEEC)  
-**Course:** BPC-DE1  
-**Supervisor:** doc. Ing. Tomáš Frýza, Ph.D.  
-**Status:** FPGA module selected. Preliminary carrier PCB schematics developed in KiCad.
+Semester project: FPGA Platform for Teaching Digital Systems  
+University: Brno University of Technology (BUT), Faculty of Electrical Engineering and Communication (FEEC)  
+Course: BPC-DE1  
+Supervisor: doc. Ing. Tomáš Frýza, Ph.D.  
+Status: Carrier schematic reviewed, PCB layout in progress.  
+Project status date: 31.12.2026
 
 The goal is to design a custom printed circuit board for teaching digital logic in BPC-DE1 laboratory exercises and group projects. Basic I/O components are located on the carrier board, additional peripherals can be connected via Pmod, and HDMI-compatible video output is planned through a removable module.
 
@@ -14,9 +15,11 @@ We began work on the platform by researching existing FPGAs and FPGA modules (So
 
 The next step was to analyze two implementation options: developing our own printed circuit board with a separate FPGA chip or using a ready-made FPGA module on a specially designed carrier PCB. For both options, we are investigating the specifics of power supply, programming, peripheral connectivity, and pin accessibility. After consulting the project supervisor, we selected the MuseLab iCESugar-Pro FPGA module and a custom carrier PCB for further development.
 
-At the same time, the placement and distribution of the educational peripherals are being worked out. The main board is intended to house the essential components, including LEDs, switches, pushbuttons, and a four-digit display, while additional peripherals can be connected via removable modules. Special attention is being paid to the Pmod interfaces: at least two connectors must remain available for educational tasks even when the video module is connected.
+The carrier board includes eight independently controlled LEDs, eight switches, five pushbuttons arranged in a cross, a four-digit seven-segment display with a central colon, an RGB LED, and a buzzer with a physical disconnect switch.
 
-At this stage, preliminary carrier PCB schematics have been developed in KiCad, including power supplies, basic I/O peripherals, and Pmod/video interfaces. Component selection and electrical verification are ongoing, while PCB layout is the next development step.
+Additional educational peripherals can be connected through Pmod interfaces. The current schematic includes five teaching Pmod connectors and two dedicated Pmod connectors for the removable digital video module. This configuration preserves five teaching interfaces while the video module is connected.
+
+The carrier schematic has been developed in KiCad and reviewed using manufacturer documentation, reference designs, electrical rule checks, and exported netlist analysis. PCB layout has been initiated, but component placement, routing, and final design rule checks remain incomplete.
 
 ## Architecture Options
 
@@ -25,20 +28,63 @@ At this stage, preliminary carrier PCB schematics have been developed in KiCad, 
 
 Existing complete development boards are used as reference designs, not as the final implementation. Two connection options were considered for the removable video module: Pmod connectors and a dedicated video connector. The Pmod-based video connection has been selected for the current design. The final video implementation, electrical compatibility and timing still require verification.
 
+## Selected Hardware Platform
+
+| Parameter | Current design |
+|---|---|
+| FPGA module | MuseLab iCESugar-Pro |
+| FPGA family | Lattice ECP5-25F |
+| Module connector | 200-pin SO-DIMM |
+| Development tools | Yosys, nextpnr-ecp5, Project Trellis |
+| Onboard peripherals | 8 LEDs, 8 switches, 5 pushbuttons, 4-digit display with colon, RGB LED, buzzer |
+| Educational expansion | 5 teaching Pmod connectors |
+| Digital video | Removable 12-bit DVI Pmod module |
+| Active FPGA GPIO | 94 |
+| Carrier power supply | Protected 5 V and regulated 3.3 V |
+| Design software | KiCad 10 |
+| Hardware implementation | Custom educational carrier PCB |
+
+The selected architecture uses the FPGA, configuration memory, clock source, and programming interface provided by the iCESugar-Pro module. The custom carrier PCB provides power distribution, educational peripherals, expansion interfaces, and GPIO protection.
+
 ## Project Documentation
 
 | Document | Description |
 |---|---|
-| [Educational requirements](docs/requirements/README.md) | Requirements documentation (in progress) |
-| [Peripheral requirements](docs/Peripherals.md) | Laboratory and group-project peripheral inventory (preliminary) |
+| [Educational requirements](docs/requirements/README.md) | Functional and educational platform requirements |
+| [Peripheral requirements](docs/peripherals.md) | Laboratory and group-project peripheral inventory |
 | [FPGA comparison](docs/references/FPGA_comparison.md) | Comparison of individual FPGA devices |
 | [FPGA module comparison](docs/references/FPGA_modules_comparison.md) | Comparison of FPGA SoMs and core modules |
 | [Architecture comparison](docs/architecture/architecture_comparison.md) | Comparison of discrete FPGA and SoM-based implementations |
-| [Discrete FPGA block diagram](hardware/diagrams/Discrete_FPGA_Architecture.png) | Preliminary custom PCB architecture |
-| [FPGA SoM block diagram](hardware/diagrams/FPGA_SoM_Architecture.png) | Preliminary custom carrier architecture |
+| [Technical feasibility](docs/architecture/technical_feasibility.md) | Technical evaluation and implementation feasibility |
+| [Reference designs](docs/references/reference_designs.md) | Existing educational platforms and hardware references |
+| [Discrete FPGA block diagram](hardware/diagrams/Discrete_FPGA_Architecture.png) | Initial discrete FPGA architecture concept |
+| [FPGA SoM block diagram](hardware/diagrams/FPGA_SoM_Architecture.png) | Initial SoM-based architecture concept |
+| [KiCad project](hardware/kicad/) | Carrier schematic and PCB design files |
+| [Schematic images](hardware/kicad/png/) | Exported schematic sheets |
 | [Datasheets](docs/datasheets/) | Collected manufacturer documentation |
-| [Bill of Materials](bom/FPGA_Carrier_BOM.xlsx) | Preliminary component list |
+| [Bill of Materials](bom/FPGA_Carrier_BOM.xlsx) | Component selection and bill of materials |
 
 ## Current Project Status
 
-The initial market survey, candidate screening, and architecture selection have been completed. The selected platform uses the MuseLab iCESugar-Pro FPGA module with a custom carrier PCB. Preliminary KiCad schematics and a component list have been prepared. Final pin assignments, electrical compatibility, video timing, component footprints, and PCB layout still require verification. The board has not yet been manufactured or tested.
+The current schematic baseline, CR01_v4, was reviewed on 30.12.2026 using KiCad 10.0.7. The electrical rule check reported zero errors and eight warnings. The exported netlist contained 217 components and 336 nets.
+
+| Development stage | Status |
+|---|---|
+| FPGA and module comparison | Completed |
+| Hardware architecture selection | Completed |
+| Carrier schematic design | Developed and reviewed |
+| Electrical and GPIO verification | Documentary and netlist checks performed |
+| Component and footprint verification | Partially completed |
+| HDL and timing verification | Partially completed |
+| PCB placement | Started |
+| PCB routing and final DRC | Pending |
+| Manufacturing and assembly | Not performed |
+| Physical hardware testing | Not performed |
+
+The CR01_v4 schematic is intended for a restricted educational prototype operating from a common USB power source. The use of independently powered Pmod devices, hot-plug connections, and direct 5 V GPIO signals is not supported. Complete protection against an internal module power supply fault has not been demonstrated.
+
+Acceptance of the remaining power-off protection limitation by the project supervisor is pending.
+
+The reported ERC results apply to the reviewed CR01_v4 schematic baseline before subsequent schematic formatting changes. The repository hardware files are being updated to match the current project status.
+
+The carrier PCB is not ready for manufacturing. Physical compatibility, power consumption, video timing, signal integrity, and functional operation remain subject to further verification.
