@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "FPGA_Carrier") (type "KiCad") (uri "${KIPRJMOD}/FPGA_Carrier.pretty") (options "") (descr ""))
+)
