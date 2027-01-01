@@ -1,6 +1,6 @@
 # Reference Designs
 
-Last updated: 22.12.2026
+Last updated: 31.12.2026
 
 This document lists the main technical sources used in the preliminary research of the FPGA educational platform for BPC-DE1. Manufacturer documentation is used for device specifications, pin assignments and electrical limits. Existing hardware projects are used to study implementation methods. Supplier listings are used separately for cost and availability comparisons.
 
@@ -34,7 +34,7 @@ This document lists the main technical sources used in the preliminary research 
 | Trenz TE0712 | [Technical reference manual](https://wiki.trenz-electronic.de/display/PD/TE0712+TRM), [hardware resources](https://wiki.trenz-electronic.de/display/PD/TE0712+Resources) | Examined assembly TE0712-03-42I36-A, mating connectors and carrier requirements |
 | Trenz TEG2000 | [Technical reference manual](https://wiki.trenz-electronic.de/display/PD/TEG2000+TRM), [hardware resources](https://wiki.trenz-electronic.de/display/PD/TEG2000+Resources) | Examined assembly TEG2000-01-A1I-1A, GPIO domains and level translation |
 | Machdyne Sechzig | [Hardware repository](https://github.com/machdyne/sechzig) | Edge connector, module revisions and carrier design |
-| MuseLab iCESugar-Pro | [Hardware repository](https://github.com/wuxx/icesugar-pro) | ECP5 module, programming and extension board |
+| MuseLab iCESugar-Pro | [Hardware repository](https://github.com/wuxx/icesugar-pro), [Module schematic v1.3](https://github.com/wuxx/icesugar-pro/blob/master/schematic/iCESugar-Pro-v1.3.pdf) | Selected FPGA module, SO-DIMM interface, internal power supplies and programming |
 | apfaudio SoldierCrab | [Hardware repository](https://github.com/apfaudio/soldiercrab) | M.2 module interface and accessible I/O |
 | Sipeed Tang Primer 20K | [Manufacturer documentation](https://wiki.sipeed.com/hardware/en/tang/tang-primer-20k/primer-20k.html) | SO-DIMM core module and Dock expansion |
 | Digilent Cmod A7 | [Resource center](https://digilent.com/reference/programmable-logic/cmod-a7/start) | DIP connector, Pmod and programming interface |
@@ -69,6 +69,8 @@ These sources were used to evaluate removable video modules. The current design 
 | Machdyne Chopin | [Product documentation](https://machdyne.com/product/chopin-motherboard/) | Sechzig module carrier and expansion connectors |
 | Tang Primer 20K Dock | [Sipeed documentation](https://wiki.sipeed.com/hardware/en/tang/tang-primer-20k/primer-20k.html) | Core module carrier, peripheral connectors and video output |
 | Numato Mimas ECP5 Mini | [User documentation](https://numato.com/docs/mimas-ecp5-mini-fpga-development-board/) | ECP5 power, programming and GPIO breakout examples |
+| Digilent Nexys A7-100T | [Reference schematic](https://digilent.com/reference/_media/reference/programmable-logic/nexys-a7/nexys-a7-d2-sch.pdf) | DE1 reference platform, onboard peripherals and Pmod GPIO protection |
+| pico2-ice | [Pmod documentation](https://pico2-ice.tinyvision.ai/md_pmods.html) | Modular educational peripherals and expansion interfaces |
 
 Complete development boards in this table are reference designs only. They are not candidates for replacing the custom educational PCB deliverable. A reference circuit must be checked against the selected device, voltage domain and PCB requirements before reuse. Repository revisions and licenses should be recorded before incorporating design files or code.
 
@@ -82,3 +84,31 @@ Dated supplier observations are recorded separately in the [FPGA comparison](FPG
 - [Technical feasibility analysis](../architecture/technical_feasibility.md)
 
 The local datasheet directory currently contains the two Gowin documents linked in Section 2. Other manufacturer documents are referenced through their official sources. This source register supports preliminary engineering research and does not replace the academic bibliography of the thesis.
+
+## 8. Selected Carrier Component Documentation
+
+| Manufacturer | Component | Datasheet or technical source | Application |
+|---|---|---|---|
+| Texas Instruments | TPS25940ARVCR | [Datasheet](https://www.ti.com/lit/ds/symlink/tps25940.pdf) | 5 V power protection |
+| Texas Instruments | TPS62142RGTR | [Datasheet](https://www.ti.com/lit/ds/symlink/tps62142.pdf) | 3.3 V buck converter |
+| Texas Instruments | TPD4E1U06DBVR | [Datasheet](https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf) | Pmod ESD protection |
+| Texas Instruments | SN74LVC244APWR | [Datasheet](https://www.ti.com/lit/ds/symlink/sn74lvc244a.pdf) | Digital video output buffering |
+| Nexperia | 2N7002BK,215 | [Datasheet](https://assets.nexperia.com/documents/data-sheet/2N7002BK.pdf) | Onboard input isolation |
+| Alpha and Omega Semiconductor | AO3400A | [Datasheet](https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf) | Peripheral switching circuits |
+| Coilcraft | XFL4020-222MEC | [Technical documentation](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xfl/xfl4020/xfl4020-222/) | Buck converter inductor |
+| Murata | GRM21BR61A226ME51L | [Datasheet](https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR61A226ME51-01A.pdf) | Buck converter output capacitor |
+| Luckylight | KW4-56NCRB | [Datasheet](https://www.luckylight.cn/media/component/data-sheet/KW4-56NCRB.pdf) | Four-digit seven-segment display with colon |
+| Würth Elektronik | 150141M173100 | [Datasheet](https://www.we-online.com/components/products/datasheet/150141M173100.pdf) | RGB LED |
+| Same Sky | CPT-1203-03-SMT-TR | [Datasheet](https://www.sameskydevices.com/product/resource/cpt-1203-03-smt-tr.pdf) | Buzzer |
+| TE Connectivity | 1473149-4 | [Product documentation](https://www.te.com/en/product-1473149-4.html) | SO-DIMM socket |
+| Samtec | SSW-106-02-G-D-RA | [Product documentation](https://www.samtec.com/products/ssw-106-02-g-d-ra) | Pmod connector candidate |
+
+Additional interface documentation:
+
+- [Digilent Pmod Interface Specification v1.3.1](https://digilent.com/reference/_media/reference/pmod/pmod-interface-specification-1_3_1.pdf)
+- [DVI12 v1.1b reference hardware design](https://github.com/jbilander/icebreaker-pmod/tree/master/dvi-12bit/v1.1b)
+- [Lattice ECP5 family datasheet](https://www.latticesemi.com/api/document/download?id=50461)
+
+These documents support component selection and schematic verification. Physical compatibility, manufacturing readiness, and functional operation remain subject to further validation.
+
+Current component availability and supplier prices have not been verified.
