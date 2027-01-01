@@ -55,6 +55,7 @@ The selected architecture uses the FPGA, configuration memory, clock source, and
 | [FPGA comparison](docs/references/FPGA_comparison.md) | Comparison of individual FPGA devices |
 | [FPGA module comparison](docs/references/FPGA_modules_comparison.md) | Comparison of FPGA SoMs and core modules |
 | [Architecture comparison](docs/architecture/architecture_comparison.md) | Comparison of discrete FPGA and SoM-based implementations |
+| [Selected carrier architecture](docs/architecture/carrier_architecture.md) | Current hardware architecture, GPIO allocation and interfaces |
 | [Technical feasibility](docs/architecture/technical_feasibility.md) | Technical evaluation and implementation feasibility |
 | [Reference designs](docs/references/reference_designs.md) | Existing educational platforms and hardware references |
 | [Discrete FPGA block diagram](hardware/diagrams/Discrete_FPGA_Architecture.png) | Initial discrete FPGA architecture concept |
