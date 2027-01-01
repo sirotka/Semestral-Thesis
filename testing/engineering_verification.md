@@ -22,9 +22,9 @@ The verification process distinguishes between documented component specificatio
 | 06 | LEDs, switches and pushbuttons | Eight independent LED channels and 13 NMOS input circuits reviewed | FPGA pull-up configuration, HDL polarity, debouncing |
 | 07 | SO-DIMM interface | TE Connectivity 1473149-4 connector mapping reviewed | Actual module revision, mating geometry and orientation |
 | 08 | Pmod connectors | Five teaching and two video connector footprints reviewed | Physical orientation, video connector spacing and mating compatibility |
-| 09 | Component and footprint assignment | Footprint assignments reviewed for 217 schematic components | 22 incomplete MPN assignments, mechanical and manufacturing verification |
+| 09 | Component and footprint assignment | Footprints assigned to 217 components, current BOM reviewed | 2 incomplete MPN assignments, mechanical and manufacturing verification |
 | 10 | FPGA GPIO allocation | 94 active GPIO assignments reviewed for pin uniqueness | Final constraints, HDL implementation and interface timing |
-| 11 | PCB implementation | Component transfer and preliminary placement initiated | Board outline, final placement, routing and DRC |
+| 11 | PCB implementation | Transfer of all 217 components verified | Board outline, final placement, routing and DRC |
 
 ## 3. Electrical Rule Check
 
@@ -77,7 +77,7 @@ Physical video output, transmitter configuration, and monitor compatibility rema
 
 The schematic has been transferred to the PCB design environment and preliminary component placement has been initiated.
 
-The final saved PCB after component transfer has not yet been independently verified.
+The saved PCB file was reviewed on 01.01.2027. All 217 component references match the exported KiCad bill of materials. Routing and board outline remain incomplete.
 
 The board outline, final placement, routing, and design rule checks remain incomplete. The carrier is not ready for manufacturing.
 
@@ -101,4 +101,4 @@ The board outline, final placement, routing, and design rule checks remain incom
 - [GPIO and power-off protection](gpio_protection.md)
 - [Platform requirements](../docs/requirements/README.md)
 - [Peripheral inventory](../docs/peripherals.md)
-- [Bill of materials](../bom/FPGA_Carrier_BOM.xlsx)
+- [Bill of materials](../bom/FPGA_Carrier_BOM.csv)
