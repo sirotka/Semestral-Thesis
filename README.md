@@ -64,6 +64,8 @@ The selected architecture uses the FPGA, configuration memory, clock source, and
 | [Schematic images](hardware/kicad/png/) | Exported schematic sheets |
 | [Datasheets](docs/datasheets/) | Collected manufacturer documentation |
 | [Bill of Materials](bom/FPGA_Carrier_BOM.xlsx) | Component selection and bill of materials |
+| [Engineering verification](testing/engineering_verification.md) | Engineering review results and remaining validation |
+| [GPIO protection](testing/gpio_protection.md) | GPIO protection architecture and prototype operating restrictions |
 
 ## Current Project Status
 
