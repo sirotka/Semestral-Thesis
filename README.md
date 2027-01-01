@@ -67,7 +67,7 @@ The selected architecture uses the FPGA, configuration memory, clock source, and
 
 ## Current Project Status
 
-The current schematic baseline, CR01_v4, was reviewed on 30.12.2026 using KiCad 10.0.7. The electrical rule check reported zero errors and eight warnings. The exported netlist contained 217 components and 336 nets.
+The current schematic baseline, FPGA Educational Carrier, was reviewed on 30.12.2026 using KiCad 10.0.7. The electrical rule check reported zero errors and eight warnings. The exported netlist contained 217 components and 336 nets.
 
 | Development stage | Status |
 |---|---|
@@ -82,10 +82,10 @@ The current schematic baseline, CR01_v4, was reviewed on 30.12.2026 using KiCad 
 | Manufacturing and assembly | Not performed |
 | Physical hardware testing | Not performed |
 
-The CR01_v4 schematic is intended for a restricted educational prototype operating from a common USB power source. The use of independently powered Pmod devices, hot-plug connections, and direct 5 V GPIO signals is not supported. Complete protection against an internal module power supply fault has not been demonstrated.
+The FPGA Educational Carrier schematic is intended for a restricted educational prototype operating from a common USB power source. The use of independently powered Pmod devices, hot-plug connections, and direct 5 V GPIO signals is not supported. Complete protection against an internal module power supply fault has not been demonstrated.
 
 Acceptance of the remaining power-off protection limitation by the project supervisor is pending.
 
-The reported ERC results apply to the reviewed CR01_v4 schematic baseline before subsequent schematic formatting changes. The repository hardware files are being updated to match the current project status.
+The reported ERC results apply to the reviewed FPGA Educational Carrier schematic baseline before subsequent schematic formatting changes. The repository hardware files are being updated to match the current project status.
 
 The carrier PCB is not ready for manufacturing. Physical compatibility, power consumption, video timing, signal integrity, and functional operation remain subject to further verification.
