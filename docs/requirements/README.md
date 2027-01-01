@@ -56,7 +56,7 @@ The laboratory and group project inventory is available in [Peripheral Requireme
 - The power supply must support the FPGA, onboard peripherals, and intended external modules.
 - The video interface requires verification of timing, signal levels, connector suitability, and signal integrity.
 
-The CR01_v4 schematic is intended for a restricted educational prototype supplied from a common USB power source. External independently powered peripherals and hot-plug connections are not supported.
+The FPGA Educational Carrier schematic is intended for a restricted educational prototype supplied from a common USB power source. External independently powered peripherals and hot-plug connections are not supported.
 
 The current GPIO protection architecture has been reviewed at the schematic and netlist levels. Complete protection under an internal module power supply fault has not been demonstrated.
 
