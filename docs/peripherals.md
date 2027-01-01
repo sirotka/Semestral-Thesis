@@ -2,24 +2,31 @@
 
 Project: FPGA Development Platform for Digital Systems Education (VUT FEKT)
 
-Last updated: 22.12.2026
+Last updated: 31.12.2026
 
-Status: Preliminary schematics developed. Component verification in progress.
+Status: Carrier schematic reviewed. Physical hardware verification pending.
 
-The main PCB is intended to provide basic peripherals for BPC-DE1 laboratory exercises. Additional peripherals can be connected through removable modules for more complex exercises and group projects. The current design uses the MuseLab iCESugar-Pro module with a custom carrier PCB. Final pin assignments and electrical compatibility still require verification.
+The main PCB is intended to provide basic peripherals for BPC-DE1 laboratory exercises. Additional peripherals can be connected through removable modules for more complex exercises and group projects. The current design uses the MuseLab iCESugar-Pro module with a custom carrier PCB. The GPIO allocation and schematic connectivity have been reviewed. Physical operation and the final HDL implementation remain to be verified.
 
 ## 1. Onboard Inventory
 
 | Peripheral | Quantity | Usage in DE1 | FPGA I/O | Status |
 |---|---|---|---:|---|
-| Standard LEDs | 8 | Logic exercises, counters, PWM | 8 | Schematic developed |
-| Pushbuttons | 5 | Counters, debouncing, group projects | 5 | Schematic developed |
-| Slide switches | 8 | Logic exercises, comparator, Digital Safe | 8 | Schematic developed |
-| RGB LED | 1 | Additional colour and PWM exercises | 3 | Circuit in progress |
-| Seven-segment display | 4 digits with central colon | Decoder, counter, multiplexing | 13 | Preliminary schematic |
-| Buzzer | 1 | Alarm Clock | 1 | Circuit in progress |
+| Standard LEDs | 8 | Logic exercises, counters, PWM | 8 | Netlist reviewed |
+| Pushbuttons | 5 | Counters, debouncing, group projects | 5 | Netlist reviewed |
+| Slide switches | 8 | Logic exercises, comparator, Digital Safe | 8 | Netlist reviewed |
+| RGB LED | 1 | Additional colour and PWM exercises | 3 | Schematic reviewed |
+| Seven-segment display | 4 digits with central colon | Decoder, counter, multiplexing | 13 | Schematic reviewed |
+| Buzzer with physical mute switch | 1 | Alarm Clock | 1 | Schematic reviewed |
+| Total | | | 38 | |
 
-The GPIO counts are preliminary. The four-digit display uses shared segment lines and separate digit controls. The final display connections and current limiting must be verified before PCB design.
+The selected four-digit display is the Luckylight KW4-56NCRB. The circuit uses shared segment lines, separate digit controls, and a separate colon control.
+
+The eight switches and five pushbuttons use NMOS input isolation circuits. Their HDL implementation requires internal FPGA pull-ups and corresponding inverted input logic.
+
+The eight monochrome LEDs are independently controlled and are not electrically tied to the switches.
+
+Physical operation of the onboard peripherals has not yet been verified.
 
 ## 2. External Peripherals and Expansion
 
@@ -28,12 +35,12 @@ The GPIO counts are preliminary. The four-digit display uses shared segment line
 | LED expansion | Additional LED channels through Pmod | Depends on module | External expansion confirmed, module selection open |
 | Seven-segment display | Additional display modules for projects requiring eight digits | Depends on display and driver | Expansion module selection open |
 | HC-SR04 ultrasonic sensor | External Pmod adapter | 2: Trigger and Echo | External connection confirmed, adapter design open |
-| Teaching Pmod connectors | At least 2 independent interfaces | 8 per standard 12-pin connector | Minimum confirmed, higher count proposed |
-| HDMI-compatible video | Removable 12-bit DVI module through two Pmod connectors | 16 | Preliminary schematic developed |
+| Teaching Pmod connectors | 5 independent interfaces in the current schematic | 40 total | Schematic reviewed, physical operation pending |
+| HDMI-compatible video | Removable 12-bit DVI module through two additional Pmod connectors | 16 | Schematic reviewed, video verification pending |
 | Additional GPIO | Breakout of practically accessible unused FPGA I/O | Depends on FPGA and bank allocation | Supervisor direction |
 | Logic analyzer connection | Test points or signal header | Depends on selected signals | To be evaluated |
 
-A standard 12-pin Pmod connector provides eight signal contacts, two supply contacts and two ground contacts. Two teaching Pmods provide 16 signal lines. With eight onboard LEDs, a suitable Pmod expansion module can provide eight additional LED channels for the PWM Breathing LED project. This requires compatible LED drivers and sufficient available I/O.
+A standard 12-pin Pmod connector provides eight signal contacts, two supply contacts and two ground contacts. The five teaching Pmods in the current schematic provide 40 signal lines without occupying the two connectors reserved for the video module. With eight onboard LEDs, a suitable Pmod expansion module can provide eight additional LED channels for the PWM Breathing LED project. This requires compatible LED drivers and sufficient available I/O.
 
 The seven-segment expansion should also support projects requiring eight digits, potentially using multiple modules. The interface must allow students to implement display multiplexing where required by the laboratory exercise. An external display driver must not replace the intended HDL exercise without an appropriate teaching alternative.
 
@@ -50,28 +57,33 @@ Two connection options were evaluated.
 
 The selected 12-bit SDR interface uses 12 data lines, pixel clock, DE, HSYNC and VSYNC. Power, ground and any additional control connections must also be considered. The removable DVI module may use a TFP410 or SiI164 transmitter. The exact installed device still requires confirmation. Direct generation of TMDS signals by the FPGA was also investigated as an alternative.
 
-The Pmod-based connection has been selected for the current design. The exact video transmitter and module configuration still require verification. Video timing, electrical compatibility, connector suitability, DDC, HPD, HDMI 5 V and signal integrity require further verification. A standard Pmod connector is not by itself evidence of high-speed video compatibility.
+The Pmod-based connection has been selected for the current design. Two SN74LVC244APWR buffers are used for the 16 video signals.
 
-## 3. Preliminary GPIO Budget
+DDC and HPD are not implemented in the current video connection. The actual transmitter configuration, HDMI 5 V supply, video timing, connector compatibility, and signal integrity remain subject to further verification.
 
-The following configuration was used during the initial comparison of FPGA and SoM candidates. It is retained as a reference and does not represent the current carrier board configuration.
+## 3. Current GPIO Budget
 
 | Interface | FPGA I/O |
 |---|---:|
-| 4 standard LEDs | 4 |
-| 4 pushbuttons | 4 |
-| 2-digit multiplexed seven-segment display | 10 |
-| 2 teaching Pmods | 16 |
-| Illustrative 12-bit DDR video interface | 16 |
-| Total | 50 |
+| Standard LEDs | 8 |
+| Pushbuttons | 5 |
+| Slide switches | 8 |
+| Four-digit seven-segment display with colon | 13 |
+| RGB LED | 3 |
+| Buzzer | 1 |
+| Educational Pmods (5 x 8 signals) | 40 |
+| Digital video interface | 16 |
+| Active GPIO total | 94 |
+| Reserved DDC and HPD positions | 3 |
+| Unallocated positions | 4 |
 
-The 50-I/O example applies to either connection option when the same 16-signal parallel video interface is used. In option A, the video signals occupy two additional Pmod connectors and are counted only once. Other video implementations may require a different number of I/O.
+The earlier 50-GPIO and 61-GPIO configurations were used during the initial FPGA and SoM comparison and do not represent the current carrier design.
 
-An extended comparison scenario uses 61 I/O by adding two digit selection lines, four switches, two UART lines, one buzzer control line and two optional video control lines. An RGB LED, if included, requires three additional directly controlled lines.
+External educational modules share the allocated Pmod signal resources and must not be counted separately.
 
-The LED expansion and HC-SR04 signals are allocated within the Pmod interface budget and must not be counted again. Different laboratory exercises and group projects may use different modules on the same connectors. The final allocation must account for configuration pins, programming, clocks, voltage banks and any shared functions.
+The GPIO allocation has been reviewed for pin uniqueness and schematic connectivity. Final HDL constraints, timing, peripheral operation, and simultaneous use of expansion interfaces remain subject to further verification.
 
-Power supply rails, external module current requirements and protection circuits must be evaluated separately from the GPIO budget. External power input and measurement access are also under consideration.
+The current implementation is described in [Educational FPGA Carrier Architecture](architecture/carrier_architecture.md).
 
 ## 4. Laboratory Exercises
 
