@@ -61,7 +61,7 @@ The selected architecture uses the FPGA, configuration memory, clock source, and
 | [Discrete FPGA block diagram](hardware/diagrams/Discrete_FPGA_Architecture.png) | Initial discrete FPGA architecture concept |
 | [FPGA SoM block diagram](hardware/diagrams/FPGA_SoM_Architecture.png) | Initial SoM-based architecture concept |
 | [KiCad project](hardware/kicad/) | Carrier schematic and PCB design files |
-| [Schematic images](hardware/kicad/png/) | Exported schematic sheets |
+| [Schematic documentation](hardware/kicad/FPGA_Educational_Carrier.pdf) | Complete 14-sheet carrier schematic |
 | [Datasheets](docs/datasheets/) | Collected manufacturer documentation |
 | [KiCad BOM](bom/FPGA_Carrier_BOM.csv) | Current component list exported from KiCad |
 | [Engineering verification](testing/engineering_verification.md) | Engineering review results and remaining validation |
