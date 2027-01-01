@@ -88,6 +88,6 @@ The FPGA Educational Carrier schematic is intended for a restricted educational 
 
 Acceptance of the remaining power-off protection limitation by the project supervisor is pending.
 
-The reported ERC results apply to the reviewed FPGA Educational Carrier schematic baseline before subsequent schematic formatting changes. The repository hardware files are being updated to match the current project status.
+The reported ERC results apply to the reviewed FPGA Educational Carrier schematic baseline before subsequent schematic formatting changes. The published KiCad project and schematic PDF reflect the current hardware design snapshot.
 
 The carrier PCB is not ready for manufacturing. Physical compatibility, power consumption, video timing, signal integrity, and functional operation remain subject to further verification.
