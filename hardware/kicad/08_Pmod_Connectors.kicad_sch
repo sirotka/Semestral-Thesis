@@ -571,6 +571,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 96.52) (xy 83.82 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16dcb45b-98e9-495f-ba96-f70077f627d5")
+	)
+	(wire
+		(pts
 			(xy 110.49 64.77) (xy 118.11 64.77)
 		)
 		(stroke
@@ -601,6 +611,36 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 90.17) (xy 204.47 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63aa971c-11b1-4a3d-98f3-1e77a8b3dcdc")
+	)
+	(wire
+		(pts
+			(xy 137.16 96.52) (xy 144.78 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "682e4e48-e0b2-4d31-b818-8853ebd3518c")
+	)
+	(wire
+		(pts
+			(xy 196.85 97.79) (xy 204.47 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7eaa8e48-8321-4793-a566-223784be39db")
+	)
+	(wire
+		(pts
 			(xy 110.49 57.15) (xy 118.11 57.15)
 		)
 		(stroke
@@ -609,7 +649,147 @@
 		)
 		(uuid "8bbc0fb7-e8e6-4bb0-8fc3-019101080877")
 	)
-	(global_label "JB_1"
+	(wire
+		(pts
+			(xy 76.2 88.9) (xy 83.82 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c552a2e5-74c1-45fc-9352-8ce18e42eb43")
+	)
+	(wire
+		(pts
+			(xy 137.16 88.9) (xy 144.78 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e117530d-d259-4b53-a5eb-5e0a17692d9a")
+	)
+	(global_label "CARRIER_3V3"
+		(shape passive)
+		(at 157.48 88.9 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "01aa7b3d-7b03-494e-bd88-1b9dd393f6e7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.7515 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JC_EXT_3"
+		(shape bidirectional)
+		(at 96.52 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0429d7c9-19fd-488d-b296-c7ee82ec67b7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 105.0312 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CARRIER_3V3"
+		(shape passive)
+		(at 217.17 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "04d92911-091c-4f1c-965c-2cb1a8e32c8a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.4415 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JE_EXT_7"
+		(shape bidirectional)
+		(at 217.17 95.25 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0c8b746d-2e61-4950-88e2-f9b58e99627b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.5602 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JE_EXT_4"
+		(shape bidirectional)
+		(at 204.47 92.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1102bf04-dc47-4233-b9dd-d583e01606d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.0798 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "JB_EXT_0"
 		(shape bidirectional)
 		(at 166.37 52.07 180)
 		(fields_autoplaced yes)
@@ -633,7 +813,31 @@
 			)
 		)
 	)
-	(global_label "JB_3"
+	(global_label "JC_EXT_1"
+		(shape bidirectional)
+		(at 96.52 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1841440f-95b7-4321-8b45-783465b1e665")
+		(property "Intersheetrefs" ""
+			(at 105.0312 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JB_EXT_2"
 		(shape bidirectional)
 		(at 166.37 54.61 180)
 		(fields_autoplaced yes)
@@ -657,7 +861,103 @@
 			)
 		)
 	)
-	(global_label "JB_2"
+	(global_label "JE_EXT_3"
+		(shape bidirectional)
+		(at 217.17 87.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "34e3e228-53f0-49e2-a79f-28da8fb95b9f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.5602 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JD_EXT_7"
+		(shape bidirectional)
+		(at 157.48 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3d01916b-2f42-49ef-acd4-15902026d496")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 165.9912 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JE_EXT_2"
+		(shape bidirectional)
+		(at 204.47 87.63 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "42f1c9da-8267-48d0-9a02-f5721d6e14de")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.0798 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "JC_EXT_4"
+		(shape bidirectional)
+		(at 83.82 91.44 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4f2ff68a-b75f-4ce3-8506-c43c08f8682a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 75.3088 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "JB_EXT_1"
 		(shape bidirectional)
 		(at 179.07 52.07 0)
 		(fields_autoplaced yes)
@@ -681,7 +981,7 @@
 			)
 		)
 	)
-	(global_label "JB_8"
+	(global_label "JB_EXT_7"
 		(shape bidirectional)
 		(at 179.07 62.23 0)
 		(fields_autoplaced yes)
@@ -705,7 +1005,79 @@
 			)
 		)
 	)
-	(global_label "JB_4"
+	(global_label "CARRIER_3V3"
+		(shape passive)
+		(at 217.17 97.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5574350c-d7c4-4a73-a5f9-cfada5d4e247")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.4415 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CARRIER_3V3"
+		(shape passive)
+		(at 157.48 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5b0bd427-e07e-42d1-a295-01b356bdd1a6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.7515 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JD_EXT_6"
+		(shape bidirectional)
+		(at 144.78 93.98 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "64ca8a5f-c1a5-4996-9a6d-2607e1c3987f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 136.2688 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "JB_EXT_3"
 		(shape bidirectional)
 		(at 179.07 54.61 0)
 		(fields_autoplaced yes)
@@ -729,7 +1101,7 @@
 			)
 		)
 	)
-	(global_label "PMOD_3V3_REVIEW"
+	(global_label "CARRIER_3V3"
 		(shape passive)
 		(at 130.81 64.77 0)
 		(fields_autoplaced yes)
@@ -741,7 +1113,7 @@
 		)
 		(uuid "6d97e806-1bf3-4f7a-8cdc-1222bbe64571")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.1614 64.77 0)
+			(at 145.0815 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -753,7 +1125,55 @@
 			)
 		)
 	)
-	(global_label "JA_7"
+	(global_label "JE_EXT_5"
+		(shape bidirectional)
+		(at 217.17 92.71 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "71bec1cb-962e-4e05-a565-d2abd3ac3d98")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.5602 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JE_EXT_0"
+		(shape bidirectional)
+		(at 204.47 85.09 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "78fc9340-0585-42f2-83f7-944125da02b0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.0798 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "JA_EXT_6"
 		(shape bidirectional)
 		(at 118.11 62.23 180)
 		(fields_autoplaced yes)
@@ -777,7 +1197,7 @@
 			)
 		)
 	)
-	(global_label "JA_4"
+	(global_label "JA_EXT_3"
 		(shape bidirectional)
 		(at 130.81 54.61 0)
 		(fields_autoplaced yes)
@@ -801,7 +1221,7 @@
 			)
 		)
 	)
-	(global_label "JA_6"
+	(global_label "JA_EXT_5"
 		(shape bidirectional)
 		(at 130.81 59.69 0)
 		(fields_autoplaced yes)
@@ -825,7 +1245,31 @@
 			)
 		)
 	)
-	(global_label "JA_2"
+	(global_label "JD_EXT_3"
+		(shape bidirectional)
+		(at 157.48 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "85b80f28-c2b3-4c2a-ba4f-06abe9af3c57")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 165.9912 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JA_EXT_1"
 		(shape bidirectional)
 		(at 130.81 52.07 0)
 		(fields_autoplaced yes)
@@ -836,7 +1280,7 @@
 			(justify left)
 		)
 		(uuid "89c3e1d7-0c43-40dc-8846-cb957910206c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+		(property "Intersheetrefs" ""
 			(at 139.1398 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -849,7 +1293,7 @@
 			)
 		)
 	)
-	(global_label "JA_1"
+	(global_label "JA_EXT_0"
 		(shape bidirectional)
 		(at 118.11 52.07 180)
 		(fields_autoplaced yes)
@@ -873,7 +1317,7 @@
 			)
 		)
 	)
-	(global_label "JB_7"
+	(global_label "JB_EXT_6"
 		(shape bidirectional)
 		(at 166.37 62.23 180)
 		(fields_autoplaced yes)
@@ -897,7 +1341,79 @@
 			)
 		)
 	)
-	(global_label "JA_5"
+	(global_label "JC_EXT_2"
+		(shape bidirectional)
+		(at 83.82 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "913050be-f759-438f-b848-c7b61ae2841c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 75.3088 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "JE_EXT_6"
+		(shape bidirectional)
+		(at 204.47 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "93a2df10-ce20-4d62-88cf-211066c130c4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.0798 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "JD_EXT_5"
+		(shape bidirectional)
+		(at 157.48 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "98e70ad4-faa8-4393-b97a-66a825a24a4b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 165.9912 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JA_EXT_4"
 		(shape bidirectional)
 		(at 118.11 59.69 180)
 		(fields_autoplaced yes)
@@ -921,7 +1437,7 @@
 			)
 		)
 	)
-	(global_label "JB_6"
+	(global_label "JB_EXT_5"
 		(shape bidirectional)
 		(at 179.07 59.69 0)
 		(fields_autoplaced yes)
@@ -945,7 +1461,79 @@
 			)
 		)
 	)
-	(global_label "JB_5"
+	(global_label "JD_EXT_1"
+		(shape bidirectional)
+		(at 157.48 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b18d8a22-7884-48d4-a3ea-e5f9566e86aa")
+		(property "Intersheetrefs" ""
+			(at 165.9912 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JC_EXT_6"
+		(shape bidirectional)
+		(at 83.82 93.98 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b5dc2a22-942c-40ff-8295-422420763ba3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 75.3088 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "JD_EXT_2"
+		(shape bidirectional)
+		(at 144.78 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bb3486ca-20ce-45ee-a6f1-ce79a2ee85ea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 136.2688 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "JB_EXT_4"
 		(shape bidirectional)
 		(at 166.37 59.69 180)
 		(fields_autoplaced yes)
@@ -969,9 +1557,9 @@
 			)
 		)
 	)
-	(global_label "PMOD_3V3_REVIEW"
-		(shape passive)
-		(at 179.07 57.15 0)
+	(global_label "JC_EXT_5"
+		(shape bidirectional)
+		(at 96.52 91.44 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -979,9 +1567,9 @@
 			)
 			(justify left)
 		)
-		(uuid "c683bc15-a801-4623-a6d0-1df67e64b5de")
+		(uuid "c204e389-044a-467e-a8d1-21f0c2a32b89")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 198.4214 57.15 0)
+			(at 105.0312 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -993,7 +1581,55 @@
 			)
 		)
 	)
-	(global_label "JA_3"
+	(global_label "JC_EXT_7"
+		(shape bidirectional)
+		(at 96.52 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c307997f-aa52-4d90-a8de-7b5eddab84cd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 105.0312 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CARRIER_3V3"
+		(shape passive)
+		(at 179.07 57.15 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c683bc15-a801-4623-a6d0-1df67e64b5de")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 193.3415 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JA_EXT_2"
 		(shape bidirectional)
 		(at 118.11 54.61 180)
 		(fields_autoplaced yes)
@@ -1017,7 +1653,79 @@
 			)
 		)
 	)
-	(global_label "JA_8"
+	(global_label "CARRIER_3V3"
+		(shape passive)
+		(at 96.52 88.9 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cffb0c31-c6b2-4eca-8774-66c11afdf635")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.7915 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JE_EXT_1"
+		(shape bidirectional)
+		(at 217.17 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e23d58a6-5059-4c60-842e-4a19c8c0351b")
+		(property "Intersheetrefs" ""
+			(at 225.5602 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "JD_EXT_4"
+		(shape bidirectional)
+		(at 144.78 91.44 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ea5aeeb5-ec50-46bb-b6c5-238f76f52f92")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 136.2688 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "JA_EXT_7"
 		(shape bidirectional)
 		(at 130.81 62.23 0)
 		(fields_autoplaced yes)
@@ -1041,9 +1749,57 @@
 			)
 		)
 	)
-	(global_label "PMOD_3V3_REVIEW"
+	(global_label "JD_EXT_0"
+		(shape bidirectional)
+		(at 144.78 83.82 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eb9e0ac3-45c4-4fff-8889-ea953c4cf7a5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 136.2688 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "JC_EXT_0"
+		(shape bidirectional)
+		(at 83.82 83.82 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ec3b32d4-cec4-40ea-8cfe-34197ab90e59")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 75.3088 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "CARRIER_3V3"
 		(shape passive)
-		(at 130.81 57.15 0)
+		(at 96.52 96.52 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1051,9 +1807,9 @@
 			)
 			(justify left)
 		)
-		(uuid "f253b387-aa7f-4001-b10c-7a55da37d036")
+		(uuid "ec84204c-2f9c-4f13-9eb6-78d21fd9d9f1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.1614 57.15 0)
+			(at 110.7915 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1065,7 +1821,31 @@
 			)
 		)
 	)
-	(global_label "PMOD_3V3_REVIEW"
+	(global_label "CARRIER_3V3"
+		(shape passive)
+		(at 130.81 57.15 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f253b387-aa7f-4001-b10c-7a55da37d036")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 145.0815 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CARRIER_3V3"
 		(shape passive)
 		(at 179.07 64.77 0)
 		(fields_autoplaced yes)
@@ -1077,7 +1857,7 @@
 		)
 		(uuid "fff83a5d-a451-4b71-bcbb-9a88e515e484")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 198.4214 64.77 0)
+			(at 193.3415 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1086,6 +1866,85 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 137.16 88.9 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "09caf4ce-5582-4b08-9eef-064bbe595f30")
+		(property "Reference" "#PWR068"
+			(at 130.81 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 133.35 88.8999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 137.16 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7d98b899-ffba-463a-8ff9-ba57877dcb76")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/27b016cb-b0ee-407a-9414-1a4428be0405"
+					(reference "#PWR068")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -1121,7 +1980,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FPGA_Carrier:Pmod_Samtec_SSW_106_02_G_D_RA"
 			(at 171.45 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1132,7 +1991,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.samtec.com/products/ssw-106-02-g-d-ra"
 			(at 171.45 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1144,6 +2003,28 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 171.45 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SSW-106-02-G-D-RA"
+			(at 171.45 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
 			(at 171.45 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1200,6 +2081,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 76.2 96.52 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3151bd24-d6c5-4294-ad85-b8e122104ff1")
+		(property "Reference" "#PWR067"
+			(at 69.85 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 72.39 96.5199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 76.2 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd184b8c-db53-432e-88d1-b61f8fee2b41")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/27b016cb-b0ee-407a-9414-1a4428be0405"
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_02x06_Odd_Even")
 		(at 123.19 57.15 0)
 		(unit 1)
@@ -1231,7 +2191,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FPGA_Carrier:Pmod_Samtec_SSW_106_02_G_D_RA"
 			(at 123.19 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1242,7 +2202,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.samtec.com/products/ssw-106-02-g-d-ra"
 			(at 123.19 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1254,6 +2214,28 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 123.19 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SSW-106-02-G-D-RA"
+			(at 123.19 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
 			(at 123.19 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1304,6 +2286,85 @@
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/27b016cb-b0ee-407a-9414-1a4428be0405"
 					(reference "JA1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 196.85 90.17 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58826a2c-905b-426b-8183-d7695dba81f6")
+		(property "Reference" "#PWR070"
+			(at 190.5 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 193.04 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 196.85 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0d1f6443-e210-4472-8b33-10a24a9b2e8a")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/27b016cb-b0ee-407a-9414-1a4428be0405"
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -1468,6 +2529,217 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_02x06_Odd_Even")
+		(at 149.86 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6d7c8ee1-ec3a-4936-906e-00ff477f0ca9")
+		(property "Reference" "JD1"
+			(at 151.13 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x06_Odd_Even"
+			(at 151.13 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FPGA_Carrier:Pmod_Samtec_SSW_106_02_G_D_RA"
+			(at 149.86 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.samtec.com/products/ssw-106-02-g-d-ra"
+			(at 149.86 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 149.86 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SSW-106-02-G-D-RA"
+			(at 149.86 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 149.86 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "511698f2-bda8-4fc9-8765-2877a07057fc")
+		)
+		(pin "12"
+			(uuid "ea04ca15-afd6-452a-8848-47c5d6409976")
+		)
+		(pin "3"
+			(uuid "c76e3292-d37c-4a2b-81e2-1a11ce945e6c")
+		)
+		(pin "4"
+			(uuid "28b80ed8-0bd0-473e-a6d5-0f8790e71f53")
+		)
+		(pin "5"
+			(uuid "17b40f51-f59b-491c-8acd-07388021d784")
+		)
+		(pin "10"
+			(uuid "3a4b7550-df11-424f-9050-53b0adb4ee7b")
+		)
+		(pin "7"
+			(uuid "3945636e-fa25-4923-b4cb-02a781b6ed83")
+		)
+		(pin "11"
+			(uuid "f450785c-abfa-410f-bfd9-0d23573a99ef")
+		)
+		(pin "8"
+			(uuid "8603e580-8f3d-4228-b893-8327b4c6851e")
+		)
+		(pin "2"
+			(uuid "dbb461de-fd72-4616-88cf-5b19e1642149")
+		)
+		(pin "6"
+			(uuid "2a054ab9-12fd-42de-8083-bc37177af788")
+		)
+		(pin "1"
+			(uuid "efde2e5c-432c-45da-a01e-baea1e85749e")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/27b016cb-b0ee-407a-9414-1a4428be0405"
+					(reference "JD1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 137.16 96.52 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9183ac61-7559-43c2-976b-01e6eb2b733c")
+		(property "Reference" "#PWR069"
+			(at 130.81 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 133.35 96.5199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 137.16 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aea47114-2cc0-4dee-a93c-0be9c6c472cd")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/27b016cb-b0ee-407a-9414-1a4428be0405"
+					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 110.49 64.77 270)
 		(unit 1)
@@ -1547,6 +2819,217 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_02x06_Odd_Even")
+		(at 209.55 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cfefe131-7fee-4eee-8748-914104ac273a")
+		(property "Reference" "JE1"
+			(at 210.82 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x06_Odd_Even"
+			(at 210.82 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FPGA_Carrier:Pmod_Samtec_SSW_106_02_G_D_RA"
+			(at 209.55 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.samtec.com/products/ssw-106-02-g-d-ra"
+			(at 209.55 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 209.55 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SSW-106-02-G-D-RA"
+			(at 209.55 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 209.55 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "891cc4a0-0b08-481e-9cb3-265e4176f0a3")
+		)
+		(pin "12"
+			(uuid "12b072f8-53ce-40b0-87b8-c462fa3bd6ff")
+		)
+		(pin "3"
+			(uuid "67499198-f40d-453a-b619-545bd9d2b2e3")
+		)
+		(pin "4"
+			(uuid "593b4ed1-16e5-482b-8e25-27f18c30efff")
+		)
+		(pin "5"
+			(uuid "beba7c57-5b01-4677-a1f6-5f50aa626d10")
+		)
+		(pin "10"
+			(uuid "cde33e34-3b72-4b2f-b19c-c214d19ca734")
+		)
+		(pin "7"
+			(uuid "89a70784-e77e-419b-b66b-be129895ba8a")
+		)
+		(pin "11"
+			(uuid "8896871c-6352-4579-a0cb-04f5abc88654")
+		)
+		(pin "8"
+			(uuid "ed26b557-1fe3-49e8-bed4-604d57c50170")
+		)
+		(pin "2"
+			(uuid "bddf0621-d440-40f5-9f46-79c7eae07e6e")
+		)
+		(pin "6"
+			(uuid "1fc608af-9653-4ecc-9c60-da81e538ebdd")
+		)
+		(pin "1"
+			(uuid "b1bafdcb-5994-4098-8f0f-9bf8effb4c6b")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/27b016cb-b0ee-407a-9414-1a4428be0405"
+					(reference "JE1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 76.2 88.9 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d47d4cc3-9dab-422e-a3ce-e1fc69d6119c")
+		(property "Reference" "#PWR066"
+			(at 69.85 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 72.39 88.8999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 76.2 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8256a3bd-6ced-481a-a507-b2352c0a9fd0")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/27b016cb-b0ee-407a-9414-1a4428be0405"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 158.75 57.15 270)
 		(unit 1)
@@ -1620,6 +3103,217 @@
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/27b016cb-b0ee-407a-9414-1a4428be0405"
 					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 196.85 97.79 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3ed0a71-e836-4b34-851d-0e954b1d28ad")
+		(property "Reference" "#PWR071"
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 193.04 97.7899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 196.85 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08fd5f14-d38a-4fc6-82ce-9289159b2fa2")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/27b016cb-b0ee-407a-9414-1a4428be0405"
+					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x06_Odd_Even")
+		(at 88.9 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f9a46e01-f4ea-46cb-8279-baacfb7c5051")
+		(property "Reference" "JC1"
+			(at 90.17 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x06_Odd_Even"
+			(at 90.17 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FPGA_Carrier:Pmod_Samtec_SSW_106_02_G_D_RA"
+			(at 88.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.samtec.com/products/ssw-106-02-g-d-ra"
+			(at 88.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 88.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SSW-106-02-G-D-RA"
+			(at 88.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 88.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "416ea1d6-3d65-42e7-b0b3-0dcf7109ae87")
+		)
+		(pin "12"
+			(uuid "233b0276-1aa2-45e2-b9cd-27a57068be30")
+		)
+		(pin "3"
+			(uuid "e767a26f-5a71-4837-bcce-6e2921d6c315")
+		)
+		(pin "4"
+			(uuid "99304dba-6898-490a-a03e-3addf2c97dd7")
+		)
+		(pin "5"
+			(uuid "6b6d8e6f-ea62-471b-8a52-3559972a0341")
+		)
+		(pin "10"
+			(uuid "6aaba863-c522-4f03-bc39-7a0b1b393b1c")
+		)
+		(pin "7"
+			(uuid "0be5bb0d-ba09-4507-a12a-e72c6c977a90")
+		)
+		(pin "11"
+			(uuid "1e748c45-a03a-4e2e-9c2a-6a1b07f56ee1")
+		)
+		(pin "8"
+			(uuid "39cf186b-bade-43fa-8268-b66e5c51f8f8")
+		)
+		(pin "2"
+			(uuid "1577d71b-e10a-4ac4-aebb-e109dcae71cf")
+		)
+		(pin "6"
+			(uuid "39686727-eeb2-417b-8761-0e3d0d10847b")
+		)
+		(pin "1"
+			(uuid "2ea14641-dee2-41bf-bd05-b7bc3235d1db")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/27b016cb-b0ee-407a-9414-1a4428be0405"
+					(reference "JC1")
 					(unit 1)
 				)
 			)

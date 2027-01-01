@@ -464,7 +464,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 71.12) (xy 127 76.2)
+			(xy 181.61 88.9) (xy 181.61 93.98)
 		)
 		(stroke
 			(width 0)
@@ -474,7 +474,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 83.82) (xy 63.5 88.9)
+			(xy 58.42 101.6) (xy 58.42 106.68)
 		)
 		(stroke
 			(width 0)
@@ -484,7 +484,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 83.82) (xy 88.9 88.9)
+			(xy 109.22 101.6) (xy 109.22 106.68)
 		)
 		(stroke
 			(width 0)
@@ -494,7 +494,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 71.12) (xy 101.6 76.2)
+			(xy 133.35 88.9) (xy 133.35 93.98)
 		)
 		(stroke
 			(width 0)
@@ -504,7 +504,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 83.82) (xy 127 88.9)
+			(xy 181.61 101.6) (xy 181.61 106.68)
 		)
 		(stroke
 			(width 0)
@@ -514,7 +514,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 71.12) (xy 63.5 76.2)
+			(xy 58.42 88.9) (xy 58.42 93.98)
 		)
 		(stroke
 			(width 0)
@@ -524,7 +524,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 83.82) (xy 114.3 88.9)
+			(xy 157.48 101.6) (xy 157.48 106.68)
 		)
 		(stroke
 			(width 0)
@@ -534,7 +534,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 83.82) (xy 139.7 88.9)
+			(xy 205.74 101.6) (xy 205.74 106.68)
 		)
 		(stroke
 			(width 0)
@@ -544,7 +544,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 71.12) (xy 139.7 76.2)
+			(xy 205.74 88.9) (xy 205.74 93.98)
 		)
 		(stroke
 			(width 0)
@@ -554,7 +554,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 83.82) (xy 76.2 88.9)
+			(xy 83.82 101.6) (xy 83.82 106.68)
 		)
 		(stroke
 			(width 0)
@@ -564,7 +564,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 71.12) (xy 88.9 76.2)
+			(xy 109.22 88.9) (xy 109.22 93.98)
 		)
 		(stroke
 			(width 0)
@@ -574,7 +574,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 83.82) (xy 152.4 88.9)
+			(xy 229.87 101.6) (xy 229.87 106.68)
 		)
 		(stroke
 			(width 0)
@@ -584,7 +584,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 71.12) (xy 152.4 76.2)
+			(xy 229.87 88.9) (xy 229.87 93.98)
 		)
 		(stroke
 			(width 0)
@@ -594,7 +594,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 83.82) (xy 101.6 88.9)
+			(xy 133.35 101.6) (xy 133.35 106.68)
 		)
 		(stroke
 			(width 0)
@@ -604,7 +604,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 71.12) (xy 114.3 76.2)
+			(xy 157.48 88.9) (xy 157.48 93.98)
 		)
 		(stroke
 			(width 0)
@@ -614,7 +614,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 71.12) (xy 76.2 76.2)
+			(xy 83.82 88.9) (xy 83.82 93.98)
 		)
 		(stroke
 			(width 0)
@@ -624,7 +624,7 @@
 	)
 	(global_label "LED_2"
 		(shape input)
-		(at 88.9 71.12 90)
+		(at 109.22 88.9 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -634,7 +634,7 @@
 		)
 		(uuid "4940be3f-688d-4953-ac99-d210f7415fe7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.9 62.5106 90)
+			(at 109.22 80.2906 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -648,7 +648,7 @@
 	)
 	(global_label "LED_5"
 		(shape input)
-		(at 127 71.12 90)
+		(at 181.61 88.9 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -658,7 +658,7 @@
 		)
 		(uuid "8090e10a-9701-4c43-8fd5-6b3e157b2f15")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 127 62.5106 90)
+			(at 181.61 80.2906 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -672,7 +672,7 @@
 	)
 	(global_label "LED_7"
 		(shape input)
-		(at 152.4 71.12 90)
+		(at 229.87 88.9 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -682,7 +682,7 @@
 		)
 		(uuid "81ffbc51-f102-40d8-b7ae-06de4b2e26e3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 152.4 62.5106 90)
+			(at 229.87 80.2906 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -696,7 +696,7 @@
 	)
 	(global_label "LED_6"
 		(shape input)
-		(at 139.7 71.12 90)
+		(at 205.74 88.9 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -706,7 +706,7 @@
 		)
 		(uuid "8b1d4c6e-955a-4bcc-b946-b3cbaca488af")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 62.5106 90)
+			(at 205.74 80.2906 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -720,7 +720,7 @@
 	)
 	(global_label "LED_4"
 		(shape input)
-		(at 114.3 71.12 90)
+		(at 157.48 88.9 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -730,7 +730,7 @@
 		)
 		(uuid "b1f494a6-39bc-4ac4-ad9d-35afb2ae5271")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 114.3 62.5106 90)
+			(at 157.48 80.2906 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -744,7 +744,7 @@
 	)
 	(global_label "LED_3"
 		(shape input)
-		(at 101.6 71.12 90)
+		(at 133.35 88.9 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -754,7 +754,7 @@
 		)
 		(uuid "c6ec6c21-dad8-4837-92fa-d8619d475670")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.6 62.5106 90)
+			(at 133.35 80.2906 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -768,7 +768,7 @@
 	)
 	(global_label "LED_1"
 		(shape input)
-		(at 76.2 71.12 90)
+		(at 83.82 88.9 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -778,7 +778,7 @@
 		)
 		(uuid "d8a99692-ef41-4cfa-aa35-a5e6296c90b8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 62.5106 90)
+			(at 83.82 80.2906 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -792,7 +792,7 @@
 	)
 	(global_label "LED_0"
 		(shape input)
-		(at 63.5 71.12 90)
+		(at 58.42 88.9 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -802,7 +802,7 @@
 		)
 		(uuid "f64f5175-c541-4ea5-b082-0359880b54c2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.5 62.5106 90)
+			(at 58.42 80.2906 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -816,7 +816,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 96.52 0)
+		(at 109.22 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -827,7 +827,7 @@
 		(fields_autoplaced yes)
 		(uuid "1e825f5a-7331-4b67-a94d-e67d71f4415d")
 		(property "Reference" "#PWR030"
-			(at 88.9 102.87 0)
+			(at 109.22 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -838,7 +838,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 101.6 0)
+			(at 109.22 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -848,7 +848,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 96.52 0)
+			(at 109.22 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -859,7 +859,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 96.52 0)
+			(at 109.22 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -870,7 +870,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 96.52 0)
+			(at 109.22 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -894,7 +894,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 114.3 92.71 90)
+		(at 157.48 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -905,7 +905,7 @@
 		(fields_autoplaced yes)
 		(uuid "2b25fbcb-02c7-4a42-9cf1-eee15ea0cfe3")
 		(property "Reference" "D5"
-			(at 118.11 93.0274 90)
+			(at 161.29 110.8074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -915,8 +915,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
-			(at 118.11 95.5674 90)
+		(property "Value" "LTST-C190KRKT"
+			(at 161.29 113.3474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -926,8 +926,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 114.3 92.71 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 157.48 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -938,7 +938,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 92.71 0)
+			(at 157.48 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -949,7 +949,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 114.3 92.71 0)
+			(at 157.48 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -960,7 +960,29 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 114.3 92.71 0)
+			(at 157.48 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 157.48 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190KRKT"
+			(at 157.48 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -987,7 +1009,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 63.5 80.01 0)
+		(at 58.42 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -998,7 +1020,7 @@
 		(fields_autoplaced yes)
 		(uuid "35ed4a9f-70d9-4e69-8708-481080632513")
 		(property "Reference" "R11"
-			(at 66.04 78.7399 0)
+			(at 60.96 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1009,7 +1031,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 66.04 81.2799 0)
+			(at 60.96 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1019,8 +1041,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 61.722 80.01 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 56.642 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1031,7 +1053,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 80.01 0)
+			(at 58.42 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1042,7 +1064,40 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 63.5 80.01 0)
+			(at 58.42 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 58.42 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07330RL"
+			(at 58.42 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" ""
+			(at 58.42 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1069,7 +1124,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 96.52 0)
+		(at 83.82 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1080,7 +1135,7 @@
 		(fields_autoplaced yes)
 		(uuid "3f389cec-f48a-4f50-a2ab-6672cf6bc1df")
 		(property "Reference" "#PWR029"
-			(at 76.2 102.87 0)
+			(at 83.82 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1091,7 +1146,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 101.6 0)
+			(at 83.82 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1101,7 +1156,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 96.52 0)
+			(at 83.82 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1112,7 +1167,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 96.52 0)
+			(at 83.82 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1123,7 +1178,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 96.52 0)
+			(at 83.82 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1147,7 +1202,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 127 80.01 0)
+		(at 181.61 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1158,7 +1213,7 @@
 		(fields_autoplaced yes)
 		(uuid "4c4253bb-2bd6-46b9-9ead-b8dde7a1f0b4")
 		(property "Reference" "R16"
-			(at 129.54 78.7399 0)
+			(at 184.15 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1169,7 +1224,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 129.54 81.2799 0)
+			(at 184.15 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1179,8 +1234,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 125.222 80.01 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 179.832 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1191,7 +1246,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 80.01 0)
+			(at 181.61 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1202,7 +1257,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 127 80.01 0)
+			(at 181.61 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 181.61 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07330RL"
+			(at 181.61 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1229,7 +1306,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 152.4 96.52 0)
+		(at 229.87 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1240,7 +1317,7 @@
 		(fields_autoplaced yes)
 		(uuid "4d9ea94b-ef71-4454-b0cd-a144f273d7ef")
 		(property "Reference" "#PWR035"
-			(at 152.4 102.87 0)
+			(at 229.87 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1251,7 +1328,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 152.4 101.6 0)
+			(at 229.87 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1261,7 +1338,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 96.52 0)
+			(at 229.87 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1272,7 +1349,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 96.52 0)
+			(at 229.87 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1283,7 +1360,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 152.4 96.52 0)
+			(at 229.87 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1307,7 +1384,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 114.3 80.01 0)
+		(at 157.48 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1318,7 +1395,7 @@
 		(fields_autoplaced yes)
 		(uuid "579e7421-46da-4a7c-a414-0678d08b01e7")
 		(property "Reference" "R15"
-			(at 116.84 78.7399 0)
+			(at 160.02 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1329,7 +1406,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 116.84 81.2799 0)
+			(at 160.02 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1339,8 +1416,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 112.522 80.01 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 155.702 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1351,7 +1428,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 80.01 0)
+			(at 157.48 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1362,7 +1439,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 114.3 80.01 0)
+			(at 157.48 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 157.48 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07330RL"
+			(at 157.48 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1389,7 +1488,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 76.2 92.71 90)
+		(at 83.82 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1400,7 +1499,7 @@
 		(fields_autoplaced yes)
 		(uuid "5fac9341-63f9-45eb-b729-c98ffb47b5d9")
 		(property "Reference" "D2"
-			(at 80.01 93.0274 90)
+			(at 87.63 110.8074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1410,8 +1509,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
-			(at 80.01 95.5674 90)
+		(property "Value" "LTST-C190KRKT"
+			(at 87.63 113.3474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1421,8 +1520,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 76.2 92.71 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 83.82 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1433,7 +1532,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 92.71 0)
+			(at 83.82 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1444,7 +1543,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 76.2 92.71 0)
+			(at 83.82 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1455,7 +1554,29 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 76.2 92.71 0)
+			(at 83.82 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 83.82 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190KRKT"
+			(at 83.82 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1482,7 +1603,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 63.5 96.52 0)
+		(at 58.42 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1493,7 +1614,7 @@
 		(fields_autoplaced yes)
 		(uuid "6a857027-1caa-4b07-b8ad-3615c33e1032")
 		(property "Reference" "#PWR01"
-			(at 63.5 102.87 0)
+			(at 58.42 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1504,7 +1625,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 63.5 101.6 0)
+			(at 58.42 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1514,7 +1635,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 96.52 0)
+			(at 58.42 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1525,7 +1646,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 96.52 0)
+			(at 58.42 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1536,7 +1657,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 63.5 96.52 0)
+			(at 58.42 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1560,7 +1681,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 63.5 92.71 90)
+		(at 58.42 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1571,7 +1692,7 @@
 		(fields_autoplaced yes)
 		(uuid "7880f9d8-f8d8-448b-b72c-b1ced8a65faf")
 		(property "Reference" "D1"
-			(at 67.31 93.0274 90)
+			(at 62.23 110.8074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1581,8 +1702,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
-			(at 67.31 95.5674 90)
+		(property "Value" "LTST-C190KRKT"
+			(at 62.23 113.3474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1592,8 +1713,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 63.5 92.71 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 58.42 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1604,7 +1725,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 92.71 0)
+			(at 58.42 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1615,7 +1736,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 63.5 92.71 0)
+			(at 58.42 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1626,7 +1747,29 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 63.5 92.71 0)
+			(at 58.42 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 58.42 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190KRKT"
+			(at 58.42 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1653,7 +1796,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 101.6 92.71 90)
+		(at 133.35 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1664,7 +1807,7 @@
 		(fields_autoplaced yes)
 		(uuid "7f3466a3-e2a6-4351-90d0-f8bb5dbbf193")
 		(property "Reference" "D4"
-			(at 105.41 93.0274 90)
+			(at 137.16 110.8074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1674,8 +1817,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
-			(at 105.41 95.5674 90)
+		(property "Value" "LTST-C190KRKT"
+			(at 137.16 113.3474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1685,8 +1828,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 101.6 92.71 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 133.35 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1697,7 +1840,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 92.71 0)
+			(at 133.35 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1708,7 +1851,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 101.6 92.71 0)
+			(at 133.35 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1719,7 +1862,29 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 101.6 92.71 0)
+			(at 133.35 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 133.35 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190KRKT"
+			(at 133.35 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1746,7 +1911,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 152.4 92.71 90)
+		(at 229.87 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1757,7 +1922,7 @@
 		(fields_autoplaced yes)
 		(uuid "89939e75-9dc4-4944-a5ee-8c8bcf410be7")
 		(property "Reference" "D8"
-			(at 156.21 93.0274 90)
+			(at 233.68 110.8074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1767,8 +1932,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
-			(at 156.21 95.5674 90)
+		(property "Value" "LTST-C190KRKT"
+			(at 233.68 113.3474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1778,8 +1943,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 152.4 92.71 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 229.87 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1790,7 +1955,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 92.71 0)
+			(at 229.87 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1801,7 +1966,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 152.4 92.71 0)
+			(at 229.87 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1812,7 +1977,29 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 152.4 92.71 0)
+			(at 229.87 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 229.87 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190KRKT"
+			(at 229.87 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1839,7 +2026,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 114.3 96.52 0)
+		(at 157.48 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1850,7 +2037,7 @@
 		(fields_autoplaced yes)
 		(uuid "8d429c4c-4687-4f2d-8640-3f88dfb062c6")
 		(property "Reference" "#PWR032"
-			(at 114.3 102.87 0)
+			(at 157.48 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1861,7 +2048,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 101.6 0)
+			(at 157.48 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1871,7 +2058,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 96.52 0)
+			(at 157.48 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1882,7 +2069,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 96.52 0)
+			(at 157.48 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1893,7 +2080,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 114.3 96.52 0)
+			(at 157.48 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1917,7 +2104,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 101.6 80.01 0)
+		(at 133.35 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1928,7 +2115,7 @@
 		(fields_autoplaced yes)
 		(uuid "8e8d4625-f0c5-4068-ad3c-46bd5da75307")
 		(property "Reference" "R14"
-			(at 104.14 78.7399 0)
+			(at 135.89 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1939,7 +2126,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 104.14 81.2799 0)
+			(at 135.89 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1949,8 +2136,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 99.822 80.01 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 131.572 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1961,7 +2148,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 80.01 0)
+			(at 133.35 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1972,7 +2159,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 101.6 80.01 0)
+			(at 133.35 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 133.35 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07330RL"
+			(at 133.35 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1999,7 +2208,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 101.6 96.52 0)
+		(at 133.35 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2010,7 +2219,7 @@
 		(fields_autoplaced yes)
 		(uuid "91b5a815-969b-4cda-83e8-d1c7ab65c9d1")
 		(property "Reference" "#PWR031"
-			(at 101.6 102.87 0)
+			(at 133.35 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2021,7 +2230,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 101.6 101.6 0)
+			(at 133.35 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2031,7 +2240,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 96.52 0)
+			(at 133.35 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2042,7 +2251,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 96.52 0)
+			(at 133.35 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2053,7 +2262,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 101.6 96.52 0)
+			(at 133.35 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2077,7 +2286,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 88.9 80.01 0)
+		(at 109.22 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2088,7 +2297,7 @@
 		(fields_autoplaced yes)
 		(uuid "961abb77-e2f3-4251-b635-945c24d02397")
 		(property "Reference" "R13"
-			(at 91.44 78.7399 0)
+			(at 111.76 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2099,7 +2308,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 91.44 81.2799 0)
+			(at 111.76 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2109,8 +2318,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 87.122 80.01 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 107.442 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2121,7 +2330,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 80.01 0)
+			(at 109.22 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2132,7 +2341,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 88.9 80.01 0)
+			(at 109.22 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 109.22 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07330RL"
+			(at 109.22 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2159,7 +2390,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 139.7 92.71 90)
+		(at 205.74 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2170,7 +2401,7 @@
 		(fields_autoplaced yes)
 		(uuid "b703b99e-e50b-4f1b-8e3c-9544390d9c74")
 		(property "Reference" "D7"
-			(at 143.51 93.0274 90)
+			(at 209.55 110.8074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2180,8 +2411,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
-			(at 143.51 95.5674 90)
+		(property "Value" "LTST-C190KRKT"
+			(at 209.55 113.3474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2191,8 +2422,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 139.7 92.71 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 205.74 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2203,7 +2434,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 92.71 0)
+			(at 205.74 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2214,7 +2445,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 139.7 92.71 0)
+			(at 205.74 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2225,7 +2456,29 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 139.7 92.71 0)
+			(at 205.74 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 205.74 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190KRKT"
+			(at 205.74 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2252,7 +2505,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 139.7 80.01 0)
+		(at 205.74 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2263,7 +2516,7 @@
 		(fields_autoplaced yes)
 		(uuid "bdde13cc-5530-483b-92c9-153aaa5164df")
 		(property "Reference" "R17"
-			(at 142.24 78.7399 0)
+			(at 208.28 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2274,7 +2527,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 142.24 81.2799 0)
+			(at 208.28 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2284,8 +2537,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 137.922 80.01 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 203.962 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2296,7 +2549,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 80.01 0)
+			(at 205.74 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2307,7 +2560,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 139.7 80.01 0)
+			(at 205.74 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 205.74 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07330RL"
+			(at 205.74 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2334,7 +2609,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 88.9 92.71 90)
+		(at 109.22 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2345,7 +2620,7 @@
 		(fields_autoplaced yes)
 		(uuid "de7e53e7-84f8-4d3c-adab-bda8dc3f2abc")
 		(property "Reference" "D3"
-			(at 92.71 93.0274 90)
+			(at 113.03 110.8074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2355,8 +2630,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
-			(at 92.71 95.5674 90)
+		(property "Value" "LTST-C190KRKT"
+			(at 113.03 113.3474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2366,8 +2641,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 88.9 92.71 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 109.22 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2378,7 +2653,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 92.71 0)
+			(at 109.22 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2389,7 +2664,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 88.9 92.71 0)
+			(at 109.22 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2400,7 +2675,29 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 88.9 92.71 0)
+			(at 109.22 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 109.22 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190KRKT"
+			(at 109.22 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2427,7 +2724,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 127 92.71 90)
+		(at 181.61 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2438,7 +2735,7 @@
 		(fields_autoplaced yes)
 		(uuid "e12adfcc-9861-461a-a779-a0e1c62585e0")
 		(property "Reference" "D6"
-			(at 130.81 93.0274 90)
+			(at 185.42 110.8074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2448,8 +2745,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
-			(at 130.81 95.5674 90)
+		(property "Value" "LTST-C190KRKT"
+			(at 185.42 113.3474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2459,8 +2756,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 127 92.71 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 181.61 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2471,7 +2768,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 92.71 0)
+			(at 181.61 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2482,7 +2779,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 127 92.71 0)
+			(at 181.61 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2493,7 +2790,29 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 127 92.71 0)
+			(at 181.61 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 181.61 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190KRKT"
+			(at 181.61 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2520,7 +2839,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 76.2 80.01 0)
+		(at 83.82 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2531,7 +2850,7 @@
 		(fields_autoplaced yes)
 		(uuid "e4150fcb-295a-40af-a2f4-f6b905597509")
 		(property "Reference" "R12"
-			(at 78.74 78.7399 0)
+			(at 86.36 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2542,7 +2861,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 78.74 81.2799 0)
+			(at 86.36 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2552,8 +2871,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 74.422 80.01 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 82.042 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2564,7 +2883,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 80.01 0)
+			(at 83.82 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2575,7 +2894,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 76.2 80.01 0)
+			(at 83.82 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 83.82 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07330RL"
+			(at 83.82 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2602,7 +2943,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 139.7 96.52 0)
+		(at 205.74 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2613,7 +2954,7 @@
 		(fields_autoplaced yes)
 		(uuid "e45822ac-83a9-4b41-8e91-cf4ff4a3b2d3")
 		(property "Reference" "#PWR034"
-			(at 139.7 102.87 0)
+			(at 205.74 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2624,7 +2965,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.7 101.6 0)
+			(at 205.74 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2634,7 +2975,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 96.52 0)
+			(at 205.74 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2645,7 +2986,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 96.52 0)
+			(at 205.74 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2656,7 +2997,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 139.7 96.52 0)
+			(at 205.74 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2680,7 +3021,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 152.4 80.01 0)
+		(at 229.87 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2691,7 +3032,7 @@
 		(fields_autoplaced yes)
 		(uuid "ea20223b-8388-4960-8f95-4573ef43765b")
 		(property "Reference" "R18"
-			(at 154.94 78.7399 0)
+			(at 232.41 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2702,7 +3043,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 154.94 81.2799 0)
+			(at 232.41 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2712,8 +3053,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 150.622 80.01 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 228.092 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2724,7 +3065,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 80.01 0)
+			(at 229.87 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2735,7 +3076,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 152.4 80.01 0)
+			(at 229.87 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 229.87 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07330RL"
+			(at 229.87 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2762,7 +3125,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 127 96.52 0)
+		(at 181.61 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2773,7 +3136,7 @@
 		(fields_autoplaced yes)
 		(uuid "ef3159dc-499e-4910-b99e-76c689ba107a")
 		(property "Reference" "#PWR033"
-			(at 127 102.87 0)
+			(at 181.61 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2784,7 +3147,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 127 101.6 0)
+			(at 181.61 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2794,7 +3157,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 96.52 0)
+			(at 181.61 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2805,7 +3168,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 96.52 0)
+			(at 181.61 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2816,7 +3179,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 127 96.52 0)
+			(at 181.61 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -569,7 +569,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(global_label "VIDEO_G3"
+	(global_label "DVI_EXT_VIDEO_G3"
 		(shape output)
 		(at 151.13 90.17 180)
 		(fields_autoplaced yes)
@@ -593,7 +593,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_G2"
+	(global_label "DVI_EXT_VIDEO_G2"
 		(shape output)
 		(at 151.13 97.79 180)
 		(fields_autoplaced yes)
@@ -617,7 +617,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_R2"
+	(global_label "DVI_EXT_VIDEO_R2"
 		(shape output)
 		(at 151.13 95.25 180)
 		(fields_autoplaced yes)
@@ -641,7 +641,7 @@
 			)
 		)
 	)
-	(global_label "DVI_3V3_REVIEW"
+	(global_label "CARRIER_3V3"
 		(shape passive)
 		(at 163.83 92.71 0)
 		(fields_autoplaced yes)
@@ -653,7 +653,7 @@
 		)
 		(uuid "47863268-695c-43de-abf4-f9c8ccb328aa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.8229 92.71 0)
+			(at 178.1015 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -665,7 +665,7 @@
 			)
 		)
 	)
-	(global_label "DVI_3V3_REVIEW"
+	(global_label "CARRIER_3V3"
 		(shape passive)
 		(at 163.83 100.33 0)
 		(fields_autoplaced yes)
@@ -677,7 +677,7 @@
 		)
 		(uuid "4ce6e235-282f-4cfc-afc6-7ac5c85199d1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.8229 100.33 0)
+			(at 178.1015 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -689,7 +689,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_DE"
+	(global_label "DVI_EXT_VIDEO_DE"
 		(shape output)
 		(at 107.95 97.79 180)
 		(fields_autoplaced yes)
@@ -713,7 +713,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_R3"
+	(global_label "DVI_EXT_VIDEO_R3"
 		(shape output)
 		(at 151.13 87.63 180)
 		(fields_autoplaced yes)
@@ -737,7 +737,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_B3"
+	(global_label "DVI_EXT_VIDEO_B3"
 		(shape output)
 		(at 107.95 87.63 180)
 		(fields_autoplaced yes)
@@ -761,7 +761,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_B2"
+	(global_label "DVI_EXT_VIDEO_B2"
 		(shape output)
 		(at 107.95 95.25 180)
 		(fields_autoplaced yes)
@@ -785,7 +785,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_R0"
+	(global_label "DVI_EXT_VIDEO_R0"
 		(shape output)
 		(at 163.83 95.25 0)
 		(fields_autoplaced yes)
@@ -809,7 +809,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_PCLK"
+	(global_label "DVI_EXT_VIDEO_PCLK"
 		(shape output)
 		(at 120.65 87.63 0)
 		(fields_autoplaced yes)
@@ -833,7 +833,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_B1"
+	(global_label "DVI_EXT_VIDEO_B1"
 		(shape output)
 		(at 120.65 95.25 0)
 		(fields_autoplaced yes)
@@ -857,7 +857,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_G0"
+	(global_label "DVI_EXT_VIDEO_G0"
 		(shape output)
 		(at 163.83 97.79 0)
 		(fields_autoplaced yes)
@@ -881,7 +881,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_B0"
+	(global_label "DVI_EXT_VIDEO_B0"
 		(shape output)
 		(at 107.95 90.17 180)
 		(fields_autoplaced yes)
@@ -905,7 +905,7 @@
 			)
 		)
 	)
-	(global_label "DVI_3V3_REVIEW"
+	(global_label "CARRIER_3V3"
 		(shape passive)
 		(at 120.65 92.71 0)
 		(fields_autoplaced yes)
@@ -917,7 +917,7 @@
 		)
 		(uuid "9f75e478-7213-4b43-8bce-d44c6821aac2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.6429 92.71 0)
+			(at 134.9215 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -929,7 +929,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_VSYNC"
+	(global_label "DVI_EXT_VIDEO_VSYNC"
 		(shape output)
 		(at 120.65 97.79 0)
 		(fields_autoplaced yes)
@@ -953,7 +953,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_G1"
+	(global_label "DVI_EXT_VIDEO_G1"
 		(shape output)
 		(at 163.83 90.17 0)
 		(fields_autoplaced yes)
@@ -977,7 +977,7 @@
 			)
 		)
 	)
-	(global_label "DVI_3V3_REVIEW"
+	(global_label "CARRIER_3V3"
 		(shape passive)
 		(at 120.65 100.33 0)
 		(fields_autoplaced yes)
@@ -989,7 +989,7 @@
 		)
 		(uuid "e1f8e126-15d2-4a61-a7da-cc9f9c7bda44")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.6429 100.33 0)
+			(at 134.9215 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1001,7 +1001,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_R1"
+	(global_label "DVI_EXT_VIDEO_R1"
 		(shape output)
 		(at 163.83 87.63 0)
 		(fields_autoplaced yes)
@@ -1025,7 +1025,7 @@
 			)
 		)
 	)
-	(global_label "VIDEO_HSYNC"
+	(global_label "DVI_EXT_VIDEO_HSYNC"
 		(shape output)
 		(at 120.65 90.17 0)
 		(fields_autoplaced yes)
@@ -1081,7 +1081,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FPGA_Carrier:Pmod_Samtec_SSW_106_02_G_D_RA"
 			(at 156.21 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1092,7 +1092,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.samtec.com/products/ssw-106-02-g-d-ra"
 			(at 156.21 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1104,6 +1104,28 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 156.21 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SSW-106-02-G-D-RA"
+			(at 156.21 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
 			(at 156.21 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1270,7 +1292,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FPGA_Carrier:Pmod_Samtec_SSW_106_02_G_D_RA"
 			(at 113.03 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1281,7 +1303,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.samtec.com/products/ssw-106-02-g-d-ra"
 			(at 113.03 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1293,6 +1315,28 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 113.03 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SSW-106-02-G-D-RA"
+			(at 113.03 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
 			(at 113.03 92.71 0)
 			(hide yes)
 			(show_name no)

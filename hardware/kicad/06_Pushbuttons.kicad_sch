@@ -425,9 +425,39 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 120.65 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21d5e6b5-3f23-4ea3-be13-b365f15246e7")
+	)
+	(junction
+		(at 187.96 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3175f5d4-a2ba-40a2-8e7d-ca57aa638df8")
+	)
+	(junction
+		(at 120.65 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47d9cb3d-ab27-4760-be39-429728b7dc65")
+	)
+	(junction
+		(at 120.65 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e5daf71-53d1-4892-82b5-f6ee867d4ac5")
+	)
+	(junction
+		(at 55.88 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cde54431-35cb-4d57-ad2c-4156f0ab5af5")
+	)
 	(wire
 		(pts
-			(xy 121.92 85.09) (xy 127 85.09)
+			(xy 114.3 85.09) (xy 120.65 85.09)
 		)
 		(stroke
 			(width 0)
@@ -447,7 +477,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 63.5) (xy 127 63.5)
+			(xy 114.3 57.15) (xy 120.65 57.15)
 		)
 		(stroke
 			(width 0)
@@ -457,7 +487,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 85.09) (xy 72.39 85.09)
+			(xy 49.53 85.09) (xy 55.88 85.09)
 		)
 		(stroke
 			(width 0)
@@ -467,7 +497,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 63.5) (xy 140.97 63.5)
+			(xy 134.62 57.15) (xy 140.97 57.15)
 		)
 		(stroke
 			(width 0)
@@ -477,7 +507,17 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 105.41) (xy 140.97 105.41)
+			(xy 120.65 96.52) (xy 120.65 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32de2b35-608d-4807-a9bb-188e8dda1e23")
+	)
+	(wire
+		(pts
+			(xy 134.62 113.03) (xy 140.97 113.03)
 		)
 		(stroke
 			(width 0)
@@ -487,7 +527,17 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 85.09) (xy 195.58 85.09)
+			(xy 187.96 81.28) (xy 187.96 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a71ed36-d814-4d3b-9151-781ae17ef731")
+	)
+	(wire
+		(pts
+			(xy 201.93 85.09) (xy 208.28 85.09)
 		)
 		(stroke
 			(width 0)
@@ -497,7 +547,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 105.41) (xy 127 105.41)
+			(xy 114.3 113.03) (xy 120.65 113.03)
 		)
 		(stroke
 			(width 0)
@@ -507,7 +557,27 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 85.09) (xy 86.36 85.09)
+			(xy 120.65 81.28) (xy 120.65 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f8c47d0-921e-472e-8f54-2cab887eae13")
+	)
+	(wire
+		(pts
+			(xy 120.65 68.58) (xy 120.65 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "718d7ba9-3d94-4bd4-94ec-bb60d871b348")
+	)
+	(wire
+		(pts
+			(xy 69.85 85.09) (xy 76.2 85.09)
 		)
 		(stroke
 			(width 0)
@@ -517,7 +587,17 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 85.09) (xy 182.88 85.09)
+			(xy 120.65 57.15) (xy 127 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e4e5f54-dc1a-430b-8a96-3959a42fcb1f")
+	)
+	(wire
+		(pts
+			(xy 181.61 85.09) (xy 187.96 85.09)
 		)
 		(stroke
 			(width 0)
@@ -525,9 +605,109 @@
 		)
 		(uuid "82afd8d5-03bb-4879-9258-8fdd0e18e646")
 	)
-	(global_label "BTN_LEFT"
+	(wire
+		(pts
+			(xy 120.65 109.22) (xy 120.65 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "906bde3f-9e25-4772-938b-f8c2f3c3b9f8")
+	)
+	(wire
+		(pts
+			(xy 55.88 85.09) (xy 62.23 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "954ea9de-dcb3-49f5-8635-43573ea43ecb")
+	)
+	(wire
+		(pts
+			(xy 187.96 85.09) (xy 194.31 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a268d37-f258-4945-a5d5-4a4c350471d2")
+	)
+	(wire
+		(pts
+			(xy 187.96 68.58) (xy 187.96 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a63e3d54-075b-4243-87c5-cfc7e3834eb3")
+	)
+	(wire
+		(pts
+			(xy 120.65 53.34) (xy 120.65 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1e096e6-8a9b-4e8b-8ed2-e54a8f1d59b8")
+	)
+	(wire
+		(pts
+			(xy 120.65 40.64) (xy 120.65 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3d501dc-32f8-491b-ae8c-4668f9fc7c55")
+	)
+	(wire
+		(pts
+			(xy 120.65 113.03) (xy 127 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d438d703-8d2c-4220-8135-344fcc4a7b33")
+	)
+	(wire
+		(pts
+			(xy 55.88 68.58) (xy 55.88 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e01b3822-2966-4fb6-b607-1d7724d055d2")
+	)
+	(wire
+		(pts
+			(xy 55.88 81.28) (xy 55.88 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0ad592c-66c5-4cfa-a9cb-0b4ff2668790")
+	)
+	(wire
+		(pts
+			(xy 120.65 85.09) (xy 127 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f95077a4-7014-443b-8f6c-46b5a0c3bee0")
+	)
+	(global_label "CR01_DRV_BTN_LEFT"
 		(shape output)
-		(at 67.31 85.09 180)
+		(at 49.53 85.09 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -537,7 +717,7 @@
 		)
 		(uuid "016f940b-87e4-4141-a06c-ff381c09e9e0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.5558 85.09 0)
+			(at 37.7758 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -549,9 +729,57 @@
 			)
 		)
 	)
-	(global_label "BTN_UP"
+	(global_label "CARRIER_3V3"
+		(shape input)
+		(at 187.96 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "31abe621-8a1e-4e55-bbf6-98d3a5c24441")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.3428 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CARRIER_3V3"
+		(shape input)
+		(at 120.65 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3cab1eff-532a-4db2-b89e-c93a2cc0ad49")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 136.0328 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CR01_DRV_BTN_UP"
 		(shape output)
-		(at 121.92 63.5 180)
+		(at 114.3 57.15 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -561,7 +789,7 @@
 		)
 		(uuid "3d3b3b02-7a9a-4edf-9876-f3bb0661bff6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.7986 63.5 0)
+			(at 104.1786 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -573,9 +801,33 @@
 			)
 		)
 	)
-	(global_label "BTN_RIGHT"
+	(global_label "CARRIER_3V3"
+		(shape input)
+		(at 55.88 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6bbc447d-15d0-4f2f-8042-f08ac586b153")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.2628 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CR01_DRV_BTN_RIGHT"
 		(shape output)
-		(at 177.8 85.09 180)
+		(at 181.61 85.09 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -585,7 +837,7 @@
 		)
 		(uuid "72235d34-ccbc-4bc9-b79e-91db4134c401")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 164.8362 85.09 0)
+			(at 168.6462 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -597,9 +849,9 @@
 			)
 		)
 	)
-	(global_label "BTN_DOWN"
+	(global_label "CR01_DRV_BTN_DOWN"
 		(shape output)
-		(at 121.92 105.41 180)
+		(at 114.3 113.03 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -609,7 +861,7 @@
 		)
 		(uuid "a7ca6297-8f82-4112-89e8-33c12ec4afb1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.0167 105.41 0)
+			(at 101.3967 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -621,9 +873,9 @@
 			)
 		)
 	)
-	(global_label "BTN_OK"
+	(global_label "CR01_DRV_BTN_OK"
 		(shape output)
-		(at 121.92 85.09 180)
+		(at 114.3 85.09 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -633,7 +885,7 @@
 		)
 		(uuid "bf6e8af1-84f7-4d66-a700-2400efec457e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.7986 85.09 0)
+			(at 104.1786 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -645,9 +897,57 @@
 			)
 		)
 	)
+	(global_label "CARRIER_3V3"
+		(shape input)
+		(at 120.65 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cb078e4c-f558-4bd9-9e4c-a1aa9d32769d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 136.0328 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CARRIER_3V3"
+		(shape input)
+		(at 120.65 40.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d81e53f3-5250-45f0-979c-e453224a6c7e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 136.0328 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
-		(at 205.74 85.09 90)
+		(at 218.44 85.09 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -658,7 +958,7 @@
 		(fields_autoplaced yes)
 		(uuid "16306c7f-48e4-4539-96c0-9d64d8364d32")
 		(property "Reference" "#PWR049"
-			(at 212.09 85.09 0)
+			(at 224.79 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -669,7 +969,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 209.55 85.0899 90)
+			(at 222.25 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -680,7 +980,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 85.09 0)
+			(at 218.44 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -691,7 +991,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 85.09 0)
+			(at 218.44 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -702,7 +1002,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 205.74 85.09 0)
+			(at 218.44 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -726,7 +1026,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 96.52 85.09 90)
+		(at 86.36 85.09 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -737,7 +1037,7 @@
 		(fields_autoplaced yes)
 		(uuid "27cd170a-529b-44be-a26f-99a7148376aa")
 		(property "Reference" "#PWR046"
-			(at 102.87 85.09 0)
+			(at 92.71 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -748,7 +1048,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 100.33 85.0899 90)
+			(at 90.17 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -759,7 +1059,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 85.09 0)
+			(at 86.36 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -770,7 +1070,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 85.09 0)
+			(at 86.36 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -781,7 +1081,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 85.09 0)
+			(at 86.36 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -805,7 +1105,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 200.66 85.09 0)
+		(at 213.36 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -816,7 +1116,7 @@
 		(fields_autoplaced yes)
 		(uuid "538bd469-bd13-4435-92ea-5fd3dcf71245")
 		(property "Reference" "SW12"
-			(at 200.66 77.47 0)
+			(at 213.36 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -826,7 +1126,7 @@
 			)
 		)
 		(property "Value" "PTS645SK43SMTR92_LFS"
-			(at 200.66 80.01 0)
+			(at 213.36 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -835,8 +1135,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 200.66 80.01 0)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+			(at 213.36 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -847,7 +1147,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 80.01 0)
+			(at 213.36 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -858,7 +1158,29 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 200.66 85.09 0)
+			(at 213.36 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 213.36 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS645SK43SMTR92 LFS"
+			(at 213.36 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -915,7 +1237,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 130.81 86.868 90)
 			(hide yes)
 			(show_name no)
@@ -948,6 +1270,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 130.81 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "db388eb3-7985-4cc9-8686-cc7d5bd49c68")
 		)
@@ -965,7 +1298,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 186.69 85.09 90)
+		(at 120.65 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -974,29 +1307,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7c98d96a-f0b1-4108-b64e-826d2149086e")
-		(property "Reference" "R30"
-			(at 186.69 78.74 90)
+		(uuid "784191f4-2c1e-4602-bf09-2c2f2dafcff4")
+		(property "Reference" "R40"
+			(at 123.19 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 186.69 81.28 90)
+		(property "Value" "10k"
+			(at 123.19 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 186.69 86.868 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 118.872 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1007,7 +1342,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 85.09 0)
+			(at 120.65 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1018,7 +1353,109 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 186.69 85.09 0)
+			(at 120.65 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 120.65 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14973d73-7222-4a77-8d05-5dbabf96ae40")
+		)
+		(pin "2"
+			(uuid "0310cb47-259f-4aa4-9408-f31849958241")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/1fa11921-10bd-431f-8123-73074dc341ff"
+					(reference "R40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 198.12 85.09 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7c98d96a-f0b1-4108-b64e-826d2149086e")
+		(property "Reference" "R30"
+			(at 198.12 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 198.12 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 198.12 86.868 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 198.12 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 198.12 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1045,7 +1482,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 146.05 105.41 0)
+		(at 146.05 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1056,7 +1493,7 @@
 		(fields_autoplaced yes)
 		(uuid "804c259f-83eb-4b3b-be4d-3f0186e953eb")
 		(property "Reference" "SW10"
-			(at 146.05 97.79 0)
+			(at 146.05 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1066,7 +1503,7 @@
 			)
 		)
 		(property "Value" "PTS645SK43SMTR92_LFS"
-			(at 146.05 100.33 0)
+			(at 146.05 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1075,8 +1512,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 146.05 100.33 0)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+			(at 146.05 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1087,7 +1524,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 100.33 0)
+			(at 146.05 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1098,7 +1535,29 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 146.05 105.41 0)
+			(at 146.05 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 146.05 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS645SK43SMTR92 LFS"
+			(at 146.05 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1124,8 +1583,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 91.44 85.09 0)
+		(lib_id "Device:R")
+		(at 120.65 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1134,29 +1593,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a4dadf17-c64a-4c4f-a01e-707bd4ec394d")
-		(property "Reference" "SW11"
-			(at 91.44 77.47 0)
+		(uuid "85c9c5df-7c8c-42c4-bfd1-cfff94e8add5")
+		(property "Reference" "R42"
+			(at 123.19 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "PTS645SK43SMTR92_LFS"
-			(at 91.44 80.01 0)
+		(property "Value" "10k"
+			(at 123.19 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 91.44 80.01 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 118.872 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1167,7 +1628,284 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 80.01 0)
+			(at 120.65 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 120.65 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 120.65 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36aed9ef-1c51-45e6-86d2-68904ceec814")
+		)
+		(pin "2"
+			(uuid "28f51613-a79b-45ab-aab7-7bdbe4079432")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/1fa11921-10bd-431f-8123-73074dc341ff"
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 120.65 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9c38a898-4067-4fef-9a86-0078c114d604")
+		(property "Reference" "R41"
+			(at 123.19 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 123.19 78.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 118.872 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 120.65 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 120.65 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ecc41dd2-5056-4b7c-817a-ee3e8dbfdfba")
+		)
+		(pin "2"
+			(uuid "5c9335de-f16c-4c61-ad8e-70c6043e5769")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/1fa11921-10bd-431f-8123-73074dc341ff"
+					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 55.88 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a1557b75-8da8-4401-b941-9c1b411921ae")
+		(property "Reference" "R44"
+			(at 58.42 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 58.42 78.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 54.102 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 55.88 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 55.88 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d7a6c5ef-31f2-40cd-af90-7d9864453243")
+		)
+		(pin "2"
+			(uuid "2a2370a6-4c33-4b22-b2a0-4a58855fba5f")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/1fa11921-10bd-431f-8123-73074dc341ff"
+					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 81.28 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a4dadf17-c64a-4c4f-a01e-707bd4ec394d")
+		(property "Reference" "SW11"
+			(at 81.28 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PTS645SK43SMTR92_LFS"
+			(at 81.28 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+			(at 81.28 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1178,7 +1916,29 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 91.44 85.09 0)
+			(at 81.28 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS645SK43SMTR92 LFS"
+			(at 81.28 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 81.28 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1205,7 +1965,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 151.13 105.41 90)
+		(at 151.13 113.03 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1216,7 +1976,7 @@
 		(fields_autoplaced yes)
 		(uuid "a7974e1d-63eb-46a7-ab2d-daba73db19cc")
 		(property "Reference" "#PWR047"
-			(at 157.48 105.41 0)
+			(at 157.48 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1227,7 +1987,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 154.94 105.4099 90)
+			(at 154.94 113.0299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1238,7 +1998,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 105.41 0)
+			(at 151.13 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1249,7 +2009,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 105.41 0)
+			(at 151.13 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1260,7 +2020,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 151.13 105.41 0)
+			(at 151.13 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1284,7 +2044,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 146.05 63.5 0)
+		(at 146.05 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1295,7 +2055,7 @@
 		(fields_autoplaced yes)
 		(uuid "b96e7319-eca8-4e3d-8441-4709084cb9a3")
 		(property "Reference" "SW9"
-			(at 146.05 55.88 0)
+			(at 146.05 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1305,7 +2065,7 @@
 			)
 		)
 		(property "Value" "PTS645SK43SMTR92_LFS"
-			(at 146.05 58.42 0)
+			(at 146.05 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1314,8 +2074,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 146.05 58.42 0)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+			(at 146.05 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1326,7 +2086,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 58.42 0)
+			(at 146.05 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1337,7 +2097,29 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 146.05 63.5 0)
+			(at 146.05 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 146.05 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS645SK43SMTR92 LFS"
+			(at 146.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1364,7 +2146,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 76.2 85.09 90)
+		(at 66.04 85.09 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1375,7 +2157,7 @@
 		(fields_autoplaced yes)
 		(uuid "c746bfa7-3e23-4a45-bc75-c4f2371d424f")
 		(property "Reference" "R29"
-			(at 76.2 78.74 90)
+			(at 66.04 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1385,7 +2167,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 76.2 81.28 90)
+			(at 66.04 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1394,8 +2176,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 76.2 86.868 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 66.04 86.868 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1406,7 +2188,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 85.09 0)
+			(at 66.04 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1417,7 +2199,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 76.2 85.09 0)
+			(at 66.04 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 66.04 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1444,7 +2237,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 151.13 63.5 90)
+		(at 151.13 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1455,7 +2248,7 @@
 		(fields_autoplaced yes)
 		(uuid "cd1ec889-dad2-4b60-b82c-0c9a7a2b4c2a")
 		(property "Reference" "#PWR045"
-			(at 157.48 63.5 0)
+			(at 157.48 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1466,7 +2259,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 154.94 63.4999 90)
+			(at 154.94 57.1499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1477,7 +2270,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 63.5 0)
+			(at 151.13 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1488,7 +2281,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 63.5 0)
+			(at 151.13 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1499,7 +2292,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 151.13 63.5 0)
+			(at 151.13 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1523,7 +2316,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 130.81 105.41 90)
+		(at 130.81 113.03 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1534,7 +2327,7 @@
 		(fields_autoplaced yes)
 		(uuid "df335b4c-0316-45d3-9064-182b334a5442")
 		(property "Reference" "R28"
-			(at 130.81 99.06 90)
+			(at 130.81 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1544,7 +2337,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 130.81 101.6 90)
+			(at 130.81 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1553,8 +2346,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 130.81 107.188 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 130.81 114.808 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1565,7 +2358,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 105.41 0)
+			(at 130.81 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1576,7 +2369,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 130.81 105.41 0)
+			(at 130.81 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 130.81 113.03 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1682,7 +2486,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 130.81 63.5 90)
+		(at 130.81 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1693,7 +2497,7 @@
 		(fields_autoplaced yes)
 		(uuid "e9b19502-ef87-4f6e-8398-42d2401751fb")
 		(property "Reference" "R27"
-			(at 130.81 57.15 90)
+			(at 130.81 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1703,7 +2507,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 130.81 59.69 90)
+			(at 130.81 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1712,8 +2516,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 130.81 65.278 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 130.81 58.928 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1724,7 +2528,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 63.5 0)
+			(at 130.81 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1735,7 +2539,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 130.81 63.5 0)
+			(at 130.81 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 130.81 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1792,7 +2607,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
 			(at 146.05 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -1825,6 +2640,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "C&K"
+			(at 146.05 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS645SK43SMTR92 LFS"
+			(at 146.05 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ae4bdc34-9780-489f-8fb1-66e22914d175")
 		)
@@ -1835,6 +2672,99 @@
 			(project "FPGA_Educational_Carrier"
 				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/1fa11921-10bd-431f-8123-73074dc341ff"
 					(reference "SW13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 187.96 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fd7b95dc-c072-4892-b7b8-afc2c70cf1d8")
+		(property "Reference" "R43"
+			(at 190.5 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 190.5 78.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 186.182 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 187.96 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 187.96 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "354de4d6-66f9-4475-be97-135b33d33f0b")
+		)
+		(pin "2"
+			(uuid "49f364b5-ed5d-4a9b-846d-2b0a4e2a6d1a")
+		)
+		(instances
+			(project "FPGA_Educational_Carrier"
+				(path "/dfa06d0e-b70e-436a-b3ba-46bc8e16dcdc/1fa11921-10bd-431f-8123-73074dc341ff"
+					(reference "R43")
 					(unit 1)
 				)
 			)

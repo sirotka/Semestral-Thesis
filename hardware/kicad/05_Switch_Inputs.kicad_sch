@@ -451,38 +451,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(no_connect
-		(at 74.93 121.92)
-		(uuid "24e33168-3799-46f0-9156-bdecf9a82d79")
-	)
-	(no_connect
-		(at 74.93 66.04)
-		(uuid "2896714e-39ca-4d4b-a8ae-86702a56809d")
-	)
-	(no_connect
-		(at 74.93 93.98)
-		(uuid "31fc767d-933a-47e3-a05e-ae9048d3391c")
-	)
-	(no_connect
-		(at 74.93 80.01)
-		(uuid "3328f64c-28a9-427f-b366-29abd74259d5")
-	)
-	(no_connect
-		(at 74.93 107.95)
-		(uuid "33dd675a-2622-485c-9674-04348b90b4a9")
-	)
-	(no_connect
-		(at 74.93 135.89)
-		(uuid "dbff0d1f-6233-40b4-928b-6a0469ac82c7")
-	)
-	(no_connect
-		(at 74.93 38.1)
-		(uuid "e1157ab1-7f3f-49c4-9745-4e9cc218b3d0")
-	)
-	(no_connect
-		(at 74.93 52.07)
-		(uuid "e386b69e-c50f-40dc-8d2c-9e9cde15c40f")
-	)
 	(wire
 		(pts
 			(xy 60.96 68.58) (xy 64.77 68.58)
@@ -643,7 +611,31 @@
 		)
 		(uuid "f513219c-67b4-4e25-ad42-1c9d7f4ba71f")
 	)
-	(global_label "SW_0"
+	(global_label "CARRIER_3V3"
+		(shape input)
+		(at 74.93 107.95 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0708ec4e-80e8-4ad7-97ca-e1f95e148c79")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 90.3128 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CR01_DRV_SW_0"
 		(shape output)
 		(at 49.53 40.64 180)
 		(fields_autoplaced yes)
@@ -667,7 +659,7 @@
 			)
 		)
 	)
-	(global_label "SW_1"
+	(global_label "CR01_DRV_SW_1"
 		(shape output)
 		(at 49.53 54.61 180)
 		(fields_autoplaced yes)
@@ -691,7 +683,7 @@
 			)
 		)
 	)
-	(global_label "SW_2"
+	(global_label "CR01_DRV_SW_2"
 		(shape output)
 		(at 49.53 68.58 180)
 		(fields_autoplaced yes)
@@ -715,7 +707,31 @@
 			)
 		)
 	)
-	(global_label "SW_5"
+	(global_label "CARRIER_3V3"
+		(shape input)
+		(at 74.93 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5723b659-ad9c-4449-b567-3f24610da631")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 90.3128 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CR01_DRV_SW_5"
 		(shape output)
 		(at 49.53 110.49 180)
 		(fields_autoplaced yes)
@@ -739,7 +755,31 @@
 			)
 		)
 	)
-	(global_label "SW_3"
+	(global_label "CARRIER_3V3"
+		(shape input)
+		(at 74.93 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7c17149e-5fa7-4318-a5b3-c67ba3e107e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 90.3128 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CR01_DRV_SW_3"
 		(shape output)
 		(at 49.53 82.55 180)
 		(fields_autoplaced yes)
@@ -763,7 +803,7 @@
 			)
 		)
 	)
-	(global_label "SW_4"
+	(global_label "CR01_DRV_SW_4"
 		(shape output)
 		(at 49.53 96.52 180)
 		(fields_autoplaced yes)
@@ -787,7 +827,7 @@
 			)
 		)
 	)
-	(global_label "SW_6"
+	(global_label "CR01_DRV_SW_6"
 		(shape output)
 		(at 49.53 124.46 180)
 		(fields_autoplaced yes)
@@ -811,7 +851,31 @@
 			)
 		)
 	)
-	(global_label "SW_7"
+	(global_label "CARRIER_3V3"
+		(shape input)
+		(at 74.93 66.04 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c7920ccb-ed87-4018-80f8-83d8dd19c773")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 90.3128 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CR01_DRV_SW_7"
 		(shape output)
 		(at 49.53 138.43 180)
 		(fields_autoplaced yes)
@@ -832,6 +896,102 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "CARRIER_3V3"
+		(shape input)
+		(at 74.93 38.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d5b25a65-41fc-4a0e-84f7-673e66a9f25a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 90.3128 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CARRIER_3V3"
+		(shape input)
+		(at 74.93 52.07 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e028fb80-c7ff-4974-a33f-32f289e9a6fa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 90.3128 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CARRIER_3V3"
+		(shape input)
+		(at 74.93 80.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e08ca9a3-b7d4-4362-bcfa-3fa5fe139791")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 90.3128 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CARRIER_3V3"
+		(shape input)
+		(at 74.93 135.89 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f52a4ba2-fda4-439d-a44f-aa1a774e7c3b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 90.3128 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -867,7 +1027,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FPGA_Carrier:JS102011SCQN"
 			(at 69.85 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -890,6 +1050,28 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "JS102011SCQN"
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
 			(at 69.85 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -950,7 +1132,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FPGA_Carrier:JS102011SCQN"
 			(at 69.85 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -973,6 +1155,28 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
+			(at 69.85 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "JS102011SCQN"
+			(at 69.85 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
 			(at 69.85 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -1033,7 +1237,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FPGA_Carrier:JS102011SCQN"
 			(at 69.85 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1056,6 +1260,28 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
+			(at 69.85 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "JS102011SCQN"
+			(at 69.85 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
 			(at 69.85 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1195,7 +1421,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 57.15 126.238 90)
 			(hide yes)
 			(show_name no)
@@ -1219,6 +1445,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 57.15 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 57.15 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 57.15 124.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1275,7 +1523,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 57.15 42.418 90)
 			(hide yes)
 			(show_name no)
@@ -1299,6 +1547,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 57.15 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 57.15 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 57.15 40.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1355,7 +1625,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 57.15 70.358 90)
 			(hide yes)
 			(show_name no)
@@ -1379,6 +1649,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 57.15 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 57.15 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 57.15 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1435,7 +1727,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FPGA_Carrier:JS102011SCQN"
 			(at 69.85 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -1458,6 +1750,28 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
+			(at 69.85 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "JS102011SCQN"
+			(at 69.85 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
 			(at 69.85 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -1518,7 +1832,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 57.15 112.268 90)
 			(hide yes)
 			(show_name no)
@@ -1542,6 +1856,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 57.15 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 57.15 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 57.15 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1598,7 +1934,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 57.15 56.388 90)
 			(hide yes)
 			(show_name no)
@@ -1622,6 +1958,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 57.15 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 57.15 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 57.15 54.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1757,7 +2115,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FPGA_Carrier:JS102011SCQN"
 			(at 69.85 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1780,6 +2138,28 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
+			(at 69.85 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "JS102011SCQN"
+			(at 69.85 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
 			(at 69.85 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1998,7 +2378,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 57.15 140.208 90)
 			(hide yes)
 			(show_name no)
@@ -2022,6 +2402,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 57.15 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 57.15 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 57.15 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2078,7 +2480,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 57.15 84.328 90)
 			(hide yes)
 			(show_name no)
@@ -2102,6 +2504,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 57.15 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 57.15 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 57.15 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2158,7 +2582,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FPGA_Carrier:JS102011SCQN"
 			(at 69.85 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2181,6 +2605,28 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
+			(at 69.85 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "JS102011SCQN"
+			(at 69.85 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
 			(at 69.85 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2320,7 +2766,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 57.15 98.298 90)
 			(hide yes)
 			(show_name no)
@@ -2344,6 +2790,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 57.15 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 57.15 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 57.15 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2400,7 +2868,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FPGA_Carrier:JS102011SCQN"
 			(at 69.85 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -2423,6 +2891,28 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
+			(at 69.85 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "JS102011SCQN"
+			(at 69.85 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
 			(at 69.85 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -2562,7 +3052,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FPGA_Carrier:JS102011SCQN"
 			(at 69.85 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2585,6 +3075,28 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
+			(at 69.85 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "JS102011SCQN"
+			(at 69.85 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
 			(at 69.85 54.61 0)
 			(hide yes)
 			(show_name no)

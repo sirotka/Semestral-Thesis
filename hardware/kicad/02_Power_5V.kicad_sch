@@ -943,110 +943,122 @@
 		)
 	)
 	(junction
-		(at 162.56 33.02)
+		(at 200.66 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "10aad124-e087-4969-b7ef-9f2d03ad940f")
 	)
 	(junction
-		(at 57.15 78.74)
+		(at 95.25 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1aa65807-180c-49df-914b-d968dd641a24")
 	)
 	(junction
-		(at 49.53 78.74)
+		(at 87.63 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2f8abc14-ce51-425c-aae1-4f337a905bb6")
 	)
 	(junction
-		(at 45.72 30.48)
+		(at 83.82 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3acb2e4e-6a9f-4ded-84c9-11c9417a25ba")
 	)
 	(junction
-		(at 110.49 30.48)
+		(at 148.59 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3bd7bb6c-be22-4f50-a98b-0e0e36d31533")
 	)
 	(junction
-		(at 110.49 35.56)
+		(at 148.59 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "47bd2e0d-f3cd-43de-9548-42f431f7982e")
 	)
 	(junction
-		(at 40.64 33.02)
+		(at 78.74 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6f394292-b7f9-4c9c-88f5-03a992e0a160")
 	)
 	(junction
-		(at 179.07 33.02)
+		(at 217.17 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7ab5934e-6243-490e-8b7c-420b2a61d084")
 	)
 	(junction
-		(at 45.72 33.02)
+		(at 83.82 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a7bf414-14c0-43ef-bdff-94acc3c22117")
 	)
 	(junction
-		(at 97.79 78.74)
+		(at 135.89 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9fe1fb27-ce49-4ddf-9280-4a85abbf8eaf")
 	)
 	(junction
-		(at 101.6 78.74)
+		(at 139.7 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a17a585f-e9e0-4661-84e5-071e8d586ac8")
 	)
 	(junction
-		(at 110.49 33.02)
+		(at 148.59 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8dd70b9-d1b4-45a0-81ce-5a50e3b5c751")
 	)
 	(junction
-		(at 45.72 35.56)
+		(at 83.82 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aa126695-86ec-4892-89b2-08592f925d1a")
 	)
 	(junction
-		(at 40.64 50.8)
+		(at 78.74 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b00ab2e1-11b7-4bb7-8a3d-a4869ea07caa")
 	)
 	(junction
-		(at 40.64 40.64)
+		(at 57.15 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3bf1a19-1bbb-47b5-bc62-46ab63be4d6d")
+	)
+	(junction
+		(at 78.74 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b52e251e-e2df-4f88-af45-26687d8c4c0e")
 	)
 	(junction
-		(at 162.56 58.42)
+		(at 45.72 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb0c8ff5-c94d-4fb0-8d1d-787a3879a587")
+	)
+	(junction
+		(at 200.66 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bd2f36ed-20f0-4585-bf8a-a47da2c1a1a1")
 	)
 	(junction
-		(at 34.29 33.02)
+		(at 72.39 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d6f18a54-9dc6-45aa-b985-bbd9a2a33eea")
 	)
 	(wire
 		(pts
-			(xy 45.72 33.02) (xy 57.15 33.02)
+			(xy 83.82 74.93) (xy 95.25 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1056,7 +1068,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 35.56) (xy 45.72 35.56)
+			(xy 95.25 77.47) (xy 83.82 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1066,7 +1078,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 41.91) (xy 40.64 40.64)
+			(xy 78.74 83.82) (xy 78.74 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1076,7 +1088,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 78.74) (xy 101.6 78.74)
+			(xy 135.89 128.27) (xy 139.7 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1086,7 +1098,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 78.74) (xy 49.53 64.77)
+			(xy 87.63 128.27) (xy 87.63 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1096,7 +1108,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 43.18) (xy 46.99 43.18)
+			(xy 95.25 85.09) (xy 85.09 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1106,7 +1118,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 78.74) (xy 97.79 78.74)
+			(xy 95.25 128.27) (xy 135.89 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1116,7 +1128,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 30.48) (xy 45.72 33.02)
+			(xy 83.82 72.39) (xy 83.82 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1126,7 +1138,17 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 38.1) (xy 45.72 38.1)
+			(xy 172.72 49.53) (xy 57.15 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2863bee7-5fcb-4930-ad51-14d1bb9a0108")
+	)
+	(wire
+		(pts
+			(xy 95.25 80.01) (xy 83.82 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1136,7 +1158,37 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 78.74) (xy 106.68 78.74)
+			(xy 200.66 107.95) (xy 200.66 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29cb07b2-b19a-449f-9068-f3d5fb13a36a")
+	)
+	(wire
+		(pts
+			(xy 45.72 74.93) (xy 57.15 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b54b198-56c5-4d67-8e1c-1540a4825b58")
+	)
+	(wire
+		(pts
+			(xy 57.15 49.53) (xy 57.15 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ecc32d2-81d5-4412-a4dd-1d0bb42d0594")
+	)
+	(wire
+		(pts
+			(xy 139.7 128.27) (xy 144.78 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1146,7 +1198,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 50.8) (xy 40.64 49.53)
+			(xy 78.74 92.71) (xy 78.74 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1156,7 +1208,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 50.8) (xy 46.99 50.8)
+			(xy 78.74 92.71) (xy 85.09 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1166,7 +1218,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 33.02) (xy 184.15 33.02)
+			(xy 200.66 74.93) (xy 222.25 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1176,7 +1228,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 48.26) (xy 46.99 50.8)
+			(xy 85.09 90.17) (xy 85.09 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1186,7 +1238,17 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 40.64) (xy 46.99 40.64)
+			(xy 45.72 40.64) (xy 45.72 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ed33408-253c-47f5-999f-ac5ec646a690")
+	)
+	(wire
+		(pts
+			(xy 78.74 82.55) (xy 85.09 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1196,7 +1258,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 71.12) (xy 97.79 78.74)
+			(xy 135.89 113.03) (xy 135.89 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1206,7 +1268,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 68.58) (xy 101.6 78.74)
+			(xy 139.7 110.49) (xy 139.7 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1216,7 +1278,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 74.93) (xy 106.68 78.74)
+			(xy 144.78 116.84) (xy 144.78 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1226,7 +1288,17 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 27.94) (xy 45.72 30.48)
+			(xy 172.72 85.09) (xy 172.72 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68ef5a77-34d1-47f2-83c9-206e29d2b6f5")
+	)
+	(wire
+		(pts
+			(xy 83.82 69.85) (xy 83.82 72.39)
 		)
 		(stroke
 			(width 0)
@@ -1236,7 +1308,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 41.91) (xy 162.56 33.02)
+			(xy 200.66 83.82) (xy 200.66 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1246,7 +1318,17 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 58.42) (xy 162.56 58.42)
+			(xy 72.39 71.12) (xy 72.39 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69cdd56c-e328-4a03-b950-971f57da8c24")
+	)
+	(wire
+		(pts
+			(xy 135.89 100.33) (xy 200.66 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1256,7 +1338,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 63.5) (xy 97.79 63.5)
+			(xy 144.78 105.41) (xy 135.89 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1266,7 +1348,17 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 33.02) (xy 45.72 33.02)
+			(xy 166.37 85.09) (xy 172.72 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71e082b9-1560-4a15-8066-08f61037d768")
+	)
+	(wire
+		(pts
+			(xy 39.37 74.93) (xy 45.72 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1276,7 +1368,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 78.74) (xy 49.53 78.74)
+			(xy 78.74 128.27) (xy 87.63 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1286,7 +1378,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 38.1) (xy 110.49 38.1)
+			(xy 135.89 80.01) (xy 148.59 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1296,7 +1388,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 67.31) (xy 106.68 63.5)
+			(xy 144.78 109.22) (xy 144.78 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1306,7 +1398,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 27.94) (xy 110.49 30.48)
+			(xy 148.59 69.85) (xy 148.59 72.39)
 		)
 		(stroke
 			(width 0)
@@ -1316,7 +1408,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 33.02) (xy 110.49 33.02)
+			(xy 135.89 74.93) (xy 148.59 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1326,7 +1418,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 58.42) (xy 40.64 78.74)
+			(xy 78.74 100.33) (xy 78.74 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1336,7 +1428,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 35.56) (xy 110.49 33.02)
+			(xy 148.59 77.47) (xy 148.59 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1346,7 +1438,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 38.1) (xy 110.49 35.56)
+			(xy 148.59 80.01) (xy 148.59 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1356,7 +1448,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 33.02) (xy 162.56 33.02)
+			(xy 148.59 74.93) (xy 200.66 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1366,7 +1458,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 35.56) (xy 110.49 35.56)
+			(xy 135.89 77.47) (xy 148.59 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1376,7 +1468,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 53.34) (xy 57.15 53.34)
+			(xy 87.63 95.25) (xy 95.25 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1386,7 +1478,17 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 33.02) (xy 45.72 35.56)
+			(xy 217.17 71.12) (xy 217.17 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f25c9b4-6579-4c68-858c-cd24a14b97b4")
+	)
+	(wire
+		(pts
+			(xy 83.82 74.93) (xy 83.82 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1396,7 +1498,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 53.34) (xy 97.79 53.34)
+			(xy 158.75 95.25) (xy 135.89 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1406,7 +1508,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 43.18) (xy 46.99 40.64)
+			(xy 85.09 85.09) (xy 85.09 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1416,7 +1518,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 57.15) (xy 49.53 53.34)
+			(xy 87.63 99.06) (xy 87.63 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1426,7 +1528,17 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 68.58) (xy 101.6 68.58)
+			(xy 185.42 40.64) (xy 45.72 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc2aa1e8-4e94-4728-a548-538e5a49d0c7")
+	)
+	(wire
+		(pts
+			(xy 135.89 110.49) (xy 139.7 110.49)
 		)
 		(stroke
 			(width 0)
@@ -1436,7 +1548,27 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 48.26) (xy 46.99 48.26)
+			(xy 166.37 95.25) (xy 185.42 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c04c5eac-7ed7-44ef-8cbf-acedc1b346ca")
+	)
+	(wire
+		(pts
+			(xy 95.25 128.27) (xy 95.25 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c46d7ddb-3cac-4646-88c1-89aced88f95f")
+	)
+	(wire
+		(pts
+			(xy 95.25 90.17) (xy 85.09 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1446,7 +1578,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 78.74) (xy 57.15 78.74)
+			(xy 87.63 128.27) (xy 95.25 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1456,7 +1588,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 43.18) (xy 120.65 43.18)
+			(xy 135.89 85.09) (xy 158.75 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1466,7 +1598,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 30.48) (xy 57.15 30.48)
+			(xy 83.82 72.39) (xy 95.25 72.39)
 		)
 		(stroke
 			(width 0)
@@ -1476,7 +1608,17 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 30.48) (xy 110.49 33.02)
+			(xy 185.42 95.25) (xy 185.42 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6a7217b-1f17-4005-be0e-9b121b39adee")
+	)
+	(wire
+		(pts
+			(xy 148.59 72.39) (xy 148.59 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1486,7 +1628,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 49.53) (xy 162.56 58.42)
+			(xy 200.66 91.44) (xy 200.66 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1496,7 +1638,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 27.94) (xy 110.49 27.94)
+			(xy 135.89 69.85) (xy 148.59 69.85)
 		)
 		(stroke
 			(width 0)
@@ -1506,7 +1648,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 35.56) (xy 45.72 38.1)
+			(xy 83.82 77.47) (xy 83.82 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1516,7 +1658,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 30.48) (xy 110.49 30.48)
+			(xy 135.89 72.39) (xy 148.59 72.39)
 		)
 		(stroke
 			(width 0)
@@ -1526,7 +1668,17 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 27.94) (xy 45.72 27.94)
+			(xy 57.15 74.93) (xy 83.82 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffa67989-a7ad-4383-a533-4af91ab40716")
+	)
+	(wire
+		(pts
+			(xy 95.25 69.85) (xy 83.82 69.85)
 		)
 		(stroke
 			(width 0)
@@ -1534,29 +1686,9 @@
 		)
 		(uuid "ffb40776-8538-4abb-a7a2-8725b87df732")
 	)
-	(label "SOM_5V_RAW"
-		(at 128.27 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2e86db89-cf8f-4b97-bfc3-bc228e9cda8e")
-	)
-	(label "SOM_5V_RAW"
-		(at 128.27 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "45cd293a-e721-4c27-8bda-d9ad949475c5")
-	)
 	(global_label "CARRIER_5V_PROTECTED"
 		(shape output)
-		(at 184.15 33.02 0)
+		(at 222.25 74.93 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1566,7 +1698,7 @@
 		)
 		(uuid "2c2d4422-e93a-4e10-b444-76e2f53684cb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 209.9346 33.02 0)
+			(at 248.0346 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1580,7 +1712,7 @@
 	)
 	(global_label "SOM_5V_RAW"
 		(shape input)
-		(at 27.94 33.02 180)
+		(at 39.37 74.93 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1590,7 +1722,7 @@
 		)
 		(uuid "d23ae66c-b251-454d-b37e-a3d44a741529")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 12.9201 33.02 0)
+			(at 24.3501 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1604,7 +1736,7 @@
 	)
 	(symbol
 		(lib_id "FPGA_Carrier_Custom:TPS25940ARVCR")
-		(at 77.47 48.26 0)
+		(at 115.57 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1615,7 +1747,7 @@
 		(fields_autoplaced yes)
 		(uuid "0954781e-5603-4c43-b626-c896b1df933a")
 		(property "Reference" "U1"
-			(at 77.47 17.78 0)
+			(at 115.57 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1625,7 +1757,7 @@
 			)
 		)
 		(property "Value" "TPS25940ARVCR"
-			(at 77.47 20.32 0)
+			(at 115.57 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1634,8 +1766,8 @@
 				)
 			)
 		)
-		(property "Footprint" "RVC0020A"
-			(at 77.47 48.26 0)
+		(property "Footprint" "FPGA_Carrier:TPS25940_RVC20"
+			(at 115.57 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1646,8 +1778,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tps25940"
-			(at 77.47 48.26 0)
+		(property "Datasheet" "https://www.ti.com/product/TPS25940"
+			(at 115.57 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1659,7 +1791,29 @@
 			)
 		)
 		(property "Description" ""
-			(at 77.47 48.26 0)
+			(at 115.57 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS25940ARVCR"
+			(at 115.57 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 115.57 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1743,7 +1897,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 40.64 36.83 0)
+		(at 78.74 78.74 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1754,7 +1908,7 @@
 		(dnp no)
 		(uuid "0aa9b15a-df33-4847-844e-d5445133176e")
 		(property "Reference" "R2"
-			(at 38.1 35.5599 0)
+			(at 76.2 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1765,7 +1919,7 @@
 			)
 		)
 		(property "Value" "453k"
-			(at 38.1 38.0999 0)
+			(at 76.2 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1775,8 +1929,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 42.418 36.83 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 80.518 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1787,7 +1941,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 36.83 0)
+			(at 78.74 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1798,7 +1952,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 40.64 36.83 0)
+			(at 78.74 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07453KL"
+			(at 78.74 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 78.74 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1825,7 +2001,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 34.29 29.21 0)
+		(at 72.39 67.31 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1836,7 +2012,7 @@
 		(dnp no)
 		(uuid "1267997c-f63a-457e-9e26-6db83884b009")
 		(property "Reference" "C2"
-			(at 26.67 29.21 90)
+			(at 64.77 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1846,7 +2022,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 29.21 26.67 90)
+			(at 67.31 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1855,8 +2031,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 33.3248 33.02 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 71.4248 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1867,7 +2043,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 29.21 0)
+			(at 72.39 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1878,7 +2054,29 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 34.29 29.21 0)
+			(at 72.39 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71E104KA01D"
+			(at 72.39 67.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 72.39 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1905,7 +2103,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 40.64 54.61 0)
+		(at 78.74 96.52 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1916,7 +2114,7 @@
 		(dnp no)
 		(uuid "1f48912a-ee2c-4234-8dfe-80327d91cedc")
 		(property "Reference" "R4"
-			(at 38.1 53.3399 0)
+			(at 76.2 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1927,7 +2125,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 38.1 55.8799 0)
+			(at 76.2 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1937,8 +2135,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 42.418 54.61 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 80.518 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1949,7 +2147,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 54.61 0)
+			(at 78.74 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1960,7 +2158,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 40.64 54.61 0)
+			(at 78.74 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 78.74 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer" "Yageo"
+			(at 78.74 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1987,7 +2207,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 124.46 53.34 90)
+		(at 162.56 95.25 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1998,7 +2218,7 @@
 		(fields_autoplaced yes)
 		(uuid "282d928c-2c48-4ba6-ab73-dbc0239ca74a")
 		(property "Reference" "R6"
-			(at 124.46 46.99 90)
+			(at 162.56 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2008,7 +2228,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 124.46 49.53 90)
+			(at 162.56 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2017,8 +2237,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 124.46 55.118 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 162.56 97.028 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2029,7 +2249,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 53.34 0)
+			(at 162.56 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2040,7 +2260,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 124.46 53.34 0)
+			(at 162.56 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 162.56 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 162.56 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2067,7 +2309,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 179.07 29.21 0)
+		(at 217.17 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2077,7 +2319,7 @@
 		(dnp no)
 		(uuid "289bf35a-8523-4cf4-945f-181d9b1aa7d5")
 		(property "Reference" "C3"
-			(at 186.69 29.21 90)
+			(at 224.79 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2087,7 +2329,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 184.15 28.956 90)
+			(at 222.25 67.056 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2096,8 +2338,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 180.0352 33.02 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 218.1352 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2108,7 +2350,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 29.21 0)
+			(at 217.17 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2119,7 +2361,29 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 179.07 29.21 0)
+			(at 217.17 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61A106KE19L"
+			(at 217.17 67.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 217.17 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2146,7 +2410,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 49.53 78.74 0)
+		(at 87.63 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2157,7 +2421,7 @@
 		(fields_autoplaced yes)
 		(uuid "3278011c-53d3-452c-9796-34c751241832")
 		(property "Reference" "#PWR22"
-			(at 49.53 85.09 0)
+			(at 87.63 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2168,7 +2432,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 49.5299 82.55 90)
+			(at 87.6299 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2179,7 +2443,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 78.74 0)
+			(at 87.63 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2190,7 +2454,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 78.74 0)
+			(at 87.63 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2201,7 +2465,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 49.53 78.74 0)
+			(at 87.63 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2225,7 +2489,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 162.56 66.04 0)
+		(at 200.66 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2236,7 +2500,7 @@
 		(fields_autoplaced yes)
 		(uuid "570a3af4-5132-430b-97f5-92e266e7d602")
 		(property "Reference" "#PWR25"
-			(at 162.56 72.39 0)
+			(at 200.66 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2247,7 +2511,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 162.5599 69.85 90)
+			(at 200.6599 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2258,7 +2522,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 66.04 0)
+			(at 200.66 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2269,7 +2533,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 66.04 0)
+			(at 200.66 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2280,7 +2544,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 162.56 66.04 0)
+			(at 200.66 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2304,7 +2568,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 34.29 25.4 180)
+		(at 72.39 63.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2315,7 +2579,7 @@
 		(fields_autoplaced yes)
 		(uuid "7aecddb9-45ad-48df-a3c5-2f8727e3dffd")
 		(property "Reference" "#PWR23"
-			(at 34.29 19.05 0)
+			(at 72.39 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2326,7 +2590,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 34.2901 21.59 90)
+			(at 72.3901 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2337,7 +2601,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 34.29 25.4 0)
+			(at 72.39 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2348,7 +2612,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 25.4 0)
+			(at 72.39 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2359,7 +2623,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 34.29 25.4 0)
+			(at 72.39 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2383,7 +2647,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 40.64 45.72 0)
+		(at 78.74 87.63 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2394,7 +2658,7 @@
 		(dnp no)
 		(uuid "9033ded0-ae5a-4842-b2da-48ac11f74893")
 		(property "Reference" "R3"
-			(at 38.1 44.4499 0)
+			(at 76.2 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2405,7 +2669,7 @@
 			)
 		)
 		(property "Value" "31.6k"
-			(at 38.1 46.9899 0)
+			(at 76.2 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2415,8 +2679,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 42.418 45.72 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 80.518 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2427,7 +2691,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 45.72 0)
+			(at 78.74 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2438,7 +2702,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 40.64 45.72 0)
+			(at 78.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0731K6L"
+			(at 78.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 78.74 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2465,7 +2751,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 97.79 48.26 90)
+		(at 135.89 90.17 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2476,7 +2762,7 @@
 		(fields_autoplaced yes)
 		(uuid "90ac5d2d-3494-4809-90ff-6a356fd80e86")
 		(property "Reference" "#PWR027"
-			(at 104.14 48.26 0)
+			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2487,7 +2773,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 101.6 48.2599 90)
+			(at 139.7 90.1699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2498,7 +2784,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 97.79 48.26 0)
+			(at 135.89 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2509,7 +2795,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 48.26 0)
+			(at 135.89 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2520,7 +2806,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 97.79 48.26 0)
+			(at 135.89 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2544,7 +2830,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 57.15 74.93 0)
+		(at 95.25 116.84 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2555,7 +2841,7 @@
 		(dnp no)
 		(uuid "93cc7752-0de0-48dc-9439-7cd0b5926631")
 		(property "Reference" "R5"
-			(at 54.61 73.6599 0)
+			(at 92.71 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2566,7 +2852,7 @@
 			)
 		)
 		(property "Value" "19.1k"
-			(at 54.61 76.1999 0)
+			(at 92.71 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2576,8 +2862,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 58.928 74.93 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 97.028 116.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2588,7 +2874,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 74.93 0)
+			(at 95.25 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2599,7 +2885,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 57.15 74.93 0)
+			(at 95.25 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0719K1L"
+			(at 95.25 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 95.25 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2626,7 +2934,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 124.46 43.18 90)
+		(at 162.56 85.09 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2637,7 +2945,7 @@
 		(fields_autoplaced yes)
 		(uuid "964451dd-40c4-4922-aa0c-c21d4bc0d37d")
 		(property "Reference" "R7"
-			(at 124.46 36.83 90)
+			(at 162.56 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2647,7 +2955,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 124.46 39.37 90)
+			(at 162.56 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2656,8 +2964,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 124.46 44.958 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 162.56 86.868 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2668,7 +2976,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 43.18 0)
+			(at 162.56 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2679,7 +2987,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 124.46 43.18 0)
+			(at 162.56 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 162.56 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 162.56 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2706,7 +3036,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 162.56 62.23 0)
+		(at 200.66 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2717,7 +3047,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ae76f74-acd0-4c26-9cf5-9ce9bc4a3f05")
 		(property "Reference" "R9"
-			(at 165.1 60.9599 0)
+			(at 203.2 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2728,7 +3058,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 165.1 63.4999 0)
+			(at 203.2 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2738,8 +3068,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 160.782 62.23 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 198.882 111.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2750,7 +3080,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 62.23 0)
+			(at 200.66 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2761,7 +3091,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 162.56 62.23 0)
+			(at 200.66 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 200.66 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 200.66 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2788,7 +3140,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 49.53 60.96 0)
+		(at 87.63 102.87 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -2799,7 +3151,7 @@
 		(dnp no)
 		(uuid "a373604c-ce73-4257-bbba-7c9ca416d11f")
 		(property "Reference" "C1"
-			(at 57.15 60.96 90)
+			(at 95.25 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2809,7 +3161,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 54.864 63.246 90)
+			(at 92.964 105.156 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2818,8 +3170,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 50.4952 57.15 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 88.5952 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2830,7 +3182,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 60.96 0)
+			(at 87.63 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2841,7 +3193,29 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 49.53 60.96 0)
+			(at 87.63 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C103K5RACTU"
+			(at 87.63 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 87.63 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2868,7 +3242,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 179.07 25.4 0)
+		(at 217.17 63.5 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -2880,7 +3254,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa049185-fddd-4e31-b714-8ae4939a61da")
 		(property "Reference" "#PWR24"
-			(at 179.07 19.05 0)
+			(at 217.17 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2891,7 +3265,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 179.0699 21.59 90)
+			(at 217.1699 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2902,7 +3276,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 179.07 25.4 0)
+			(at 217.17 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2913,7 +3287,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 25.4 0)
+			(at 217.17 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2924,7 +3298,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 179.07 25.4 0)
+			(at 217.17 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2948,7 +3322,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 162.56 45.72 0)
+		(at 200.66 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2959,7 +3333,7 @@
 		(fields_autoplaced yes)
 		(uuid "b6443dd7-418c-430e-a0d8-43d3a43fd74f")
 		(property "Reference" "R8"
-			(at 165.1 44.4499 0)
+			(at 203.2 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2970,7 +3344,7 @@
 			)
 		)
 		(property "Value" "365k"
-			(at 165.1 46.9899 0)
+			(at 203.2 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2980,8 +3354,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 160.782 45.72 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 198.882 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2992,7 +3366,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 45.72 0)
+			(at 200.66 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3003,7 +3377,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 162.56 45.72 0)
+			(at 200.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07365KL"
+			(at 200.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 200.66 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3030,7 +3426,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 106.68 71.12 180)
+		(at 144.78 113.03 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3041,7 +3437,7 @@
 		(fields_autoplaced yes)
 		(uuid "de53ba54-40f2-4e5b-8efe-0979472ac59b")
 		(property "Reference" "R1"
-			(at 109.22 69.8499 0)
+			(at 147.32 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3052,7 +3448,7 @@
 			)
 		)
 		(property "Value" "88.7k"
-			(at 109.22 72.3899 0)
+			(at 147.32 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3062,8 +3458,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 108.458 71.12 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 146.558 113.03 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3074,7 +3470,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 71.12 0)
+			(at 144.78 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3085,7 +3481,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 106.68 71.12 0)
+			(at 144.78 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0788K7L"
+			(at 144.78 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 144.78 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
