@@ -110,7 +110,7 @@ The GPIO allocation has been reviewed for pin uniqueness and schematic connectiv
 
 ## 8. GPIO Protection
 
-The current CR01_v4 schematic includes:
+The current FPGA Educational Carrier schematic includes:
 
 - Series resistors and ESD protection on 40 educational Pmod signal lines.
 - Buffered digital video outputs.
@@ -127,7 +127,7 @@ Complete power-off protection under an internal module fuse fault has not been d
 
 The carrier schematic has been reviewed at the component documentation and netlist levels.
 
-The CR01_v4 schematic baseline passed ERC with zero errors and eight warnings on 30.12.2026. These results precede subsequent schematic formatting changes.
+The FPGA Educational Carrier schematic baseline passed ERC with zero errors and eight warnings on 30.12.2026. These results precede subsequent schematic formatting changes.
 
 PCB component transfer and preliminary placement have been initiated. Final placement, board outline, routing, DRC, manufacturing, and physical testing remain incomplete.
 
